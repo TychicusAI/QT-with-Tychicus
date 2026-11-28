@@ -248,5 +248,5 @@ export const mission_2026_11_23: DevotionalWeek = {
     }
   ],
   "publishedAt": "2026-11-23",
-  "isCurrentWeek": true
+  "isCurrentWeek": false
 };

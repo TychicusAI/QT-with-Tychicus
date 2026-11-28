@@ -60,6 +60,12 @@ import { AuthorityEdificationConsistencyChart } from "@/components/charts/Author
 import { SelfComparisonChiasmChart } from "@/components/charts/SelfComparisonChiasmChart";
 import { ApostolicKanonChiasmChart } from "@/components/charts/ApostolicKanonChiasmChart";
 import { BoastInLordDokimosChart } from "@/components/charts/BoastInLordDokimosChart";
+import { GodlyJealousyEveChart } from "@/components/charts/GodlyJealousyEveChart";
+import { FreeGospelPatronageChart } from "@/components/charts/FreeGospelPatronageChart";
+import { AngelOfLightMasqueradeChart } from "@/components/charts/AngelOfLightMasqueradeChart";
+import { FoolSpeechRingAbuseChart } from "@/components/charts/FoolSpeechRingAbuseChart";
+import { PeristasisHardshipClimaxChart } from "@/components/charts/PeristasisHardshipClimaxChart";
+import { CoronaMuralisBasketChart } from "@/components/charts/CoronaMuralisBasketChart";
 import { ResponsiveChartWrapper } from "@/components/ResponsiveChartWrapper";
 
 interface DevotionalReaderProps {
@@ -133,6 +139,12 @@ export function DevotionalReader({ week, day }: DevotionalReaderProps) {
     "self-comparison-chiasm": <SelfComparisonChiasmChart />,
     "apostolic-kanon-chiasm": <ApostolicKanonChiasmChart />,
     "boast-in-lord-dokimos": <BoastInLordDokimosChart />,
+    "godly-jealousy-eve": <GodlyJealousyEveChart />,
+    "free-gospel-patronage": <FreeGospelPatronageChart />,
+    "angel-of-light-masquerade": <AngelOfLightMasqueradeChart />,
+    "fool-speech-ring-abuse": <FoolSpeechRingAbuseChart />,
+    "peristasis-hardship-climax": <PeristasisHardshipClimaxChart />,
+    "corona-muralis-basket": <CoronaMuralisBasketChart />,
   };
 
   const exegesisDayChartFallback: Record<string, React.ReactNode> = {

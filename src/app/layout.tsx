@@ -12,18 +12,30 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const SITE_URL =
+  process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ||
+  "https://qt-with-tychicus.vercel.app";
+
+const SITE_DESCRIPTION =
+  "每日深度研經靈修平台，提供青年版、家庭版、樂齡版、宣教版、微光版與釋經版六大軌道，並收錄「阿咕信箱」信仰問答與聖經釋經參考書目，陪伴信徒在基督裡深耕神的話語。";
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://qt-with-tychicus.vercel.app"),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "靈修推基古 (QT with Tychicus)",
     template: "%s | 靈修推基古 (QT with Tychicus)",
   },
-  description: "專為青年與家庭基督徒打造的每日深度研經靈修平台。提供「青年版」與「家庭版」雙軌教材，根據〈板新信友堂〉經課進度，拆毀自我焦慮，重建信任與同行恩典。",
+  description: SITE_DESCRIPTION,
   applicationName: "靈修推基古 (QT with Tychicus)",
+  verification: {
+    // 取得 Google Search Console 的 HTML 標記 content 驗證碼後，
+    // 可於 Vercel 設定環境變數 GOOGLE_SITE_VERIFICATION，或直接將下方替換為驗證碼字串
+    google: process.env.GOOGLE_SITE_VERIFICATION || undefined,
+  },
   openGraph: {
     title: "靈修推基古 (QT with Tychicus)",
-    description: "專為青年與家庭基督徒打造的每日深度研經靈修平台。提供「青年版」與「家庭版」雙軌教材，根據〈板新信友堂〉經課進度，拆毀自我焦慮，重建信任與同行恩典。",
-    url: "https://qt-with-tychicus.vercel.app",
+    description: SITE_DESCRIPTION,
+    url: SITE_URL,
     siteName: "靈修推基古 (QT with Tychicus)",
     locale: "zh_TW",
     type: "website",
@@ -31,7 +43,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "靈修推基古 (QT with Tychicus)",
-    description: "專為青年與家庭基督徒打造的每日深度研經靈修平台。提供「青年版」與「家庭版」雙軌教材，根據〈板新信友堂〉經課進度，拆毀自我焦慮，重建信任與同行恩典。",
+    description: SITE_DESCRIPTION,
   },
 };
 
