@@ -374,7 +374,7 @@ export function AboutViewer() {
                   把架在長頸鹿高度的神學，叼回小羊吃得到的地方
                 </h3>
                 <p className="text-sm sm:text-base text-slate-200/95 leading-relaxed">
-                  每封回信均奠基於聖經文本與學術神學資源，拒絕冰冷教條與廉價心靈雞湯；一手拿聖經、一手讀報紙，涵蓋<strong>時事快遞與公共信仰</strong>、<strong>華人文化與傳統習俗</strong>、<strong>苦難、禱告與神的作為</strong>、<strong>核心教義與宗派差異</strong>、<strong>聖經難題與解經方法</strong>及<strong>現代生活倫理與身心健康</strong>六大主題。
+                  每封回信均奠基於聖經文本與學術神學資源，拒絕冰冷教條與廉價心靈雞湯；一手拿聖經、一手讀報紙，涵蓋<strong>時事快遞與公共信仰</strong>、<strong>華人文化與傳統習俗</strong>、<strong>苦難、禱告與神的作為</strong>、<strong>核心教義與宗派差異</strong>、<strong>聖經難題與解經方法</strong>及<strong>現代倫理與身心健康</strong>六大主題。
                 </p>
               </div>
               <Link

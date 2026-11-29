@@ -78,7 +78,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const qaRoutes: MetadataRoute.Sitemap = getPublishedQAArticles().map(
     (article) => ({
-      url: `${SITE_URL}/qa/${article.slug}`,
+      url: `${SITE_URL}/qa/${article.category}/${article.slug}`,
       lastModified: parseValidDate(article.publishedAt, now),
       changeFrequency: "monthly",
       priority: 0.8,

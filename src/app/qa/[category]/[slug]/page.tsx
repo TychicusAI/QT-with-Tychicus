@@ -4,12 +4,13 @@ import { Navbar } from "@/components/Navbar";
 import { QADetailReader } from "@/components/QADetailReader";
 import {
   getPublishedQAArticles,
-  getQAArticleBySlug,
+  getQAArticleByCategoryAndSlug,
   getAdjacentQAArticles,
 } from "@/lib/qa-service";
 
 export function generateStaticParams() {
   return getPublishedQAArticles().map((article) => ({
+    category: article.category,
     slug: article.slug,
   }));
 }
@@ -17,10 +18,10 @@ export function generateStaticParams() {
 export async function generateMetadata({
   params,
 }: {
-  params: Promise<{ slug: string }>;
+  params: Promise<{ category: string; slug: string }>;
 }): Promise<Metadata> {
-  const { slug } = await params;
-  const article = getQAArticleBySlug(slug);
+  const { category, slug } = await params;
+  const article = getQAArticleByCategoryAndSlug(category, slug);
   if (!article || article.status !== "published") {
     return {
       title: "找不到此封回信 | 阿咕信箱",
@@ -41,16 +42,16 @@ export async function generateMetadata({
 export default async function QADetailPage({
   params,
 }: {
-  params: Promise<{ slug: string }>;
+  params: Promise<{ category: string; slug: string }>;
 }) {
-  const { slug } = await params;
-  const article = getQAArticleBySlug(slug);
+  const { category, slug } = await params;
+  const article = getQAArticleByCategoryAndSlug(category, slug);
 
   if (!article || article.status !== "published") {
     notFound();
   }
 
-  const { prev, next } = getAdjacentQAArticles(slug);
+  const { prev, next } = getAdjacentQAArticles(slug, category);
 
   return (
     <div className="min-h-screen bg-stone-50 dark:bg-slate-950 text-stone-900 dark:text-stone-100 flex flex-col">

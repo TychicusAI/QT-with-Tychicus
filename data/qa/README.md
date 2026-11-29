@@ -11,13 +11,13 @@ data/qa/
 ├── suffering-prayer/         # 二、苦難、禱告與神的作為（苦難意義、禱告未應允、成功神學落差）
 ├── core-doctrine/            # 三、核心教義與宗派差異（救恩安全感、聖靈靈恩、聖禮教會觀）
 ├── bible-exegesis/           # 四、聖經難題與解經方法（舊新約落差、文化應用、科學與信仰）
-├── modern-ethics/            # 五、現代生活倫理與身心健康（金錢奉獻、心理健康、職場與社會）
+├── modern-ethics/            # 五、現代倫理與身心健康（金錢奉獻、心理健康、職場與社會）
 └── current-affairs/          # 六、時事快遞與公共信仰（選舉、社會熱議、時代脈動與公共事件）
 ```
 
 ## 單篇問答 Markdown 格式
 
-每篇檔案放在對應分類資料夾內，檔名即為網址 slug（例如 `01-heaven-boring.md` 會對應 `/qa/01-heaven-boring`）。
+每篇檔案放在對應分類資料夾內，網址結構為 `/qa/<分類>/<檔名slug>`（例如 `core-doctrine/01-heaven-boring.md` 會對應 `/qa/core-doctrine/01-heaven-boring`）。
 
 ```markdown
 ---

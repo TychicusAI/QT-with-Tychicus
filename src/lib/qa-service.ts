@@ -18,11 +18,23 @@ export function getQAArticleBySlug(slug: string): QAArticle | undefined {
   return allQAArticles.find((a) => a.slug === slug);
 }
 
-export function getAdjacentQAArticles(slug: string): {
+export function getQAArticleByCategoryAndSlug(
+  category: string,
+  slug: string
+): QAArticle | undefined {
+  return allQAArticles.find((a) => a.category === category && a.slug === slug);
+}
+
+export function getAdjacentQAArticles(
+  slug: string,
+  category?: string
+): {
   prev: QAArticle | null;
   next: QAArticle | null;
 } {
-  const published = getPublishedQAArticles();
+  const published = category
+    ? getPublishedQAArticles().filter((a) => a.category === category)
+    : getPublishedQAArticles();
   const idx = published.findIndex((a) => a.slug === slug);
   if (idx === -1) return { prev: null, next: null };
   return {

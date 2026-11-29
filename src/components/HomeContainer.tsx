@@ -7,7 +7,7 @@ import { WeeklyTimeline } from "@/components/WeeklyTimeline";
 import { getCurrentWeek, getAllWeeksSorted, formatWeekDateRange, getRecommendedDayIdForToday } from "@/lib/devotional-service";
 import { usePreferredVersion } from "@/lib/storage";
 import Link from "next/link";
-import { Sparkles, Heart, Layers, Users, Sparkle, Library, Calendar, ChevronRight, History, Sun, Compass, HeartHandshake, ScrollText } from "lucide-react";
+import { Sparkles, Heart, Layers, Users, Sparkle, Library, Calendar, ChevronRight, History, Sun, Compass, HeartHandshake, ScrollText, Mail } from "lucide-react";
 
 export function HomeContainer() {
   const [recommendedDayId, setRecommendedDayId] = useState("mon");
@@ -341,25 +341,25 @@ export function HomeContainer() {
               </div>
             </Link>
 
-            {/* Tool 2: Flagship Exegesis Portal */}
+            {/* Tool 2: Tychi-Coo Mailbox (阿咕信箱) */}
             <Link
-              href={`/devotional/exegesis/${activeWeek.id}/mon`}
-              className="group cursor-pointer rounded-2xl p-5 bg-gradient-to-br from-violet-500/10 via-stone-50 to-purple-500/5 dark:from-stone-900 dark:via-stone-900 dark:to-slate-950 border border-violet-200/80 dark:border-violet-900/60 hover:border-violet-400 dark:hover:border-violet-600 transition shadow-xs flex flex-col justify-between"
+              href="/qa"
+              className="group cursor-pointer rounded-2xl p-5 bg-gradient-to-br from-[#1B365D]/10 via-stone-50 to-amber-500/5 dark:from-stone-900 dark:via-stone-900 dark:to-slate-950 border border-[#1B365D]/20 dark:border-amber-900/50 hover:border-[#1B365D]/50 dark:hover:border-amber-500/60 transition shadow-xs flex flex-col justify-between"
             >
               <div className="space-y-2">
-                <div className="w-9 h-9 rounded-xl bg-violet-700 text-white flex items-center justify-center shadow-md shadow-violet-700/20 group-hover:scale-110 transition-transform">
-                  <ScrollText className="w-4 h-4" />
+                <div className="w-9 h-9 rounded-xl bg-[#1B365D] text-amber-300 flex items-center justify-center shadow-md shadow-[#1B365D]/20 group-hover:scale-110 transition-transform">
+                  <Mail className="w-4 h-4" />
                 </div>
                 <h3 className="font-bold text-base sm:text-lg text-stone-900 dark:text-stone-100">
-                  釋經深研專區
+                  阿咕信箱
                 </h3>
                 <p className="text-sm text-stone-600 dark:text-stone-400 leading-relaxed line-clamp-3">
-                  專為講道者與研經者打造，純文字思辨論述、無比喻插圖的 5,000 字級文本微觀解經深度篇章。
+                  推基咕信仰與聖經問答專欄，直面教義、讀經、苦難、華人文化與當代時事的真實困惑。
                 </p>
               </div>
 
-              <div className="mt-4 pt-2.5 border-t border-stone-200/50 dark:border-stone-800 text-xs sm:text-sm font-semibold text-violet-700 dark:text-violet-400 flex items-center justify-between">
-                <span>進入本週釋經深研</span>
+              <div className="mt-4 pt-2.5 border-t border-stone-200/50 dark:border-stone-800 text-xs sm:text-sm font-semibold text-[#1B365D] dark:text-amber-400 flex items-center justify-between">
+                <span>進入阿咕信箱</span>
                 <span className="group-hover:translate-x-1 transition-transform">→</span>
               </div>
             </Link>

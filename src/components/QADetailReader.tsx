@@ -14,6 +14,7 @@ import {
   Library,
   Newspaper,
   Calendar,
+  Globe,
 } from "lucide-react";
 import { marked } from "marked";
 import { QAArticle } from "@/types/qa";
@@ -92,9 +93,12 @@ export function QADetailReader({
             阿咕信箱
           </Link>
           <span>/</span>
-          <span className="font-semibold text-[#1B365D] dark:text-amber-300">
+          <Link
+            href={`/qa/${article.category}`}
+            className="font-semibold text-[#1B365D] dark:text-amber-300 hover:underline"
+          >
             {article.categoryLabel}
-          </span>
+          </Link>
         </nav>
 
         <div className="flex items-center gap-2.5">
@@ -149,13 +153,14 @@ export function QADetailReader({
           {currentAffairsMonth && (
             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs sm:text-sm font-semibold bg-rose-100/80 dark:bg-rose-950/60 text-rose-900 dark:text-rose-200 border border-rose-200/80 dark:border-rose-800/60">
               <Calendar className="w-3.5 h-3.5" />
-              <span>提問時間：{currentAffairsMonth}</span>
+              <span>{currentAffairsMonth}</span>
             </span>
           )}
 
           {article.eventContext && (
             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs sm:text-sm font-medium bg-rose-50 dark:bg-rose-950/40 text-rose-800 dark:text-rose-300 border border-rose-200/80 dark:border-rose-800/50">
-              <span>時事背景：{article.eventContext}</span>
+              <Globe className="w-3.5 h-3.5" />
+              <span>{article.eventContext}</span>
             </span>
           )}
 
@@ -299,7 +304,7 @@ export function QADetailReader({
       <footer className="pt-6 border-t border-stone-200 dark:border-slate-800 grid grid-cols-1 sm:grid-cols-2 gap-3">
         {prevArticle ? (
           <Link
-            href={`/qa/${prevArticle.slug}`}
+            href={`/qa/${prevArticle.category}/${prevArticle.slug}`}
             className="p-4 rounded-2xl bg-white dark:bg-slate-950 border border-stone-200 dark:border-slate-800 hover:border-[#1B365D]/40 dark:hover:border-amber-500/40 transition space-y-1"
           >
             <span className="inline-flex items-center gap-1 text-xs text-stone-500 dark:text-stone-400">
@@ -316,7 +321,7 @@ export function QADetailReader({
 
         {nextArticle && (
           <Link
-            href={`/qa/${nextArticle.slug}`}
+            href={`/qa/${nextArticle.category}/${nextArticle.slug}`}
             className="p-4 rounded-2xl bg-white dark:bg-slate-950 border border-stone-200 dark:border-slate-800 hover:border-[#1B365D]/40 dark:hover:border-amber-500/40 transition space-y-1 sm:text-right"
           >
             <span className="inline-flex items-center gap-1 text-xs text-stone-500 dark:text-stone-400 sm:justify-end">

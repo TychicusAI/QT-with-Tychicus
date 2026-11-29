@@ -16,6 +16,7 @@ import {
   Tag,
   Newspaper,
   Calendar,
+  Globe,
 } from "lucide-react";
 import { QAArticle, QACategoryConfig } from "@/types/qa";
 import { TychiCooImage } from "@/components/TychiCooImage";
@@ -23,6 +24,7 @@ import { TychiCooImage } from "@/components/TychiCooImage";
 interface QAListViewerProps {
   categories: QACategoryConfig[];
   articles: QAArticle[];
+  initialCategory?: string;
 }
 
 function formatCurrentAffairsMonth(article: QAArticle): string | null {
@@ -90,8 +92,12 @@ function getCategoryAccent(accent?: QACategoryConfig["accent"]) {
   }
 }
 
-export function QAListViewer({ categories, articles }: QAListViewerProps) {
-  const [selectedCategory, setSelectedCategory] = useState<string>("all");
+export function QAListViewer({
+  categories,
+  articles,
+  initialCategory = "all",
+}: QAListViewerProps) {
+  const [selectedCategory, setSelectedCategory] = useState<string>(initialCategory);
   const [searchQuery, setSearchQuery] = useState("");
 
   const categoryMap = useMemo(
@@ -150,8 +156,184 @@ export function QAListViewer({ categories, articles }: QAListViewerProps) {
     return list;
   }, [articles, selectedCategory, searchQuery]);
 
+  const categoryShowcases = useMemo(() => {
+    return categories.map((cat) => {
+      const catArticles = articles.filter((a) => a.category === cat.id);
+      const published = catArticles.filter((a) => a.status === "published");
+      const upcoming = catArticles.filter((a) => a.status === "upcoming");
+
+      let picks: QAArticle[] = [];
+      if (published.length > 0) {
+        if (cat.id === "current-affairs") {
+          picks = [...published]
+            .sort((a, b) => {
+              if (a.publishedAt !== b.publishedAt) {
+                return (b.publishedAt || "").localeCompare(a.publishedAt || "");
+              }
+              return (a.order ?? 999) - (b.order ?? 999);
+            })
+            .slice(0, 2);
+        } else {
+          const byOrder = [...published].sort(
+            (a, b) => (a.order ?? 999) - (b.order ?? 999)
+          );
+          const firstArticle = byOrder[0];
+          const remaining = byOrder.slice(1);
+          const latestArticle =
+            remaining.length > 0
+              ? [...remaining].sort((a, b) => {
+                  if (a.publishedAt !== b.publishedAt) {
+                    return (b.publishedAt || "").localeCompare(a.publishedAt || "");
+                  }
+                  return (b.order ?? 0) - (a.order ?? 0);
+                })[0]
+              : null;
+
+          picks = latestArticle ? [firstArticle, latestArticle] : [firstArticle];
+        }
+      } else {
+        picks = upcoming.slice(0, 2);
+      }
+
+      return {
+        category: cat,
+        totalCount: catArticles.length,
+        publishedCount: published.length,
+        upcomingCount: upcoming.length,
+        picks,
+      };
+    });
+  }, [categories, articles]);
+
   const activeCategoryConfig =
     selectedCategory === "all" ? null : categoryMap.get(selectedCategory) || null;
+
+  const isShowcaseMode = selectedCategory === "all" && !searchQuery.trim();
+
+  const renderArticleCard = (article: QAArticle) => {
+    const cat = categoryMap.get(article.category);
+    const style = getCategoryAccent(cat?.accent);
+    const isPublished = article.status === "published";
+    const monthStamp = formatCurrentAffairsMonth(article);
+
+    if (!isPublished) {
+      return (
+        <div
+          key={`${article.category}-${article.slug}`}
+          className="p-5 sm:p-6 rounded-3xl bg-stone-100/70 dark:bg-slate-900/60 border border-dashed border-stone-300 dark:border-slate-800 flex flex-col justify-between gap-4"
+        >
+          <div className="space-y-3">
+            <div className="flex items-center justify-between gap-2 flex-wrap">
+              <span
+                className={`inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-semibold border ${style.badge}`}
+              >
+                {style.icon}
+                <span>{article.categoryLabel}</span>
+              </span>
+              <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-100/80 dark:bg-amber-950/50 text-amber-800 dark:text-amber-300 border border-amber-200 dark:border-amber-800/50">
+                <Feather className="w-3 h-3" />
+                <span>阿咕執筆中</span>
+              </span>
+            </div>
+
+            <h2 className="text-lg sm:text-xl font-bold text-stone-800 dark:text-stone-200 leading-snug">
+              {article.title}
+            </h2>
+
+            <p className="text-sm text-stone-600 dark:text-stone-400 leading-relaxed line-clamp-3">
+              {article.summary}
+            </p>
+          </div>
+
+          <div className="pt-3 border-t border-stone-200/80 dark:border-slate-800 flex items-center gap-3">
+            <div className="w-10 h-10 rounded-xl overflow-hidden shrink-0 border border-amber-200/70 dark:border-slate-700 bg-[#FAF8F5]">
+              <TychiCooImage
+                src="/images/tychicoo/writing.jpg"
+                alt="推基咕書桌執筆中"
+                variant="writing"
+                className="w-full h-full object-cover"
+              />
+            </div>
+            <span className="text-xs text-stone-500 dark:text-stone-400">
+              此題已排入信箱佇列，回信整理完成後就會拆封上架。
+            </span>
+          </div>
+        </div>
+      );
+    }
+
+    return (
+      <Link
+        key={`${article.category}-${article.slug}`}
+        href={`/qa/${article.category}/${article.slug}`}
+        className="group p-5 sm:p-6 rounded-3xl bg-white dark:bg-slate-950 border border-stone-200/90 dark:border-slate-800 hover:border-[#1B365D]/40 dark:hover:border-amber-500/50 shadow-xs hover:shadow-md transition duration-200 flex flex-col justify-between gap-4"
+      >
+        <div className="space-y-3">
+          <div className="flex items-center justify-between gap-2 flex-wrap">
+            <span
+              className={`inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-semibold border ${style.badge}`}
+            >
+              {style.icon}
+              <span>{article.categoryLabel}</span>
+            </span>
+            <span className="inline-flex items-center gap-1 text-xs text-stone-500 dark:text-stone-400">
+              <Clock className="w-3.5 h-3.5" />
+              <span>約 {article.readTimeMinutes} 分鐘閱讀</span>
+            </span>
+          </div>
+
+          {(monthStamp || article.eventContext) && (
+            <div className="flex flex-wrap items-center gap-1.5">
+              {monthStamp && (
+                <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-lg text-xs font-semibold bg-rose-100/80 dark:bg-rose-950/60 text-rose-900 dark:text-rose-200 border border-rose-200/80 dark:border-rose-800/60">
+                  <Calendar className="w-3 h-3" />
+                  <span>{monthStamp}</span>
+                </span>
+              )}
+              {article.eventContext && (
+                <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-lg text-xs font-medium bg-rose-50/80 dark:bg-rose-950/40 text-rose-800 dark:text-rose-300 border border-rose-200/70 dark:border-rose-800/50">
+                  <Globe className="w-3 h-3 text-rose-600 dark:text-rose-400" />
+                  <span>{article.eventContext}</span>
+                </span>
+              )}
+            </div>
+          )}
+
+          <h2 className="text-lg sm:text-xl font-extrabold text-stone-900 dark:text-stone-50 group-hover:text-[#1B365D] dark:group-hover:text-amber-300 transition leading-snug">
+            {article.title}
+          </h2>
+
+          <p className="text-sm text-stone-600 dark:text-stone-300 leading-relaxed line-clamp-3">
+            {article.summary}
+          </p>
+        </div>
+
+        <div className="space-y-3 pt-3 border-t border-stone-100 dark:border-slate-800/80">
+          {article.tags.length > 0 && (
+            <div className="flex flex-wrap items-center gap-1.5">
+              {article.tags.slice(0, 4).map((tag) => (
+                <span
+                  key={tag}
+                  className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-xs bg-stone-100 dark:bg-slate-900 text-stone-600 dark:text-stone-400"
+                >
+                  <Tag className="w-2.5 h-2.5" />
+                  {tag}
+                </span>
+              ))}
+            </div>
+          )}
+
+          <div className="flex items-center justify-between text-xs sm:text-sm font-semibold text-[#1B365D] dark:text-amber-400">
+            <span className="inline-flex items-center gap-1.5">
+              <BookOpen className="w-3.5 h-3.5" />
+              <span>拆封閱讀回信</span>
+            </span>
+            <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+          </div>
+        </div>
+      </Link>
+    );
+  };
 
   return (
     <div className="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-8">
@@ -260,7 +442,7 @@ export function QAListViewer({ categories, articles }: QAListViewerProps) {
       </section>
 
       {/* Featured Timely Dispatches */}
-      {selectedCategory === "all" && !searchQuery.trim() && featuredArticles.length > 0 && (
+      {isShowcaseMode && featuredArticles.length > 0 && (
         <section className="space-y-3">
           <div className="flex items-center gap-2 text-xs sm:text-sm font-bold text-rose-800 dark:text-rose-300 px-1">
             <Newspaper className="w-4 h-4 text-rose-600 dark:text-rose-400" />
@@ -271,8 +453,8 @@ export function QAListViewer({ categories, articles }: QAListViewerProps) {
               const monthStamp = formatCurrentAffairsMonth(article);
               return (
                 <Link
-                  key={`featured-${article.slug}`}
-                  href={`/qa/${article.slug}`}
+                  key={`featured-${article.category}-${article.slug}`}
+                  href={`/qa/${article.category}/${article.slug}`}
                   className="group p-5 sm:p-6 rounded-3xl bg-gradient-to-br from-rose-50/90 via-white to-amber-50/50 dark:from-rose-950/30 dark:via-slate-950 dark:to-slate-900 border border-rose-200/80 dark:border-rose-900/60 hover:border-rose-400/80 dark:hover:border-rose-700 shadow-xs hover:shadow-md transition flex flex-col sm:flex-row sm:items-center justify-between gap-4"
                 >
                   <div className="space-y-2">
@@ -284,11 +466,12 @@ export function QAListViewer({ categories, articles }: QAListViewerProps) {
                       {monthStamp && (
                         <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-rose-100/80 dark:bg-rose-950/60 text-rose-900 dark:text-rose-200 border border-rose-200/80 dark:border-rose-800/60">
                           <Calendar className="w-3 h-3 text-rose-600 dark:text-rose-400" />
-                          <span>提問時間 {monthStamp}</span>
+                          <span>{monthStamp}</span>
                         </span>
                       )}
                       {article.eventContext && (
                         <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-medium bg-white/80 dark:bg-slate-900 text-stone-700 dark:text-stone-300 border border-stone-200 dark:border-slate-700">
+                          <Globe className="w-3 h-3 text-rose-600 dark:text-rose-400" />
                           <span>{article.eventContext}</span>
                         </span>
                       )}
@@ -316,152 +499,76 @@ export function QAListViewer({ categories, articles }: QAListViewerProps) {
         </section>
       )}
 
-      {/* Letters Grid */}
-      <section>
-        {filteredArticles.length === 0 ? (
-          <div className="text-center py-16 bg-white dark:bg-slate-900/50 rounded-3xl border border-dashed border-stone-300 dark:border-slate-800 space-y-3">
-            <Mail className="w-8 h-8 text-stone-400 mx-auto" />
-            <p className="text-stone-600 dark:text-stone-400 font-medium text-sm sm:text-base">
-              郵差包裡暫時找不到符合條件的信件
-            </p>
-            <button
-              onClick={() => {
-                setSearchQuery("");
-                setSelectedCategory("all");
-              }}
-              className="text-xs sm:text-sm text-[#1B365D] dark:text-amber-400 underline font-semibold cursor-pointer"
-            >
-              顯示全部信件
-            </button>
-          </div>
-        ) : (
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-            {filteredArticles.map((article) => {
-              const cat = categoryMap.get(article.category);
-              const style = getCategoryAccent(cat?.accent);
-              const isPublished = article.status === "published";
-              const monthStamp = formatCurrentAffairsMonth(article);
-
-              if (!isPublished) {
-                return (
-                  <div
-                    key={article.slug}
-                    className="p-5 sm:p-6 rounded-3xl bg-stone-100/70 dark:bg-slate-900/60 border border-dashed border-stone-300 dark:border-slate-800 flex flex-col justify-between gap-4"
-                  >
-                    <div className="space-y-3">
-                      <div className="flex items-center justify-between gap-2 flex-wrap">
+      {/* Letters Grid or Category Showcase */}
+      {isShowcaseMode ? (
+        <div className="space-y-10">
+          {categoryShowcases.map(
+            ({ category, totalCount, publishedCount, upcomingCount, picks }) => {
+              if (picks.length === 0) return null;
+              const style = getCategoryAccent(category.accent);
+              return (
+                <section key={category.id} className="space-y-4">
+                  <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 pb-2 border-b border-stone-200/80 dark:border-slate-800">
+                    <div className="space-y-1">
+                      <div className="flex flex-wrap items-center gap-2">
                         <span
-                          className={`inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-semibold border ${style.badge}`}
+                          className={`inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold border ${style.badge}`}
                         >
                           {style.icon}
-                          <span>{article.categoryLabel}</span>
+                          <span>{category.name}</span>
                         </span>
-                        <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-100/80 dark:bg-amber-950/50 text-amber-800 dark:text-amber-300 border border-amber-200 dark:border-amber-800/50">
-                          <Feather className="w-3 h-3" />
-                          <span>阿咕執筆中</span>
+                        <span className="text-xs text-stone-500 dark:text-stone-400">
+                          已回信 {publishedCount} 封
+                          {upcomingCount > 0 ? `・執筆中 ${upcomingCount} 封` : ""}
                         </span>
                       </div>
-
-                      <h2 className="text-lg sm:text-xl font-bold text-stone-800 dark:text-stone-200 leading-snug">
-                        {article.title}
-                      </h2>
-
-                      <p className="text-sm text-stone-600 dark:text-stone-400 leading-relaxed line-clamp-3">
-                        {article.summary}
+                      <p className="text-xs sm:text-sm text-stone-600 dark:text-stone-400">
+                        {category.description}
                       </p>
                     </div>
 
-                    <div className="pt-3 border-t border-stone-200/80 dark:border-slate-800 flex items-center gap-3">
-                      <div className="w-10 h-10 rounded-xl overflow-hidden shrink-0 border border-amber-200/70 dark:border-slate-700 bg-[#FAF8F5]">
-                        <TychiCooImage
-                          src="/images/tychicoo/writing.jpg"
-                          alt="推基咕書桌執筆中"
-                          variant="writing"
-                          className="w-full h-full object-cover"
-                        />
-                      </div>
-                      <span className="text-xs text-stone-500 dark:text-stone-400">
-                        此題已排入信箱佇列，回信整理完成後就會拆封上架。
-                      </span>
-                    </div>
-                  </div>
-                );
-              }
-
-              return (
-                <Link
-                  key={article.slug}
-                  href={`/qa/${article.slug}`}
-                  className="group p-5 sm:p-6 rounded-3xl bg-white dark:bg-slate-950 border border-stone-200/90 dark:border-slate-800 hover:border-[#1B365D]/40 dark:hover:border-amber-500/50 shadow-xs hover:shadow-md transition duration-200 flex flex-col justify-between gap-4"
-                >
-                  <div className="space-y-3">
-                    <div className="flex items-center justify-between gap-2 flex-wrap">
-                      <span
-                        className={`inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-semibold border ${style.badge}`}
-                      >
-                        {style.icon}
-                        <span>{article.categoryLabel}</span>
-                      </span>
-                      <span className="inline-flex items-center gap-1 text-xs text-stone-500 dark:text-stone-400">
-                        <Clock className="w-3.5 h-3.5" />
-                        <span>約 {article.readTimeMinutes} 分鐘閱讀</span>
-                      </span>
-                    </div>
-
-                    {(monthStamp || article.eventContext) && (
-                      <div className="flex flex-wrap items-center gap-1.5">
-                        {monthStamp && (
-                          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-lg text-xs font-semibold bg-rose-100/80 dark:bg-rose-950/60 text-rose-900 dark:text-rose-200 border border-rose-200/80 dark:border-rose-800/60">
-                            <Calendar className="w-3 h-3" />
-                            <span>提問時間 {monthStamp}</span>
-                          </span>
-                        )}
-                        {article.eventContext && (
-                          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-lg text-xs font-medium bg-rose-50/80 dark:bg-rose-950/40 text-rose-800 dark:text-rose-300 border border-rose-200/70 dark:border-rose-800/50">
-                            <span>{article.eventContext}</span>
-                          </span>
-                        )}
-                      </div>
-                    )}
-
-                    <h2 className="text-lg sm:text-xl font-extrabold text-stone-900 dark:text-stone-50 group-hover:text-[#1B365D] dark:group-hover:text-amber-300 transition leading-snug">
-                      {article.title}
-                    </h2>
-
-                    <p className="text-sm text-stone-600 dark:text-stone-300 leading-relaxed line-clamp-3">
-                      {article.summary}
-                    </p>
+                    <Link
+                      href={`/qa/${category.id}`}
+                      className="inline-flex items-center gap-1 text-xs sm:text-sm font-bold text-[#1B365D] dark:text-amber-400 hover:underline shrink-0 self-start sm:self-end"
+                    >
+                      <span>查看全部 {totalCount} 題</span>
+                      <ArrowRight className="w-3.5 h-3.5" />
+                    </Link>
                   </div>
 
-                  <div className="space-y-3 pt-3 border-t border-stone-100 dark:border-slate-800/80">
-                    {article.tags.length > 0 && (
-                      <div className="flex flex-wrap items-center gap-1.5">
-                        {article.tags.slice(0, 4).map((tag) => (
-                          <span
-                            key={tag}
-                            className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-xs bg-stone-100 dark:bg-slate-900 text-stone-600 dark:text-stone-400"
-                          >
-                            <Tag className="w-2.5 h-2.5" />
-                            {tag}
-                          </span>
-                        ))}
-                      </div>
-                    )}
-
-                    <div className="flex items-center justify-between text-xs sm:text-sm font-semibold text-[#1B365D] dark:text-amber-400">
-                      <span className="inline-flex items-center gap-1.5">
-                        <BookOpen className="w-3.5 h-3.5" />
-                        <span>拆封閱讀回信</span>
-                      </span>
-                      <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-                    </div>
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+                    {picks.map((article) => renderArticleCard(article))}
                   </div>
-                </Link>
+                </section>
               );
-            })}
-          </div>
-        )}
-      </section>
+            }
+          )}
+        </div>
+      ) : (
+        <section>
+          {filteredArticles.length === 0 ? (
+            <div className="text-center py-16 bg-white dark:bg-slate-900/50 rounded-3xl border border-dashed border-stone-300 dark:border-slate-800 space-y-3">
+              <Mail className="w-8 h-8 text-stone-400 mx-auto" />
+              <p className="text-stone-600 dark:text-stone-400 font-medium text-sm sm:text-base">
+                郵差包裡暫時找不到符合條件的信件
+              </p>
+              <button
+                onClick={() => {
+                  setSearchQuery("");
+                  setSelectedCategory("all");
+                }}
+                className="text-xs sm:text-sm text-[#1B365D] dark:text-amber-400 underline font-semibold cursor-pointer"
+              >
+                顯示全部信件
+              </button>
+            </div>
+          ) : (
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+              {filteredArticles.map((article) => renderArticleCard(article))}
+            </div>
+          )}
+        </section>
+      )}
     </div>
   );
 }
