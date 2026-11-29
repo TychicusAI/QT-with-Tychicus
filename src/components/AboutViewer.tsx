@@ -629,47 +629,60 @@ export function AboutViewer() {
             </Link>
           </div>
         </section>
+        {/* 7. Copyright & Licensing */}
+        <section
+          id="copyright"
+          className="scroll-mt-24 p-6 sm:p-8 rounded-3xl bg-white dark:bg-stone-900/70 border border-stone-200 dark:border-stone-800 space-y-5"
+        >
+          <div className="space-y-1.5">
+            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-purple-700 dark:text-purple-400">
+              <ShieldCheck className="w-4 h-4" />
+              <span>Copyright &amp; Licensing</span>
+            </div>
+            <h2 className="text-xl sm:text-2xl font-extrabold tracking-tight text-stone-900 dark:text-stone-100">
+              版權與授權說明
+            </h2>
+          </div>
+
+          <div className="space-y-4 text-sm text-stone-600 dark:text-stone-400 leading-relaxed">
+            <div className="space-y-1">
+              <h3 className="font-bold text-stone-800 dark:text-stone-200">
+                1. 原創內容與語音伴讀授權（CC BY-NC-SA 4.0）
+              </h3>
+              <p>
+                © 2026 靈修推基古 (QT with Tychicus)。除另有註明外，本站原創之每日靈修專文、釋經深研、阿咕信箱回信、結構圖解與語音伴讀檔案，均採用{" "}
+                <a
+                  href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hant"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold text-purple-700 dark:text-purple-300 underline decoration-purple-300 dark:decoration-purple-700 underline-offset-2 hover:text-purple-900 dark:hover:text-purple-200 transition"
+                >
+                  創用 CC 姓名標示─非商業性─相同方式分享 4.0 國際（CC BY-NC-SA 4.0）
+                </a>{" "}
+                授權條款釋出。歡迎個人、小組與教會免費轉載、列印、分享或改編作為非商業牧養與查經教材；使用時請註明出處「靈修推基古 (QT with Tychicus)」並附上原文連結，改作版本亦須以相同條款分享，且不得用於商業營利。
+              </p>
+            </div>
+
+            <div className="space-y-1">
+              <h3 className="font-bold text-stone-800 dark:text-stone-200">
+                2. 聖經經文與參考書目歸屬
+              </h3>
+              <p>
+                本站引用之聖經經文除另有註明外，均取自《和合本》／《新標點和合本》，其經文著作權歸原出版單位（聯合聖經公會）所有。釋經版、阿咕信箱與參考書目頁所引述之神學家觀點與註釋書著作，其著作權均歸原作者及原出版社所有。
+              </p>
+            </div>
+
+            <div className="space-y-1">
+              <h3 className="font-bold text-stone-800 dark:text-stone-200">
+                3. AI 輔助編撰與牧養定位說明
+              </h3>
+              <p>
+                本站內容結合聖經學術註釋書研究、人工編輯審校與 AI 輔助編撰及語音合成技術製作，僅供個人靈修、研經與查經參考，不取代地方教會的實體牧養，亦不構成專業醫療、心理諮商或法律建議。
+              </p>
+            </div>
+          </div>
+        </section>
       </main>
-
-      {/* Footer */}
-      <footer className="mt-16 border-t border-stone-200 dark:border-stone-800 bg-white/50 dark:bg-stone-950/50 py-10">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-stone-500 dark:text-stone-400">
-          <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2 text-center sm:text-left">
-            <span className="font-extrabold text-stone-800 dark:text-stone-200">
-              靈修推基古 (QT with Tychicus)
-            </span>
-            <span>•</span>
-            <span>平台架構與特色導覽</span>
-          </div>
-
-          <div className="text-center sm:text-right">
-            <Link href="/" className="hover:underline font-semibold mr-3">
-              返回靈修首頁
-            </Link>
-            <span>
-              由{" "}
-              <a
-                href="https://web.ntnu.edu.tw/~hslee/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="font-medium text-stone-700 dark:text-stone-300 hover:text-amber-600 dark:hover:text-amber-400 underline decoration-stone-300 dark:decoration-stone-700 underline-offset-2 transition"
-              >
-                李鴻欣 (Hung-Shin Lee)
-              </a>{" "}
-              使用{" "}
-              <a
-                href="https://gemini.google.com/app"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="font-medium text-stone-700 dark:text-stone-300 hover:text-amber-600 dark:hover:text-amber-400 underline decoration-stone-300 dark:decoration-stone-700 underline-offset-2 transition"
-              >
-                Gemini
-              </a>{" "}
-              製作
-            </span>
-          </div>
-        </div>
-      </footer>
     </div>
   );
 }

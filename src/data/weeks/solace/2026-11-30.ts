@@ -49,7 +49,7 @@ export const solace_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "今天如果在心裡冒出對現況的失望，或覺得「為什麼沒有像我期待的那樣好起來」，請不要責怪自己沒信心。安靜地深呼吸一次，在心裡對主耶穌輕聲說：「主啊，我今天真的有點失望，但我不想離開祢；謝謝祢不是無痛的假神，而是願意陪我流淚的真救主。",
       "audioUrl": "/audio/2026-11-30/solace/mon.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "tue",
@@ -88,7 +88,7 @@ export const solace_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "今天當家人遞給你一杯溫水、幫你蓋好被子，或是朋友傳來一句問候時，請試著不要急著說「真不好意思、一直麻煩你」而陷入自責。試著在心裡微笑著說一聲「謝謝主，透過他們把白白的恩典送到我身邊」，安然練習「單單領受愛」的功課。",
       "audioUrl": "/audio/2026-11-30/solace/tue.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "wed",
@@ -127,7 +127,7 @@ export const solace_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "如果你心裡還留著某句曾刺傷你的「好心勸勉」或「自我定罪念頭」，今天請在主面前輕輕把它從心裡放下。閉上眼睛，想像主耶穌安靜坐在你床邊，輕輕說：「孩子，不要聽那些冷冰冰的公式；我沒有在生你的氣，也沒有在懲罰你，我只是在這裡陪著你。",
       "audioUrl": "/audio/2026-11-30/solace/wed.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "thu",
@@ -166,7 +166,7 @@ export const solace_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "今天如果有任何一刻覺得體力見底、連坐著或專心聽話都吃力，請不要強迫自己硬撐「看起來很敬虔」。輕輕閉上眼睛，在心裡告訴主：「主啊，我此刻需要像以利亞一樣歇一歇，謝謝祢溫柔地守在旁邊陪我休息。",
       "audioUrl": "/audio/2026-11-30/solace/thu.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "fri",
@@ -205,7 +205,7 @@ export const solace_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "致守在病榻旁的照顧者（或彼此相伴的家人）：今天請把手輕輕攤開，在心裡把「我必須讓他快點好起來／我必須解決所有痛苦」這個沉重的責任交還給主耶穌。允許自己今天安靜休息十五分鐘，不帶任何愧疚地喝一杯溫水，知道主耶穌此刻正替你看顧著一切。",
       "audioUrl": "/audio/2026-11-30/solace/fri.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "sat",
@@ -244,7 +244,7 @@ export const solace_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "週末的此刻，請安靜閉上眼睛，在心裡輕輕默念理查·巴克斯特那句溫暖的話：「基督領我走過的暗房，沒有一間是祂未曾親自走過的。」你不必靠自己爬上任何城牆；只需安心停留在復活救主不離棄的微光裡，讓心靈得著真正的安息。",
       "audioUrl": "/audio/2026-11-30/solace/sat.mp3",
-      "hasAudio": false
+      "hasAudio": true
     }
   ],
   "publishedAt": "2026-11-30",

@@ -503,54 +503,6 @@ export function HomeContainer() {
           </div>
         </section>
       </main>
-
-      {/* Footer */}
-      <footer className="mt-16 border-t border-stone-200 dark:border-stone-800 bg-white/50 dark:bg-stone-950/50 py-10">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-stone-500 dark:text-stone-400">
-          <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2 text-center sm:text-left">
-            <span className="font-extrabold text-stone-800 dark:text-stone-200">
-              靈修推基古 (QT with Tychicus)
-            </span>
-            <span>•</span>
-            <span>青年、家庭、樂齡、宣教、微光與釋經每日研經靈修平台</span>
-          </div>
-
-          <div className="text-center sm:text-right">
-            <span>
-              由{" "}
-              <a
-                href="https://web.ntnu.edu.tw/~hslee/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="font-medium text-stone-700 dark:text-stone-300 hover:text-amber-600 dark:hover:text-amber-400 underline decoration-stone-300 dark:decoration-stone-700 underline-offset-2 transition"
-              >
-                李鴻欣 (Hung-Shin Lee)
-              </a>{" "}
-              使用{" "}
-              <a
-                href="https://gemini.google.com/app"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="font-medium text-stone-700 dark:text-stone-300 hover:text-amber-600 dark:hover:text-amber-400 underline decoration-stone-300 dark:decoration-stone-700 underline-offset-2 transition"
-              >
-                Gemini
-              </a>{" "}
-              製作
-            </span>
-            <span className="mx-2">•</span>
-            <span>
-              有任何問題請
-              <a
-                href="mailto:hungshinlee@gmail.com"
-                className="font-medium text-stone-700 dark:text-stone-300 hover:text-amber-600 dark:hover:text-amber-400 underline decoration-stone-300 dark:decoration-stone-700 underline-offset-2 transition"
-              >
-                來信
-              </a>
-              指教
-            </span>
-          </div>
-        </div>
-      </footer>
     </div>
   );
 }

@@ -149,6 +149,9 @@
    │
 步驟 6【第 4 階段：同步與檢驗】：確認 data/bible-cache.json 補全，執行 npm run sync 與 npx tsc --noEmit
        └─ 自動校驗經文快取覆蓋率（100% 覆蓋方可通過）、解析 Markdown、生成前台 TypeScript 資料庫並通過型別編譯檢驗
+   │
+步驟 7【第 6 階段：部署上線與搜尋引擎通知】：執行 npm run build 並 git push origin main 觸發 Vercel 部署
+       └─ 等待 Vercel 部署完成後，執行 npm run indexnow（若為新增阿咕信箱則執行 npm run indexnow -- --qa <slug>）主動通知 Bing 即時收錄
 ```
 
 ### ⚡ 一鍵觸發專屬技能（Recommended Shortcut）
@@ -255,3 +258,38 @@ npm run tts -- --version exegesis     # 釋經版
    * 頂層：聖經神學專用核心辭典（`DEVOTIONAL_LEXICON`）。
 3. **音節邊界空格規範（不得移除音節間的空格，防吃字與發音形變）**。
 4. **文本寫作與排版鐵律（外文退居括弧原則，確保 TTS 零外文發音事故）**。
+
+---
+
+### 第 6 階段：部署上線與搜尋引擎通知（Deployment & IndexNow Notification）
+
+專案已內建動態 `src/app/sitemap.ts`（`/sitemap.xml`）、`src/app/robots.ts`（`/robots.txt`）與 Bing IndexNow 通知腳本（`scripts/submit-indexnow.mjs`，驗證金鑰檔位於 `public/a4e7c91f2b8d40639e5a1d7c3f8b20e4.txt`）。
+
+> **部署指令固定提醒規範（Mandatory Post-Deploy Reminder）**：  
+> 每當完成本週靈修、新增「阿咕信箱」問答，或使用者詢問「更新網站的指令」時，**必須固定附上部署完成後的 `npm run indexnow` 步驟**，確保新上線頁面能即時通知 Bing 與其他支援 IndexNow 的搜尋引擎。
+
+1. **推送至 GitHub 觸發 Vercel 部署**：
+   ```bash
+   cd /Users/winston/Repo/QT-with-Tychicus
+   npm run build
+   git add .
+   git commit -m "feat: publish <YYYY-MM-DD> devotionals"
+   git push origin main
+   ```
+2. **等待 Vercel 部署完成（約 1 分鐘）後，執行 IndexNow 通知**：
+   ```bash
+   # 每週新靈修上線（預設送出最新週次六大軌道 36 頁 + 首頁 + /archive + /qa）
+   npm run indexnow
+
+   # 新增「阿咕信箱」回信上線（省略 <slug> 則自動送出最新一篇）
+   npm run indexnow -- --qa <slug>
+
+   # 補送特定週次
+   npm run indexnow -- --week <YYYY-MM-DD>
+
+   # 首次上線或全站大改版時使用（送出全站所有頁面）
+   npm run indexnow -- --all
+
+   # 僅預覽將提交的網址，不實際發送請求
+   npm run indexnow -- --dry-run
+   ```

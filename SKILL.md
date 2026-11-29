@@ -107,12 +107,13 @@ For each target deliverable (Youth / Family / Encore / Mission / Solace / Exeges
 3.  Append each completed day cleanly to `data/<YYYY-MM-DD>/qt_*.md`.
 4.  Bible Cache Maintenance: Ensure all extended study scripture references are populated in `data/bible-cache.json` with full CUV text. Never use literal double-backslash `\\n` strings; use standard newline characters.
 
-### Phase 4: Database Sync and Verification
+### Phase 4: Database Sync, Verification, and Deployment Handoff
 
 1.  Verify word counts for all daily messages (must reach 1,800–2,200 words across 12–15 paragraphs).
 2.  Execute sync script in project root: Run command: `npm run sync` Confirm that all extended study scriptures exist in `data/bible-cache.json` (100% coverage required by sync script) and TypeScript database files under `src/data/weeks/` are successfully regenerated.
 3.  Execute type check: Run command: `npx tsc --noEmit` Verify 0 type compilation errors.
 4.  Report completion to user with daily word count stats and clickable markdown links to created files.
+5.  Deployment & IndexNow Reminder: Whenever providing website update or deployment commands (`npm run build`, `git add .`, `git commit`, `git push origin main`), ALWAYS remind the user to run `npm run indexnow` after Vercel finishes deploying (or `npm run indexnow -- --qa <slug>` when publishing QA articles, and `npm run indexnow -- --all` on initial launch) to notify Bing and IndexNow-compatible search engines.
 
 ## Critical Rules and Gotchas
 
@@ -129,3 +130,4 @@ For each target deliverable (Youth / Family / Encore / Mission / Solace / Exeges
       1. Single Placeholder: Exactly one `<!-- CHART:<chart-id> -->` per day, never duplicate.
       2. HTML + Tailwind Grid/Flex Cards (No Fixed SVG Text Boxes): Build all cards, borders, badges, and CJK + Greek text using responsive HTML/Tailwind (`grid`/`flex`/`break-words`) with `lucide-react` arrows so text wraps naturally and never overflows.
       3. No Raw Markdown Asterisks in JSX Text: Use `<span className="italic">...</span>` or `<em>...</em>` for Greek italics and full `dark:` classes for dark mode.
+  - Post-Deployment IndexNow Notification: Whenever giving website update or deployment commands, always include running `npm run indexnow` (or `npm run indexnow -- --qa <slug>` for 阿咕信箱 updates) after Vercel finishes deploying so Bing and IndexNow-compatible search engines index the newly published URLs promptly.

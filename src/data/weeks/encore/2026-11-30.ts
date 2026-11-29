@@ -49,7 +49,7 @@ export const encore_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "走過這許多年日的信仰旅程，如果回頭對照年輕時的自己，你覺得自己對主的愛是否正慢慢從「求主賜下平安順遂的城堡」，沉澱為「單單要主自己」？此刻有哪一樣外在的牽掛，是你可以練習輕輕放下、好更純一地親近基督的？",
       "audioUrl": "/audio/2026-11-30/encore/mon.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "tue",
@@ -88,7 +88,7 @@ export const encore_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "在與成年兒女或職場後輩相處時，有沒有哪一件事是你出於愛而付出，心裡卻隱約期待對方「應該聽我的、照我方式做」的？你願意如何練習像成熟的竹枝般溫柔退後一步，把「白白成全的祝福」送給他們？",
       "audioUrl": "/audio/2026-11-30/encore/tue.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "wed",
@@ -127,7 +127,7 @@ export const encore_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "在充滿轉傳訊息與網路影片的日常裡，你如何分辨哪些資訊或信仰教導是「真實造就生命」，哪些只是「披著光明外衣的包裝」？在你與親友團契的互動裡，是否也能安心卸下維持完美的壓力，做一個真實坦蕩的自己？",
       "audioUrl": "/audio/2026-11-30/encore/wed.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "thu",
@@ -166,7 +166,7 @@ export const encore_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "回想最近與成年兒女或教會年輕同工意見不同的一次互動，你覺得自己當時比較像「急於糾正掌控的前輩」，還是像「願意先傾聽、尊重界線的溫柔同行者」？下一次對話時，你可以怎樣多留一點空間給對方？",
       "audioUrl": "/audio/2026-11-30/encore/thu.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "fri",
@@ -205,7 +205,7 @@ export const encore_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "此刻壓在你心頭、最讓你「掛心」甚至夜裡睡不著的人或事是什麼？今天你願不願意把這份焦慮寫下來，刻意從「擔心與想伸手干預」，轉化為一場交託給主的安靜代禱？",
       "audioUrl": "/audio/2026-11-30/encore/fri.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "sat",
@@ -244,7 +244,7 @@ export const encore_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "回顧前半生，有沒有哪一段曾讓你覺得狼狽、不夠體面或留下遺憾的「大馬色筐子往事」，如今回頭看，卻發現神正是在那裡救了你、保護了你？面對現在的體力與生活界限，你願意把哪一頂「爬城牆的壓力」輕輕交給主？",
       "audioUrl": "/audio/2026-11-30/encore/sat.mp3",
-      "hasAudio": false
+      "hasAudio": true
     }
   ],
   "publishedAt": "2026-11-30",

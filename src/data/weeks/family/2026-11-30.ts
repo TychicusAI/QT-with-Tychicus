@@ -49,7 +49,7 @@ export const family_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "如果全家人今天坐下來聊聊，你們覺得過去這段時間，我們在家裡比較常把耶穌當成「幫忙實現願望與保護順遂的靠山」，還是「我們真心想認識、一起愛慕的救主」？最近有哪些外在的聲音或壓力，最容易分散我們全家人的心？",
       "audioUrl": "/audio/2026-11-30/family/mon.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "tue",
@@ -88,7 +88,7 @@ export const family_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "在家裡的日常互動中，我們是否曾不小心把對家人的付出，變成了要求對方「聽話」或「回報」的隱形帳單？這週有沒有一件具體的小事，是父母或孩子願意不附帶任何條件、單純為了讓對方開心而彎腰去做的？",
       "audioUrl": "/audio/2026-11-30/family/tue.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "wed",
@@ -127,7 +127,7 @@ export const family_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "坦白說，我們全家人覺得自己在「外人面前」和「關起家門後」，表現落差最大的是哪一方面（例如說話語氣、耐心、或承認錯誤的態度）？我們可以怎樣溫柔地互相提醒，讓家裡成為可以誠實做自己、卻又彼此尊重的安全空間？",
       "audioUrl": "/audio/2026-11-30/family/wed.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "thu",
@@ -166,7 +166,7 @@ export const family_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "回想最近家裡發生的一次爭執或冷戰，當時有沒有哪一句話或哪一種態度，讓對方覺得「被控制」或「被打臉」了？如果時光倒流，我們全家可以怎樣用更尊重彼此尊嚴的方式，把心裡真正擔心的事說出來？",
       "audioUrl": "/audio/2026-11-30/family/thu.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "fri",
@@ -205,7 +205,7 @@ export const family_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "最近這段日子裡，你覺得家裡哪一位成員（爸爸、媽媽或孩子）正默默扛著最多別人看不見的壓力或疲憊？今晚你可以用哪一句具體的肯定，或哪一個貼心的行動，讓他知道「我看見你的辛苦了，我願意陪你一起分擔」？",
       "audioUrl": "/audio/2026-11-30/family/fri.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "sat",
@@ -244,7 +244,7 @@ export const family_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "在我們家裡，父母與孩子是否覺得「承認自己做不到、害怕或犯錯」是一件安全的事？今天週末，大家願不願意輪流分享一件自己最近感到無力或有點狼狽的「大馬色筐子時刻」，並一起為彼此禱告？",
       "audioUrl": "/audio/2026-11-30/family/sat.mp3",
-      "hasAudio": false
+      "hasAudio": true
     }
   ],
   "publishedAt": "2026-11-30",

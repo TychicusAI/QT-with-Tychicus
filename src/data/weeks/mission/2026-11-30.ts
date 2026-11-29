@@ -49,7 +49,7 @@ export const mission_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "無論你正身處跨文化現場，還是在本地職場與社區與未信鄰舍互動，你覺得在向身邊的人分享信仰時，最容易為了「好聽、好接受」而悄悄稀釋掉福音的哪一部分？你該如何在不失去溫柔的前提下，守住十字架的純一與真實？",
       "audioUrl": "/audio/2026-11-30/mission/mon.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "tue",
@@ -88,7 +88,7 @@ export const mission_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "檢視你平日對待身邊跨文化鄰舍（如外籍看護、新住民、留學生）或支持宣教士的態度，裡面是否藏著一絲「施捨者」的優越感或對果效的掌控欲？這週你可以採取哪一個具體的小行動，以平等尊重的夥伴姿態，向一位異質鄰舍或前線工人表達白白的愛？",
       "audioUrl": "/audio/2026-11-30/mission/tue.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "wed",
@@ -127,7 +127,7 @@ export const mission_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "無論你是前線工人還是本地教會的守望者，我們在分享或聆聽宣教見證與日常服事時，是否暗中承受著「必須講出成功與亮眼數據」的無形壓力？我們可以如何建立一個更安全、允許分享真實掙扎而不必「變裝」的代禱群體？",
       "audioUrl": "/audio/2026-11-30/mission/wed.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "thu",
@@ -166,7 +166,7 @@ export const mission_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "在我們教會支持前線宣教的習慣裡，或是在你個人與外籍移工、新住民等弱勢鄰舍的日常接觸中，有沒有任何隱微的「高人一等」或「家長式掌控」需要被十字架拆毀？你可以如何用更尊重對方尊嚴的方式與他們同行？",
       "audioUrl": "/audio/2026-11-30/mission/thu.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "fri",
@@ -205,7 +205,7 @@ export const mission_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "當我們想到跨文化前線工人正在經歷身心消耗、孤單或為初信群體日夜掛心時，你和你的小組目前有沒有固定認領代禱的宣教士家庭？這週你可以採取哪一個具體的關懷行動（如寫一封真誠的問候信、了解他們的實際需要並代禱），讓他們真實感受到後方肢體與他們同感軟弱？",
       "audioUrl": "/audio/2026-11-30/mission/fri.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "sat",
@@ -244,7 +244,7 @@ export const mission_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "在參與宣教代禱、跨文化服事或日常向未信鄰舍作見證的路上，你有沒有過像雷蒙·盧爾在港口退縮、或像保羅在筐子裡逃亡般感到「軟弱狼狽」的時刻？看見神如何使用反英雄的軟弱器皿推動萬國救恩，如何重新點燃你在日常使命中的盼望與勇氣？",
       "audioUrl": "/audio/2026-11-30/mission/sat.mp3",
-      "hasAudio": false
+      "hasAudio": true
     }
   ],
   "publishedAt": "2026-11-30",

@@ -66,6 +66,9 @@ npm run dev
 # 5. 構建生產版本（靜態預渲染 SSG）
 npm run build
 npm run start
+
+# 6. 推送部署上線後，通知 Bing / IndexNow 收錄最新頁面
+npm run indexnow
 ```
 
 瀏覽器打開 `http://localhost:3000` 即可預覽。
@@ -146,6 +149,15 @@ npm run tts
 
 # 2. 自動同步前台資料
 npm run sync
+
+# 3. 驗證建置並推送至 GitHub 觸發 Vercel 部署
+npm run build
+git add .
+git commit -m "feat: add new weekly devotionals"
+git push origin main
+
+# 4. 等 Vercel 部署完成後，通知 Bing / IndexNow 收錄最新頁面
+npm run indexnow
 ```
 
 系統在 `npm run dev` 或 `npm run build` 時，會**全自動解析該目錄下的兩份 Markdown 檔案，自動生成雙版本的 TypeScript 型別定義、音檔掛載與 12 個靜態預渲染閱讀頁面**！
@@ -209,6 +221,29 @@ npm run sync
 
 ---
 
+## 🔍 SEO 與搜尋引擎收錄（Sitemap、Robots 與 IndexNow）
+
+專案已內建完整的搜尋引擎索引支援：
+* **自動網站地圖與爬蟲規則**：`src/app/sitemap.ts` 與 `src/app/robots.ts` 會在建置時自動生成 `/sitemap.xml`（涵蓋首頁、歷週存檔、六大軌道靈修頁、阿咕信箱與參考書目）與 `/robots.txt`。
+* **環境變數支援**：可於 Vercel 設定 `NEXT_PUBLIC_SITE_URL`（更換自訂網域時）與 `GOOGLE_SITE_VERIFICATION`（Google Search Console HTML 驗證碼）。
+* **Bing / IndexNow 即時通知**：每次 `git push origin main` 並**等待 Vercel 部署完成後**，執行以下指令即可主動通知 Bing 收錄最新內容：
+
+```bash
+# 每週發布新靈修後（預設送出最新週次六大軌道 + 首頁 + /archive + /qa）
+npm run indexnow
+
+# 發布新「阿咕信箱」回信後（省略 slug 則自動送出最新一篇）
+npm run indexnow -- --qa <slug>
+
+# 首次上線或全站大改版時（送出全站所有頁面）
+npm run indexnow -- --all
+
+# 僅預覽將送出的網址，不實際發送
+npm run indexnow -- --dry-run
+```
+
+---
+
 ## 📂 目錄結構
 
 ```text
@@ -223,20 +258,24 @@ QT-with-Tychicus/
 │       ├── qt_for_youth.md       # 青年版週一至週六材料
 │       └── qt_for_family.md      # 家庭版週一至週六材料
 ├── public/
+│   ├── a4e7c91f2b8d40639e5a1d7c3f8b20e4.txt # IndexNow 網站所有權驗證金鑰檔
 │   └── audio/                    # 由 F5-TTS 生成之 MP3 靜態音檔
 │       └── 2026-10-05/
 │           ├── youth/            # mon.mp3, tue.mp3 ...
 │           └── family/           # mon.mp3, tue.mp3 ...
 ├── scripts/
 │   ├── generate-tts.mjs          # F5-TTS 文本清洗與批次生成主調度器
+│   ├── submit-indexnow.mjs       # Bing / IndexNow 自動通知腳本
 │   ├── synthesize-f5.py          # F5-TTS MLX 在地批次合成與切句輔助器
-│   └── sync-markdown.mjs         # 雙版本智慧同步與音檔元資料關聯腳本
+│   └── sync-markdown.mjs         # 多版本智慧同步與音檔元資料關聯腳本
 ├── src/
 │   ├── app/                      # Next.js App Router
 │   │   ├── devotional/[version]/[weekId]/[dayId]/ # 每日閱讀頁（SSG 靜態預渲染）
 │   │   ├── globals.css           # 全域紙感美學與深色模式
-│   │   ├── layout.tsx            # 根版面配置
-│   │   └── page.tsx              # 首頁入口
+│   │   ├── layout.tsx            # 根版面配置（含 SEO metadata 與 Search Console 驗證）
+│   │   ├── page.tsx              # 首頁入口
+│   │   ├── robots.ts             # 自動產生 /robots.txt
+│   │   └── sitemap.ts            # 自動產生 /sitemap.xml
 │   ├── components/               # UI 組件（AudioPlayer、雙版切換、卡片、計時器等）
 │   │   └── AudioPlayer.tsx       # 膠囊展開式語音播放器與吸底懸浮條
 │   ├── data/weeks/               # 由腳本自動生成的週次資料庫 (youth & family)

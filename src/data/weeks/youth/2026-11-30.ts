@@ -205,7 +205,7 @@ export const youth_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "如果你把人生最引以為傲的學歷、職稱與成就先放一邊，你過去曾為了信仰、公義或身邊軟弱的人，留下過什麼「真實付上代價的印記」？目前身邊有沒有一位正處在軟弱或跌倒中的朋友，是神邀請你不再保持安全距離、願意為他真實掛心禱告的？",
       "audioUrl": "/audio/2026-11-30/youth/fri.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "sat",
@@ -244,7 +244,7 @@ export const youth_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "最近在你的生活、工作或信仰裡，有沒有哪一件事是你其實已經撐得很累，卻為了維護「我沒問題、我很強」的形象而遲遲不肯承認軟弱、也不願向神或肢體求助的？你願意今天把哪一個「完美英雄包袱」放進大馬色的筐子裡交託給主？",
       "audioUrl": "/audio/2026-11-30/youth/sat.mp3",
-      "hasAudio": false
+      "hasAudio": true
     }
   ],
   "publishedAt": "2026-11-30",
