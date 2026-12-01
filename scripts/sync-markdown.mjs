@@ -19,6 +19,50 @@ if (fs.existsSync(bibleCachePath)) {
 
 const missingCacheVerses = [];
 const forbiddenIllustrationAttributions = [];
+const wordCountReports = [];
+
+const PURE_CJK_TARGETS = {
+  lifestyle: { min: 1750, max: 2050, label: "生活軌" },
+  exegesis: { min: 2100, max: 2500, label: "釋經版" },
+};
+
+function countPureChineseChars(text) {
+  if (!text) return 0;
+  const matches = text.match(/[\u4e00-\u9fff]/g);
+  return matches ? matches.length : 0;
+}
+
+function getWordCountTarget(version) {
+  return version === "exegesis" ? PURE_CJK_TARGETS.exegesis : PURE_CJK_TARGETS.lifestyle;
+}
+
+function summarizeWeekWordCount(weekObj) {
+  const target = getWordCountTarget(weekObj.version);
+  const dayCounts = weekObj.days.map((d) => {
+    const cjk = countPureChineseChars(d.message);
+    const status = cjk < target.min ? "short" : cjk > target.max ? "long" : "ok";
+    return { dayLabel: d.dayLabel, cjk, total: d.message.length, status };
+  });
+  const avgCjk = dayCounts.length
+    ? Math.round(dayCounts.reduce((sum, d) => sum + d.cjk, 0) / dayCounts.length)
+    : 0;
+  const minCjk = dayCounts.length ? Math.min(...dayCounts.map((d) => d.cjk)) : 0;
+  const maxCjk = dayCounts.length ? Math.max(...dayCounts.map((d) => d.cjk)) : 0;
+  const outOfRange = dayCounts.filter((d) => d.status !== "ok");
+  const summary = {
+    weekId: weekObj.id,
+    version: weekObj.version,
+    isCurrent: weekObj.isCurrentWeek,
+    target,
+    avgCjk,
+    minCjk,
+    maxCjk,
+    dayCounts,
+    outOfRange,
+  };
+  wordCountReports.push(summary);
+  return summary;
+}
 
 const FORBIDDEN_ILLUSTRATION_BOOKS = [
   "最佳講道例證集",
@@ -422,7 +466,8 @@ for (const item of items) {
         )};\n`,
         "utf-8"
       );
-      console.log(`✓ [Youth] Generated ${outTs} (${weekObj.title}, ${weekObj.days.length} days, isCurrent: ${isCurrent})`);
+      const wc = summarizeWeekWordCount(weekObj);
+      console.log(`✓ [Youth] Generated ${outTs} (${weekObj.title}, ${weekObj.days.length} days, 純中文 avg ${wc.avgCjk} 字 [${wc.minCjk}–${wc.maxCjk}], isCurrent: ${isCurrent})`);
       youthWeeks.push({ weekId, varName });
     }
 
@@ -442,7 +487,8 @@ for (const item of items) {
         )};\n`,
         "utf-8"
       );
-      console.log(`✓ [Family] Generated ${outTs} (${weekObj.title}, ${weekObj.days.length} days, isCurrent: ${isCurrent})`);
+      const wc = summarizeWeekWordCount(weekObj);
+      console.log(`✓ [Family] Generated ${outTs} (${weekObj.title}, ${weekObj.days.length} days, 純中文 avg ${wc.avgCjk} 字 [${wc.minCjk}–${wc.maxCjk}], isCurrent: ${isCurrent})`);
       familyWeeks.push({ weekId, varName });
     }
 
@@ -462,7 +508,8 @@ for (const item of items) {
         )};\n`,
         "utf-8"
       );
-      console.log(`✓ [Encore] Generated ${outTs} (${weekObj.title}, ${weekObj.days.length} days, isCurrent: ${isCurrent})`);
+      const wc = summarizeWeekWordCount(weekObj);
+      console.log(`✓ [Encore] Generated ${outTs} (${weekObj.title}, ${weekObj.days.length} days, 純中文 avg ${wc.avgCjk} 字 [${wc.minCjk}–${wc.maxCjk}], isCurrent: ${isCurrent})`);
       encoreWeeks.push({ weekId, varName });
     }
 
@@ -482,7 +529,8 @@ for (const item of items) {
         )};\n`,
         "utf-8"
       );
-      console.log(`✓ [Mission] Generated ${outTs} (${weekObj.title}, ${weekObj.days.length} days, isCurrent: ${isCurrent})`);
+      const wc = summarizeWeekWordCount(weekObj);
+      console.log(`✓ [Mission] Generated ${outTs} (${weekObj.title}, ${weekObj.days.length} days, 純中文 avg ${wc.avgCjk} 字 [${wc.minCjk}–${wc.maxCjk}], isCurrent: ${isCurrent})`);
       missionWeeks.push({ weekId, varName });
     }
 
@@ -502,7 +550,8 @@ for (const item of items) {
         )};\n`,
         "utf-8"
       );
-      console.log(`✓ [Solace] Generated ${outTs} (${weekObj.title}, ${weekObj.days.length} days, isCurrent: ${isCurrent})`);
+      const wc = summarizeWeekWordCount(weekObj);
+      console.log(`✓ [Solace] Generated ${outTs} (${weekObj.title}, ${weekObj.days.length} days, 純中文 avg ${wc.avgCjk} 字 [${wc.minCjk}–${wc.maxCjk}], isCurrent: ${isCurrent})`);
       solaceWeeks.push({ weekId, varName });
     }
 
@@ -522,7 +571,8 @@ for (const item of items) {
         )};\n`,
         "utf-8"
       );
-      console.log(`✓ [Exegesis] Generated ${outTs} (${weekObj.title}, ${weekObj.days.length} days, isCurrent: ${isCurrent})`);
+      const wc = summarizeWeekWordCount(weekObj);
+      console.log(`✓ [Exegesis] Generated ${outTs} (${weekObj.title}, ${weekObj.days.length} days, 純中文 avg ${wc.avgCjk} 字 [${wc.minCjk}–${wc.maxCjk}], isCurrent: ${isCurrent})`);
       exegesisWeeks.push({ weekId, varName });
     }
   }
@@ -575,6 +625,32 @@ if (forbiddenIllustrationAttributions.length > 0) {
   process.exit(1);
 } else {
   console.log("✓ [Illustration Attribution Verified] 所有信息正文均符合《喻道推基古》去出處化規範！");
+}
+
+// Pure Chinese Word Count Check (Soft Warning for Latest Week)
+const latestWeekReports = wordCountReports.filter((r) => r.isCurrent);
+if (latestWeekReports.length > 0) {
+  const latestWarnings = latestWeekReports.flatMap((r) =>
+    r.outOfRange.map((d) => ({ ...d, weekId: r.weekId, version: r.version, target: r.target }))
+  );
+  console.log(`\n📊 [Pure Chinese Word Count — 最新週次 ${latestWeekId}]`);
+  console.log(`   標準區間：生活軌 ${PURE_CJK_TARGETS.lifestyle.min}–${PURE_CJK_TARGETS.lifestyle.max} 純中文字｜釋經版 ${PURE_CJK_TARGETS.exegesis.min}–${PURE_CJK_TARGETS.exegesis.max} 純中文字`);
+  for (const r of latestWeekReports) {
+    const flag = r.outOfRange.length === 0 ? "✓" : "⚠️";
+    console.log(
+      `   ${flag} ${r.version.padEnd(8)} | avg ${String(r.avgCjk).padStart(4)} 字 (${r.minCjk}–${r.maxCjk}) | 達標 ${r.dayCounts.length - r.outOfRange.length}/${r.dayCounts.length} 天`
+    );
+  }
+  if (latestWarnings.length > 0) {
+    console.warn("\n⚠️  [Word Count Warning] 以下單日【信息】純中文字數超出建議甜蜜帶：");
+    for (const w of latestWarnings) {
+      const tag = w.status === "short" ? `偏短（< ${w.target.min}）` : `偏長（> ${w.target.max}）`;
+      console.warn(`   - [${w.weekId} ${w.version} ${w.dayLabel}] ${w.cjk} 純中文字（${tag}，含標點總長 ${w.total} 字元）`);
+    }
+    console.warn("   （此為提示警示，不中斷同步；若尚未生成 TTS 音檔，建議先調整篇幅再行發布。）\n");
+  } else {
+    console.log("✓ [Word Count Verified] 最新週次所有軌道之每日【信息】均落在純中文字數甜蜜帶內！\n");
+  }
 }
 
 // Generate devotional-service.ts
