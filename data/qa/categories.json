@@ -14,31 +14,52 @@
     "pastoralNotice": false
   },
   {
-    "id": "suffering-prayer",
-    "name": "苦難、禱告與神的作為",
-    "description": "苦難的意義、禱告未蒙應允、成功神學的落差——收起翅膀，安靜陪你在神義論與低谷裡仰望主。",
+    "id": "suffering-lament",
+    "name": "苦難、哀哭與神的作為",
+    "description": "苦難的意義、哀哭與禱告未蒙應允、神沉默與成功神學的落差——收起翅膀，安靜陪你在神義論與低谷裡仰望主。",
     "accent": "slate",
     "pastoralNotice": true
   },
   {
     "id": "core-doctrine",
     "name": "核心教義與宗派差異",
-    "description": "救恩與安全感、聖靈與靈恩現象、聖禮與教會觀——持守大公教會核心正統，對次要爭議保持謙卑與釐清。",
+    "description": "救恩與安全感、聖靈與靈恩現象、聖禮與宗派分辨——持守大公教會核心正統，對次要爭議保持謙卑與釐清。",
     "accent": "navy",
     "pastoralNotice": false
   },
   {
     "id": "bible-exegesis",
     "name": "聖經難題與解經方法",
-    "description": "舊約與新約的落差、文化背景與現代應用、科學與信仰的對話——飛回第一世紀現場，打開整本聖經的救贖大故事。",
+    "description": "舊約與新約的落差、文體讀法、文化背景與現代應用——飛回第一世紀現場，打開整本聖經的救贖大故事。",
     "accent": "teal",
     "pastoralNotice": false
   },
   {
     "id": "modern-ethics",
     "name": "現代倫理與身心健康",
-    "description": "金錢與奉獻、心理健康與靈性、職場與社會議題——在當代處境裡活出第五幕的忠心即興與整全關懷。",
+    "description": "金錢與理財、婚姻與家庭、心理健康與當代倫理——在現代處境裡活出第五幕的忠心即興與整全關懷。",
     "accent": "indigo",
+    "pastoralNotice": false
+  },
+  {
+    "id": "church-life",
+    "name": "教會生活與群體事奉",
+    "description": "地方教會歸屬、服事界線、教會治理與肢體互動——在真實而不完美的信仰群體中，學習彼此相愛與健康事奉。",
+    "accent": "emerald",
+    "pastoralNotice": false
+  },
+  {
+    "id": "doubt-inquiry",
+    "name": "懷疑、探索與理性對話",
+    "description": "信仰懷疑、科學與神蹟、歷史證據與多元宗教——誠實面對尖銳提問，讓理性與信仰在對話中和平共處。",
+    "accent": "violet",
+    "pastoralNotice": false
+  },
+  {
+    "id": "spiritual-formation",
+    "name": "靈命操練與門徒日常",
+    "description": "日常禱告與靈修、安息日與呼召、分辨神旨意與屬靈節奏——在平凡的每一天裡，住進已經成就的恩典。",
+    "accent": "sky",
     "pastoralNotice": false
   }
 ]

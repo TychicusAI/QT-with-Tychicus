@@ -2,17 +2,20 @@
 
 本資料夾存放「阿咕信箱」所有信仰問答的 Markdown 檔案。只要新增或編輯 `.md` 檔案並執行 `npm run sync`（`npm run dev` 與 `npm run build` 也會自動執行），網站就會自動生成對應的靜態頁面與列表卡片。
 
-## 六大分類資料夾結構
+## 九大分類資料夾結構
 
 ```text
 data/qa/
-├── categories.json           # 六大分類名稱、說明、配色與牧養提醒設定
-├── chinese-culture/          # 一、華人文化與傳統習俗（祭祖孝道、民間禁忌、婚姻傳宗接代）
-├── suffering-prayer/         # 二、苦難、禱告與神的作為（苦難意義、禱告未應允、成功神學落差）
-├── core-doctrine/            # 三、核心教義與宗派差異（救恩安全感、聖靈靈恩、聖禮教會觀）
-├── bible-exegesis/           # 四、聖經難題與解經方法（舊新約落差、文化應用、科學與信仰）
-├── modern-ethics/            # 五、現代倫理與身心健康（金錢奉獻、心理健康、職場與社會）
-└── current-affairs/          # 六、時事快遞與公共信仰（選舉、社會熱議、時代脈動與公共事件）
+├── categories.json           # 九大分類名稱、說明、配色與牧養提醒設定
+├── current-affairs/          # 一、時事快遞與公共信仰（選舉、社會熱議、時代脈動與公共事件）
+├── chinese-culture/          # 二、華人文化與傳統習俗（祭祖孝道、民間禁忌、婚姻傳宗接代）
+├── suffering-lament/         # 三、苦難、哀哭與神的作為（苦難意義、哀哭與未蒙應允、成功神學落差）
+├── core-doctrine/            # 四、核心教義與宗派差異（救恩安全感、聖靈靈恩、聖禮與宗派分辨）
+├── bible-exegesis/           # 五、聖經難題與解經方法（舊新約落差、文體讀法、文化背景與應用）
+├── modern-ethics/            # 六、現代倫理與身心健康（金錢理財、婚姻家庭、心理健康與當代倫理）
+├── church-life/              # 七、教會生活與群體事奉（地方教會歸屬、服事界線、治理與肢體互動）
+├── doubt-inquiry/            # 八、懷疑、探索與理性對話（信仰懷疑、科學與神蹟、歷史證據與多元宗教）
+└── spiritual-formation/      # 九、靈命操練與門徒日常（日常禱告靈修、安息日與呼召、分辨神旨意）
 ```
 
 ## 單篇問答 Markdown 格式
@@ -40,5 +43,5 @@ relatedLinks:
 ```
 
 > **提示**：
-> - `suffering-prayer` 分類會自動顯示文末「溫柔的牧養提醒」小卡；若 `modern-ethics` 裡涉及心理健康／憂鬱焦慮等文章也想顯示該提醒，只需在 frontmatter 加上 `pastoralNotice: true` 即可。
+> - `suffering-lament` 分類會自動顯示文末「溫柔的牧養提醒」小卡；若其他分類裡涉及心理健康、教會傷害或憂鬱焦慮等文章也想顯示該提醒，只需在 frontmatter 加上 `pastoralNotice: true` 即可。
 > - 尚未撰寫答案的題目，只要先填寫 frontmatter（`title`、`question`、`order`）而正文留白，系統會自動標記為「阿咕執筆中（upcoming）」預告卡片；填入正文後即自動轉為正式發布（published）。

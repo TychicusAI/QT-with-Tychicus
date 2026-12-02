@@ -17,6 +17,9 @@ import {
   Newspaper,
   Calendar,
   Globe,
+  Users,
+  Lightbulb,
+  Sprout,
 } from "lucide-react";
 import { QAArticle, QACategoryConfig } from "@/types/qa";
 import { TychiCooImage } from "@/components/TychiCooImage";
@@ -71,6 +74,30 @@ function getCategoryAccent(accent?: QACategoryConfig["accent"]) {
         tabActive:
           "bg-white dark:bg-slate-800 text-rose-800 dark:text-rose-300 shadow-xs font-bold",
         icon: <Newspaper className="w-3.5 h-3.5 text-rose-600 dark:text-rose-400" />,
+      };
+    case "emerald":
+      return {
+        badge:
+          "bg-emerald-100/90 dark:bg-emerald-950/60 text-emerald-900 dark:text-emerald-300 border-emerald-300/70 dark:border-emerald-800/60",
+        tabActive:
+          "bg-white dark:bg-slate-800 text-emerald-800 dark:text-emerald-300 shadow-xs font-bold",
+        icon: <Users className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400" />,
+      };
+    case "violet":
+      return {
+        badge:
+          "bg-violet-100/90 dark:bg-violet-950/60 text-violet-900 dark:text-violet-300 border-violet-300/70 dark:border-violet-800/60",
+        tabActive:
+          "bg-white dark:bg-slate-800 text-violet-800 dark:text-violet-300 shadow-xs font-bold",
+        icon: <Lightbulb className="w-3.5 h-3.5 text-violet-600 dark:text-violet-400" />,
+      };
+    case "sky":
+      return {
+        badge:
+          "bg-sky-100/90 dark:bg-sky-950/60 text-sky-900 dark:text-sky-300 border-sky-300/70 dark:border-sky-800/60",
+        tabActive:
+          "bg-white dark:bg-slate-800 text-sky-800 dark:text-sky-300 shadow-xs font-bold",
+        icon: <Sprout className="w-3.5 h-3.5 text-sky-600 dark:text-sky-400" />,
       };
     case "slate":
       return {

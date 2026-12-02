@@ -2,7 +2,7 @@ export interface QACategoryConfig {
   id: string;
   name: string;
   description: string;
-  accent: "navy" | "amber" | "teal" | "slate" | "indigo" | "rose";
+  accent: "navy" | "amber" | "teal" | "slate" | "indigo" | "rose" | "emerald" | "violet" | "sky";
   pastoralNotice?: boolean;
 }
 
