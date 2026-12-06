@@ -19,6 +19,7 @@ if (fs.existsSync(bibleCachePath)) {
 
 const missingCacheVerses = [];
 const forbiddenIllustrationAttributions = [];
+const forbiddenPrayerAttributions = [];
 const wordCountReports = [];
 
 const PURE_CJK_TARGETS = {
@@ -81,6 +82,32 @@ const FORBIDDEN_ILLUSTRATION_COMPILERS = [
   "Tony Evans",
   "東尼·盧埃林",
   "Tony Llewellyn",
+];
+
+const FORBIDDEN_PRAYER_ATTRIBUTIONS = [
+  "禱告推基古",
+  "潘霍華",
+  "Bonhoeffer",
+  "布魯格曼",
+  "Brueggemann",
+  "畢德生",
+  "Eugene Peterson",
+  "提摩太·凱勒",
+  "Timothy Keller",
+  "凱西·凱勒",
+  "Kathy Keller",
+  "戈登·溫漢",
+  "Gordon Wenham",
+  "陶德·比林斯",
+  "Todd Billings",
+  "Dan Wilt",
+  "Ryan Whitaker Smith",
+  "Songs of Jesus",
+  "Endless Grace",
+  "Rejoicing in Lament",
+  "Psalter Reclaimed",
+  "Praying the Psalms",
+  "The Prayer Book of the Bible",
 ];
 
 const DAY_MAP = {
@@ -260,11 +287,36 @@ function parseMarkdown(content, fileId, version, isCurrent = true) {
       }
     }
 
-    // Suggested Prayer
+    // Suggested Prayer (with optional Psalm Prayer metadata line)
     let suggestedPrayer = "";
+    let prayerPsalm = undefined;
     const prayerMatch = dayBody.match(/###\s*【建議禱告】\s*\n+([\s\S]*?)(?=###\s*【延伸研讀】|\n###(?!#)|$)/);
     if (prayerMatch) {
-      suggestedPrayer = prayerMatch[1].trim().replace(/^[「"“]|["”」]$/g, "");
+      let rawPrayer = prayerMatch[1].trim();
+      const psalmLineMatch = rawPrayer.match(
+        /^(?:(?:\*|-|•)\s*)?(?:\*\*)?禱讀詩篇(?:\*\*)?[：:]\s*\*\*([^*]+)\*\*\s*[｜|]\s*([^\n]+)\n+/
+      );
+      if (psalmLineMatch) {
+        const ref = psalmLineMatch[1].trim();
+        const theme = psalmLineMatch[2].trim();
+        const cachedText = BIBLE_CACHE[ref] ? BIBLE_CACHE[ref].replace(/\\n/g, "\n") : "";
+        if (!cachedText) {
+          missingCacheVerses.push({ fileId, version, day: dayLabel, ref: `${ref}（禱讀詩篇）` });
+        }
+        prayerPsalm = {
+          reference: ref,
+          theme,
+          ...(cachedText ? { text: cachedText } : {}),
+          bibliaUrl: getBibliaUrl(ref),
+        };
+        rawPrayer = rawPrayer.slice(psalmLineMatch[0].length).trim();
+      }
+      suggestedPrayer = rawPrayer.replace(/^[「"“]|["”」]$/g, "");
+      for (const term of FORBIDDEN_PRAYER_ATTRIBUTIONS) {
+        if (suggestedPrayer.includes(term)) {
+          forbiddenPrayerAttributions.push({ fileId, version, day: dayLabel, term });
+        }
+      }
     }
 
     // Extended Study
@@ -373,6 +425,7 @@ function parseMarkdown(content, fileId, version, isCurrent = true) {
       readTimeMinutes: Math.max(5, Math.ceil(message.length / 280)),
       message,
       suggestedPrayer,
+      ...(prayerPsalm ? { prayerPsalm } : {}),
       extendedStudy,
       meditationQuestion,
       audioUrl: audioRelativePath,
@@ -625,6 +678,19 @@ if (forbiddenIllustrationAttributions.length > 0) {
   process.exit(1);
 } else {
   console.log("✓ [Illustration Attribution Verified] 所有信息正文均符合《喻道推基古》去出處化規範！");
+}
+
+if (forbiddenPrayerAttributions.length > 0) {
+  console.error("\n=======================================================");
+  console.error("❌ [Prayer Attribution Check Failed] 檢測到【建議禱告】正文出現禁止之《禱告推基古》作者姓名或書名出處：");
+  forbiddenPrayerAttributions.forEach(m => {
+    console.error(`  - [${m.fileId} ${m.version} ${m.day}] 禁用字詞：「${m.term}」`);
+  });
+  console.error("\n依專案規範，【建議禱告】為直接向神傾心吐意的祈禱，不得出現《禱告推基古》作者或書名，請改為純粹禱告詞後再同步。");
+  console.error("=======================================================\n");
+  process.exit(1);
+} else {
+  console.log("✓ [Prayer Attribution Verified] 所有建議禱告均符合《禱告推基古》去出處化規範！");
 }
 
 // Pure Chinese Word Count Check (Soft Warning for Latest Week)

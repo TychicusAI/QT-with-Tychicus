@@ -16,7 +16,7 @@ All operations must be performed within the repository root: `/Users/winston/Rep
 Use this skill when the user asks to:
 
   - Generate weekly devotional materials for a specific week (e.g. YYYY-MM-DD).
-  - Create academic study notes (`study.md`) and illustration collections (`illustrations.md`).
+  - Create academic study notes (`study.md`), illustration collections (`illustrations.md`), and Psalm prayer libraries (`prayers.md`).
   - Plan weekly topics for youth (`topics_for_youth.md`), family (`topics_for_family.md`), encore/50+ (`topics_for_encore.md`), mission (`topics_for_mission.md`), or solace (`topics_for_solace.md`).
   - Write in-depth daily devotionals for youth (`qt_for_youth.md`), family (`qt_for_family.md`), encore/50+ (`qt_for_encore.md`), mission (`qt_for_mission.md`), or solace (`qt_for_solace.md`).
   - Run the full end-to-end devotional generation pipeline for QT-with-Tychicus.
@@ -33,7 +33,7 @@ If any parameter is missing, extract it from existing files under `data/` or ask
 
 ## Four-Phase Execution Pipeline
 
-### Phase 1: Groundwork (Study Notes and Illustrations)
+### Phase 1: Groundwork (Three Foundations: Study Notes, Illustrations, and Psalm Prayers)
 
 Never skip Phase 1. Groundwork must be established before planning topics or writing devotionals.
 
@@ -51,6 +51,7 @@ Never skip Phase 1. Groundwork must be established before planning topics or wri
       - **Track B (`例證 B：宣教／跨文化歷史與國度見證`)**: Query **「喻道推基古」** (`notebooks/69625716-c3ce-455a-8054-208fd88db91e`) as primary source (with **「研經推基古：[書卷]」** as fallback) for cross-cultural missionary accounts, church history & martyrdoms, redemptive analogies, and broader *Missio Dei* / cross-boundary witness stories, with Frontline Worker, Everyday Missional Disciple, and optional cross-track angles.
       - **Track C (`例證 C：微光／苦難神學與病榻安慰`)**: Query **「微光推基古」** (`notebooks/01edb97b-a4f9-485f-bcd9-b23bc44c2b89`, housing Carson, Keller, Vroegop, Kapic, Tripp, Ash, Elisabeth Elliot) as primary source (with **「喻道推基古」** and **「研經推基古：[書卷]」** as fallback) for theology of the cross & lament insights, embodied hope / physical suffering reflections, pastoral trauma insights, and authentic suffering testimonies, with Medical/Physical Pain, Dark Night/Lament, and Caregiver application angles.
     Write to `data/<YYYY-MM-DD>/illustrations.md` (skip if only generating `qt_for_exegesis.md`).
+6.  **Psalm Prayer Library (`prayers.md`, Shared by All 6 Tracks)**: Read `prompts/prayers.txt` and query **「禱告推基古」** (`notebooks/eb751b0e-b37f-41e5-93f6-9a70783258f6`, housing Bonhoeffer, Keller, Brueggemann, Peterson, Wenham, Billings, and *Endless Grace*; optional secondary backup `研經推基古：詩篇` `notebooks/b8232274-3396-4d23-b972-1837511617ba`) to pair each day's passage (Mon–Sat) with a non-repeating Psalm (New Punctuation CUV), Brueggemann 3-state coordinate, Bonhoeffer/Keller Christological pivot, prayer imagery, and 6-track transposition hints. Write to `data/<YYYY-MM-DD>/prayers.md`.
 
 ### Phase 2: Topics Planning
 
@@ -101,11 +102,11 @@ For each target deliverable (Youth / Family / Encore / Mission / Solace / Exeges
       - **Exegesis**: 100% grounded in `study.md`. Adhere strictly to the "Chinese first, Greek in parentheses" policy. Always cite the CUV term first in quotation marks followed by the transliterated Greek term in parentheses (e.g. 「良心」（*syneidēsis*）). Greek terms must NEVER serve as the grammatical subject or object of a Chinese sentence. Strip all parentheses and the prose must remain 100% fluent. First mention of modern scholars includes English name in parentheses.
       - **Scripture Citation in Narrative**: In narrative text, strictly write out full scripture references with Chinese measure words and Arabic numerals (e.g., "哥林多後書 4 章 17 節", "4 章 1 節", "第 16 節"). For continuous verses, strictly use "至" (e.g., "4 章 16 至 18 節"). Strictly forbid colon notations (like "4:16") or Chinese numerals (like "四章十七節") in narrative prose. Parenthetical citations at sentence end may keep concise abbreviations (e.g., "(徒 18:3)").
       - **Illustrations (Tri-Track Routing & Source Anonymization)**: 100% grounded in `illustrations.md`. For **Youth, Family, and Encore**, primarily draw from **Track A (`例證 A：通用生活／歷史／人文`)**. For **Mission**, primarily draw from **Track B (`例證 B：宣教／跨文化歷史與國度見證`)**. For **Solace**, primarily draw from **Track C (`例證 C：微光／苦難神學與病榻安慰`)** (all pastoral tracks may organically cross-borrow when fitting). **Strictly omit source attributions for `《喻道推基古》` materials**: NEVER cite illustration compilation titles (e.g., `《最佳講道例證集》`, `《1001 個觸動人心的例證》`, `Best Sermon Illustrations`) or illustration-book compilers/storytellers (including `東尼·伊文斯 / Tony Evans`, `東尼·盧埃林 / Tony Llewellyn`) in devotional prose; weave the scene, metaphor, or historical event directly into the narrative.
-      - **Suggested Prayer**: 250 to 300 words in first person (Youth: "主耶穌，我..."; Family: "天父上帝/親愛的主耶穌，我們全家..."; Encore: "主啊/親愛的天父，走過這許多年日，我..."; Mission: "萬國的主/差遣我們的天父，我..."; Solace: "主啊／親愛的主耶穌，在身體軟弱與暗夜之中，我..."; Exegesis: "全能的父神/至聖的主，我們...").
+      - **Suggested Prayer (Praying Through the Psalms)**: Grounded 100% in `prayers.md`. Begin with the metadata line `* **禱讀詩篇**：**詩篇 <章:節>**｜<12–24字禱告焦點>` (parsed & stripped by `sync-markdown.mjs` into `day.prayerPsalm` for the expandable UI learning card while keeping `suggestedPrayer` clean for TTS), followed by 250–300 words in first person weaving 1–2 lines/images from the paired Psalm into track-specific tone. **Zero author/book attribution leakage**: NEVER mention 《禱告推基古》 authors (Bonhoeffer, Brueggemann, Peterson, Keller, Wenham, Billings, etc.) or book titles inside prayer text (enforced by `npm run sync`).
       - **Extended Study**: Exactly 3 cross-testament scriptures formatted as `* **書卷 章:節**｜說明...` with 4-5 sentences explaining the redemptive theological connection (for Mission, highlight Old Testament covenant promises to the nations, prophetic vision, and Acts/Epistles cross-cultural breakthroughs; for Solace, highlight Psalms of lament, Job, Jesus' healing/suffering touch, and resurrection/new-creation bodily redemption).
       - **Reflection Question / Rest & Surrender Guide**: 1 probing, non-judgmental open question tailored to the target group (for Solace, formatted under `### 【安息交託引導】`—and ensure `sync-markdown.mjs` matches `【(?:默想問題|安息交託引導)】`—as a zero-pressure, guilt-free invitation to rest and surrender one burden into Christ's hands without demanding action items).
 3.  Append each completed day cleanly to `data/<YYYY-MM-DD>/qt_*.md`.
-4.  Bible Cache Maintenance: Ensure all extended study scripture references are populated in `data/bible-cache.json` with full CUV text. Never use literal double-backslash `\\n` strings; use standard newline characters.
+4.  Bible Cache Maintenance: Ensure all extended study scripture references AND all paired `禱讀詩篇` references are populated in `data/bible-cache.json` with full CUV text. Never use literal double-backslash `\\n` strings; use standard newline characters.
 
 ### Phase 4: Database Sync, Verification, and Deployment Handoff
 
@@ -118,14 +119,14 @@ For each target deliverable (Youth / Family / Encore / Mission / Solace / Exeges
 ## Critical Rules and Gotchas
 
   - Repository Locking: Always operate within `/Users/winston/Repo/QT-with-Tychicus`.
-  - Dual Foundation First: `study.md` and `illustrations.md` (Tri-Track A/B/C) must be completed before writing devotionals.
+  - Three Foundations First: `study.md`, `illustrations.md` (Tri-Track A/B/C, for pastoral 5 tracks), and `prayers.md` (Psalm Prayer Library from `禱告推基古`, shared by all 6 tracks) must be completed before writing devotionals.
   - No Batch Compression: Strictly generate devotionals day by day.
   - Opening Diversity: Ensure all 6 days exhibit diverse, non-repetitive literary openings.
   - Sentence Rhythm & Paragraph Count Anchor: Strictly maintain 20–38 chars per sentence (max 48 chars), 1–2 commas max, and 120–180 chars per paragraph across 12–15 paragraphs per day (~2,000 words). Forbid convoluted Western translationese and cascading commas; write with crisp, piercing declarative cadence while preserving rigorous theological depth and life applications.
   - In-line Scripture Formats: Always write "4 章 16 至 18 節", never "4:16" or "四章十六節" in message body.
-  - No Illustration Source/Compiler Attribution (`《喻道推基古》去出處化`): Never mention illustration compilation titles (`《最佳講道例證集》`, `《1001 個觸動人心的例證》`, etc.) or compilers/pastors (`東尼·伊文斯 / Tony Evans`, `東尼·盧埃林 / Tony Llewellyn`, etc.) in `qt_for_*.md` prose (enforced automatically by `npm run sync`).
+  - No Illustration or Prayer Source Attribution (`《喻道推基古》` & `《禱告推基古》` 去出處化): Never mention illustration compilation titles/compilers in `【信息】`, and NEVER mention `《禱告推基古》` authors (Bonhoeffer, Brueggemann, Peterson, Keller, Wenham, Billings, etc.) or book titles in `【建議禱告】` (both enforced automatically by `npm run sync`).
   - No Literal Backslash-N: Never insert literal `\\n` characters in markdown or JSON files.
-  - Bible Cache Required: Every extended study reference must exist in `data/bible-cache.json` or `npm run sync` will abort with exit code 1.
+  - Bible Cache Required: Every extended study reference and every `禱讀詩篇` reference must exist in `data/bible-cache.json` or `npm run sync` will abort with exit code 1.
   - Exegetical Discourse Charts (3 Golden Rules):
       1. Single Placeholder: Exactly one `<!-- CHART:<chart-id> -->` per day, never duplicate.
       2. HTML + Tailwind Grid/Flex Cards (No Fixed SVG Text Boxes): Build all cards, borders, badges, and CJK + Greek text using responsive HTML/Tailwind (`grid`/`flex`/`break-words`) with `lucide-react` arrows so text wraps naturally and never overflows.

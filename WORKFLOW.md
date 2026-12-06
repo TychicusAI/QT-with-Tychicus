@@ -2,8 +2,8 @@
 
 本專案旨在將每週教會經課與 NotebookLM 研經資料庫，高品質轉化為針對六個不同生命階段、苦難安慰、使命視角與解經深度的族群軌道——**「青年版 Youth」**、**「家庭版 Family（父母與青少年）」**、**「樂齡版 Encore（50 歲以上熟齡與樂齡）」**、**「宣教版 Mission（雙軌整合使命人生篇）」**、**「微光版 Solace（病痛與苦難中的安慰同行）」**與**「釋經版 Exegesis（純文字微觀釋經深研）」**——的六日（週一至週六）靈修與釋經材料。
 
-> **核心準則：以 `prompts/` 為唯一真理來源（SSOT），以 `study.md` 與 `illustrations.md` 為雙基石**  
-> 所有提示詞設計、內容細節、字數規範、釋經架構與排版要求，皆由 `prompts/` 目錄下的模板檔案直接定義與主導。本工作流文件專注於定義執行架構、環境配置、目錄映射、六軌版本牧養與釋經定位及階段任務推進流程。**工作流強制實施「微觀研經與素材先行」與「逐日深耕」**：在規劃主題與撰寫每日專文前，必須先以 `prompts/study.txt` 產生基於「文本微觀解經工具箱」的深度學術研經筆記 `study.md`（若目標包含青年／家庭／樂齡／宣教／微光五軌，並以 `prompts/illustrations.txt` 產生「三軌分流喻道素材庫」`illustrations.md`）；而在撰寫每日信息時，**一律採行「一天一指令、逐日深耕打磨」**，徹底杜絕批量產出造成的細節稀釋與品質退化。
+> **核心準則：以 `prompts/` 為唯一真理來源（SSOT），以 `study.md`、`illustrations.md` 與 `prayers.md` 為三基石**  
+> 所有提示詞設計、內容細節、字數規範、釋經架構與排版要求，皆由 `prompts/` 目錄下的模板檔案直接定義與主導。本工作流文件專注於定義執行架構、環境配置、目錄映射、六軌版本牧養與釋經定位及階段任務推進流程。**工作流強制實施「三基石先行」與「逐日深耕」**：在規劃主題與撰寫每日專文前，必須先以 `prompts/study.txt` 產生學術研經筆記 `study.md`、以 `prompts/prayers.txt` 產生六軌共用之詩篇禱告庫 `prayers.md`（若目標包含牧養五軌，並以 `prompts/illustrations.txt` 產生「三軌分流喻道素材庫」`illustrations.md`）；而在撰寫每日信息時，**一律採行「一天一指令、逐日深耕打磨」**，徹底杜絕批量產出造成的細節稀釋與品質退化。
 
 ---
 
@@ -13,17 +13,14 @@
    * 當目標日期目錄或檔案已存在時，工作流預設**直接重新生成並覆蓋現有檔案**。
    * 確保每次執行都能取得最新、最完整的內容，無需手動刪除舊檔。
 
-2. **核心解經與素材基石：預設「研經與素材先行」（Study & Illustrations First Policy）**：
-   * 在進行任何群體主題規劃或每日寫作之前，**必須優先執行 `prompts/study.txt` 生成 `study.md`**；若目標包含牧養五軌（青年、家庭、樂齡、宣教、微光），則同步執行 `prompts/illustrations.txt` 生成 `illustrations.md`（若僅單獨生成「釋經版 `qt_for_exegesis.md`」，則無需生成或讀取 `illustrations.md`）。
+2. **核心解經、喻道與禱告基石：預設「三基石先行」（Three Foundations First Policy）**：
+   * 在進行任何群體主題規劃或每日寫作之前，**必須優先執行 `prompts/study.txt` 生成 `study.md` 與 `prompts/prayers.txt` 生成 `prayers.md`**；若目標包含牧養五軌（青年、家庭、樂齡、宣教、微光），則同步執行 `prompts/illustrations.txt` 生成 `illustrations.md`（若僅單獨生成「釋經版 `qt_for_exegesis.md`」，則無需生成或讀取 `illustrations.md`）。
    * `study.md` 採用權威的**「文本微觀解經工具箱（Textual Micro-Exegesis Toolkit）」五大模組架構**（模組零：經文邊界論證；模組一：六大微觀工具實戰剖析；模組二：文體動態對焦；模組三：1,800–2,000 字純散文體微觀解經綜合重構；模組四：雙層核心主旨與救贖神學階梯；模組五：逐節深度釋經、難解經文剖析、學者爭鳴與文獻駁斥），嚴格僅依賴「**研經推基古：[書卷]**」（及必要時協同「**神學推基古**」）之註釋書文獻。
-   * `illustrations.md` 採用**「三軌分流喻道架構（Tri-Track Illustration Architecture）」**，優先從獨立的「**喻道推基古**」與「**微光推基古**」筆記本（並以「**研經推基古：[書卷]**」註釋書內嵌比喻為備援），按每日經文小段同步萃取三類素材：
-     - **例證 A（通用生活／歷史／人文）**：不必然與宣教相關，聚焦現代生活類比、世界文學名著、一般歷史人物軼事、教會牧養故事與教父隱喻，附青年、家庭、樂齡三種轉譯切入點，專供「青年篇 (`youth`)」、「家庭篇 (`family`)」與「樂齡篇 (`encore`)」主力調用。
-     - **例證 B（宣教／跨文化歷史與國度見證）**：聚焦跨文化宣教實錄、宣教先驅傳記、異文化救贖類比與廣義「神的宣教」（*Missio Dei*）歷史見證，附前線跨文化工人、日常使命門徒與跨軌共鳴切入點，專供「宣教篇 (`mission`)」主力調用（其餘軌道若遇高度契合之主題亦可跨軌靈活借用）。
-     - **例證 C（微光／苦難神學與病榻安慰）**：優先檢索「**微光推基古**」（`notebooks/01edb97b-a4f9-485f-bcd9-b23bc44c2b89`）收錄之苦難神學與病榻牧養經典（Carson, Keller, Vroegop, Kapic, Tripp, Ash, Elisabeth Elliot），萃取十架神學隱喻、身體神學反思、哀歌祈禱與真實受苦見證，附病痛煎熬、心靈暗夜與陪伴照顧者三種轉譯切入點，專供「微光篇 (`solace`)」主力調用（其餘軌道亦可按需跨軌借用）。
+   * `illustrations.md` 採用**「三軌分流喻道架構（Tri-Track Illustration Architecture）」**，優先從獨立的「**喻道推基古**」與「**微光推基古**」筆記本（並以「**研經推基古：[書卷]**」註釋書內嵌比喻為備援），按每日經文小段同步萃取例證 A（通用）、例證 B（宣教）與例證 C（微光）三類素材。
+   * `prayers.md` 為六軌共用之**「每日詩篇禱告素材庫」**，嚴格檢索獨立的「**禱告推基古**」（`notebooks/eb751b0e-b37f-41e5-93f6-9a70783258f6`，收錄 Bonhoeffer, Keller, Brueggemann, Peterson, Wenham, Billings 與 *Endless Grace* 等 8 部詩篇禱告經典），為每日經文配對一段不重複的「禱讀詩篇」（新標點和合本）、布魯格曼三態座標（定向／失向／新定向）、基督論禱告樞紐與六軌轉調指引，讓讀者在每日【建議禱告】中真正學會以詩篇向神禱告。
    * **完整性保障與中斷續寫機制（Continuation & Append Protocol）**：
-     * 由於學術研經追求高規格的深度與逐節詳解，若單次輸出達到長度上限而中斷，模型會在最後一句提示「內容未完，可輸入『繼續』以產出剩餘部分」。
-     * 使用者輸入「繼續」後，工作流將接續未完段落並以**追加寫入（Append）**更新至 `data/<YYYY-MM-DD>/study.md`，直至所有模組完全收尾，確保最終的 `study.md` 是一份結構完整、無缺漏的學術研經文獻。
-   * **後續所有主題進程規劃與每日專文撰寫，皆必須以 `study.md`（及牧養五軌所用的 `illustrations.md`）為共同的唯一事實來源**，實現完全本地化、零矛盾的資料依託，徹底杜絕外求與幻覺。
+     * 由於學術研經追求高規格的深度與逐節詳解，若單次輸出達到長度上限而中斷，模型會在最後一句提示「內容未完，可輸入『繼續』以產出剩餘部分」，使用者輸入「繼續」後將無縫追加寫入至完整收尾。
+   * **後續所有主題進程規劃與每日專文撰寫，皆必須以 `study.md`、`prayers.md`（及牧養五軌所用的 `illustrations.md`）為共同的唯一事實來源**，實現完全本地化、零矛盾的資料依託，徹底杜絕外求與幻覺。
 
 3. **執行模式：唯一採行「逐日深耕模式」（Day-by-Day Deep-Dive Mode，一天一指令）**：
    * **徹底廢除「一次生成全週 6 天」的批次指令**：單次輸出高達 1.2 萬字以上會導致模型注意力預算稀釋、句型模式化、故事被草草略述以及釋經與靈性深度扁平化。
@@ -60,10 +57,11 @@
    * 這允許 Spark 直接讀取 `prompts/` 中的指令模板，並自動將產出檔案寫入 `data/`。
 
 2. **掛載與檢索 NotebookLM 筆記本（NotebookLM Modular Architecture）**：
-   * 專案採用**「研經、喻道與苦難牧養分離」**的模組化知識庫架構：
+   * 專案採用**「研經、喻道、苦難牧養與詩篇禱告分離」**的模組化知識庫架構：
      * **書卷專屬研經庫**：「**研經推基古：[書卷]**」（如「研經推基古：羅馬書」`notebooks/79e21a83-9b85-4237-b472-7fcc22a0e01c`、「研經推基古：哥林多後書」`notebooks/ca9c010e-9c96-410c-bfbe-95762c047dce` 等），收錄純粹的高階學術註釋書，供生成 `study.md` 使用（亦可協同檢索「**神學推基古**」`notebooks/9f0f227e-e040-4fa9-b7b2-6b873b167972`）。
      * **跨卷通用喻道庫**：「**喻道推基古**」（`notebooks/69625716-c3ce-455a-8054-208fd88db91e`），收錄全聖經通用的講道例證、宣教歷史與基督徒傳記文獻，供生成 `illustrations.md` 軌道 A 與軌道 B 第一優先檢索（並以當卷「研經推基古：[書卷]」內嵌例證為備援）。
      * **苦難牧養專屬庫**：「**微光推基古**」（`notebooks/01edb97b-a4f9-485f-bcd9-b23bc44c2b89`），收錄苦難神學、聖經哀歌、身體神學與受苦見證經典文獻（Carson, Keller, Vroegop, Kapic, Tripp, Ash, Elisabeth Elliot），供生成 `illustrations.md` 軌道 C 第一優先檢索（並以「喻道推基古」與當卷「研經推基古：[書卷]」為備援）。
+     * **詩篇禱告專屬庫**：「**禱告推基古**」（`notebooks/eb751b0e-b37f-41e5-93f6-9a70783258f6`），收錄 Bonhoeffer, Keller, Brueggemann, Peterson, Wenham, Billings 與 *Endless Grace* 等 8 部詩篇禱告經典，供生成六軌共用之 `prayers.md` 使用（必要時輔以「研經推基古：詩篇」`notebooks/b8232274-3396-4d23-b972-1837511617ba` 核對脈絡）。
    * 在 Spark 輸入框旁點選附件「+」掛載對應筆記本，或由 Agent 直接透過 `notebooklm` 工具依階段定向檢索對應筆記本。
 
 ---
@@ -89,7 +87,8 @@
 | 階段 | 族群版本 | Prompt 來源模板（SSOT） | 輸出目標檔案 | 產出說明 |
 | :--- | :--- | :--- | :--- | :--- |
 | **第 1 階段：學術研經** | 全體共用 | `prompts/study.txt` | `data/<YYYY-MM-DD>/study.md` | 檢索「研經推基古：[書卷]」，採用「文本微觀解經工具箱」五大模組產出之深度學術研經筆記（邊界論證、六大微觀工具、文體對焦、2,000字綜合重構、救贖階梯與逐節釋經爭鳴） |
-| **第 1 階段：喻道素材** | 牧養五軌共用 | `prompts/illustrations.txt` | `data/<YYYY-MM-DD>/illustrations.md` | 優先從「喻道推基古」與「微光推基古」（及備援自「研經推基古：[書卷]」）依**三軌分流架構**萃取每日「例證 A（通用生活／歷史／人文）」、「例證 B（宣教／跨文化歷史與國度見證）」與「例證 C（微光／苦難神學與病榻安慰）」（若僅生成釋經版則跳過此項） |
+| **第 1 階段：喻道素材** | 牧養五軌共用 | `prompts/illustrations.txt` | `data/<YYYY-MM-DD>/illustrations.md` | 優先從「喻道推基古」與「微光推基古」（及備援自「研經推基古：[書卷]」）依**三軌分流架構**萃取每日例證 A、B、C（若僅生成釋經版則跳過此項） |
+| **第 1 階段：詩篇禱告** | 全體六軌共用 | `prompts/prayers.txt` | `data/<YYYY-MM-DD>/prayers.md` | 檢索「禱告推基古」（`notebooks/eb751b0e-b37f-41e5-93f6-9a70783258f6`）為每日經文配對不重複之「禱讀詩篇」、布魯格曼三態座標、基督論禱告樞紐與六軌轉調指引 |
 | **第 2 階段：主題規劃** | 釋經版 (`exegesis`) | `prompts/topics_for_exegesis.txt` | `data/<YYYY-MM-DD>/topics_for_exegesis.md` | 嚴格參考 `study.md`（去案例化），擬定微觀釋經深研總主題、導讀與週一至週六釋經命題規劃 |
 | **第 2 階段：主題規劃** | 青年篇 (`youth`) | `prompts/topics_for_youth.txt` | `data/<YYYY-MM-DD>/topics_for_youth.md` | 嚴格參考 `study.md` 與 `illustrations.md`（主力對應例證 A），擬定青年總主題、導讀與週一至週六進程規劃 |
 | **第 2 階段：主題規劃** | 家庭篇 (`family`) | `prompts/topics_for_family.txt` | `data/<YYYY-MM-DD>/topics_for_family.md` | 嚴格參考 `study.md` 與 `illustrations.md`（主力對應例證 A），擬定家庭總主題、導讀與週一至週六進程規劃 |
@@ -127,13 +126,14 @@
 ```
 步驟 1：建立新工作 (New Task in Spark)
    │
-步驟 2：確認 Connected Folders 包含 QT-with-Tychicus，並確認對應 NotebookLM（「研經推基古：[書卷]」、「喻道推基古」與「微光推基古」）
+步驟 2：確認 Connected Folders 包含 QT-with-Tychicus，並確認對應 NotebookLM（「研經推基古：[書卷]」、「喻道推基古」、「微光推基古」與「禱告推基古」）
    │
-步驟 3【第 1 階段：研經與素材基石】：發送指令生成學術研經筆記 study.md（與三軌喻道素材庫 illustrations.md）
+步驟 3【第 1 階段：三基石奠基】：發送指令生成 study.md、illustrations.md 與 prayers.md
    │   ├─ 3a. Spark 讀取 prompts/study.txt，檢索「研經推基古：[書卷]」依五大模組在 data/<YYYY-MM-DD>/ 寫入 study.md
    │   │     └─ [若遇長度上限中斷]：末句提示「內容未完，可輸入『繼續』以產出剩餘部分」
    │   │           └─ 使用者輸入「繼續」 ──> Spark 續寫並無縫追加（Append）寫入 study.md，直至五大模組完整收尾
-   │   └─ 3b. [若目標包含青年／家庭／樂齡／宣教／微光] Spark 讀取 prompts/illustrations.txt，優先檢索「喻道推基古」與「微光推基古」（並以「研經推基古：[書卷]」為備援）萃取三軌喻道素材（例證 A 通用 + 例證 B 宣教 + 例證 C 微光）寫入 data/<YYYY-MM-DD>/illustrations.md
+   │   ├─ 3b. [若目標包含牧養五軌] Spark 讀取 prompts/illustrations.txt，優先檢索「喻道推基古」與「微光推基古」（並以「研經推基古：[書卷]」為備援）萃取三軌喻道素材寫入 data/<YYYY-MM-DD>/illustrations.md
+   │   └─ 3c. Spark 讀取 prompts/prayers.txt，檢索「禱告推基古」生成六日共用詩篇禱告素材庫寫入 data/<YYYY-MM-DD>/prayers.md
    │
 步驟 4【第 2 階段：主題骨架】：發送指令生成「主題進程規劃」
    │   └─ Spark 讀取 prompts/topics_*.txt 並嚴格參考完整之 study.md (+ illustrations.md)，在 data/<YYYY-MM-DD>/ 覆蓋寫入 topics_for_exegesis.md、topics_for_youth.md、topics_for_family.md、topics_for_encore.md、topics_for_mission.md 或 topics_for_solace.md
@@ -179,7 +179,9 @@
      * **模組四：雙層核心主旨與救贖神學階梯（Dual-Level Big Ideas & Redemptive Ladder）**：文本解經命題、正典救贖神學樞紐、講道／教學命題。
      * **模組五：逐節深度釋經、難解經文剖析、學者爭鳴與文獻駁斥（Verse-by-Verse Commentary Synthesis, Crux Interpretum & Scholarly Debates）**。
 3. **1b. 三軌分流喻道素材庫（Tri-Track Illustrations Knowledge Base）**：
-   * 若目標包含青年、家庭、樂齡、宣教或微光篇，Spark 讀取 `prompts/illustrations.txt`，優先檢索獨立的「**喻道推基古**」（`notebooks/69625716-c3ce-455a-8054-208fd88db91e`）與「**微光推基古**」（`notebooks/01edb97b-a4f9-485f-bcd9-b23bc44c2b89`），並以「**研經推基古：[書卷]**」中註釋書內嵌之歷史軼事、教父比喻或文學引述作為備援，按每日經文小段同步產出**「例證 A（通用生活／歷史／人文）」**、**「例證 B（宣教／跨文化歷史與國度見證）」**與**「例證 C（微光／苦難神學與病榻安慰）」**三類素材，生成 `data/<YYYY-MM-DD>/illustrations.md`（若僅生成釋經版 `qt_for_exegesis.md` 則跳過此步驟）。
+   * 若目標包含青年、家庭、樂齡、宣教或微光篇，Spark 讀取 `prompts/illustrations.txt`，優先檢索獨立的「**喻道推基古**」（`notebooks/69625716-c3ce-455a-8054-208fd88db91e`）與「**微光推基古**」（`notebooks/01edb97b-a4f9-485f-bcd9-b23bc44c2b89`），並以「**研經推基古：[書卷]**」中註釋書內嵌之歷史軼事、教父比喻或文學引述作為備援，按每日經文小段同步產出**「例證 A」**、**「例證 B」**與**「例證 C」**三類素材，生成 `data/<YYYY-MM-DD>/illustrations.md`（若僅生成釋經版 `qt_for_exegesis.md` 則跳過此步驟）。
+4. **1c. 每日詩篇禱告素材庫（Psalm Prayer Library，六軌共用）**：
+   * Spark 讀取 `prompts/prayers.txt`，嚴格檢索「**禱告推基古**」（`notebooks/eb751b0e-b37f-41e5-93f6-9a70783258f6`），為週一至週六每日經文配對不重複之「禱讀詩篇」（新標點和合本）、布魯格曼靈命三態座標、基督論禱告樞紐、詩篇詞彙意象庫與六軌轉調指引，生成 `data/<YYYY-MM-DD>/prayers.md`。
 
 ### 第 2 階段：生成每週主題規劃（Topics Planning）
 1. Spark 直接讀取對應模板執行生成：
@@ -207,7 +209,7 @@
    2. **原文與外語呈現規範（「中文為主體、原文退居括弧」原則，極重要）**：
       * **括號剝離原則**：正文為流暢優美的中文散文，希臘原文、希伯來文或拉丁外語絕對禁止直接充當中文句子的主詞、受詞或表語。整篇散文即使剝離所有括號內容，中文語意與行氣必須依然完全通順、完整無缺（TTS 語音生成亦會自動過濾括號內容純讀中文）。
    3. **正文經節引用規範**：【信息】正文散文行氣中提及經節時，一律嚴格寫全，使用阿拉伯數字搭配中文量詞（例如「哥林多後書 7 章 1 節」、「7 章 8 至 10 節」），嚴格禁止在正文敘事主句中使用冒號簡寫（如「7:1」）或國字大寫（如「七章一節」）。句尾括號輔助出處則保留緊湊簡短縮寫即可（例如「（結 36:25–27）」）。
-   4. **喻道素材去出處化規範（《喻道推基古》免標出處，極重要）**：凡取材自《喻道推基古》的故事、比喻或寓言，在 `illustrations.md` 僅於「出處來源」欄位留存查核；進入 `qt_for_*.md`【信息】正文時**一律不標明來源出處**——嚴禁出現例證合輯書名（如《最佳講道例證集》、《1001 個觸動人心的例證》等），亦不需提及例證編者或轉述牧者姓名（如「東尼·伊文斯（Tony Evans）」、「東尼·盧埃林（Tony Llewellyn）」等），直接以流暢散文自然敘述即可（`npm run sync` 已內建自動檢核攔截）。
+   4. **喻道與禱告去出處化規範（《喻道推基古》＆《禱告推基古》免標出處，極重要）**：凡取材自《喻道推基古》的故事與比喻進入【信息】正文時一律不標明合輯書名或編者姓名；同樣地，凡取材自《禱告推基古》的禱告素材進入【建議禱告】正文時**一律不得出現**作者姓名（潘霍華、布魯格曼、畢德生、凱勒、溫漢、比林斯等）或書名，且首行依規範標註 `* **禱讀詩篇**：**詩篇 XX:X-X**｜<禱告焦點>`（由 `npm run sync` 自動解析為前台可展開詩篇學習卡、檢核 `data/bible-cache.json` 覆蓋率並攔截違規出處字詞）。
 
 ### 第 4 階段：資料同步與編譯檢驗（Data Sync & Verification）
 1. **延伸研讀經文快取檢查（Bible Cache Audit）**：

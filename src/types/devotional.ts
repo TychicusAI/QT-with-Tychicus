@@ -8,6 +8,13 @@ export interface ExtendedStudyItem {
   bibliaUrl?: string;
 }
 
+export interface PrayerPsalmInfo {
+  reference: string;
+  theme: string;
+  text?: string;
+  bibliaUrl?: string;
+}
+
 export interface DevotionalDay {
   id: string; // e.g. 'mon', 'tue', 'wed', 'thu', 'fri', 'sat'
   dayNumber: number; // 1 - 6
@@ -21,6 +28,7 @@ export interface DevotionalDay {
   readTimeMinutes: number;
   message: string;
   suggestedPrayer: string;
+  prayerPsalm?: PrayerPsalmInfo;
   extendedStudy: ExtendedStudyItem[];
   meditationQuestion?: string;
   audioUrl?: string;

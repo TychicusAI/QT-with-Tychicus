@@ -5,8 +5,11 @@ import Link from "next/link";
 import {
   ChevronLeft,
   ChevronRight,
+  ChevronDown,
   Home,
   BookOpen,
+  BookMarked,
+  ExternalLink,
   Clock,
   CheckCircle2,
   Sparkles,
@@ -83,6 +86,11 @@ export function DevotionalReader({ week, day }: DevotionalReaderProps) {
   const [fontSize, setFontSize] = useState<"normal" | "large" | "xlarge">(
     week.version === "encore" || week.version === "solace" ? "xlarge" : "large"
   );
+  const [showPrayerPsalm, setShowPrayerPsalm] = useState(false);
+
+  React.useEffect(() => {
+    setShowPrayerPsalm(false);
+  }, [week.id, day.id]);
 
   React.useEffect(() => {
     try {
@@ -568,6 +576,117 @@ export function DevotionalReader({ week, day }: DevotionalReaderProps) {
           />
           <h3 className="font-bold text-base sm:text-lg text-stone-900 dark:text-stone-100">建議禱告</h3>
         </div>
+
+        {day.prayerPsalm && (
+          <div
+            className={`rounded-2xl border transition-colors overflow-hidden ${
+              isExegesis
+                ? "bg-purple-50/70 dark:bg-purple-950/30 border-purple-200/80 dark:border-purple-800/60"
+                : isSolace
+                ? "bg-sky-50/70 dark:bg-sky-950/30 border-sky-200/80 dark:border-sky-800/60"
+                : isMission
+                ? "bg-indigo-50/70 dark:bg-indigo-950/30 border-indigo-200/80 dark:border-indigo-800/60"
+                : isEncore
+                ? "bg-rose-50/70 dark:bg-rose-950/30 border-rose-200/80 dark:border-rose-800/60"
+                : isFamily
+                ? "bg-teal-50/70 dark:bg-teal-950/30 border-teal-200/80 dark:border-teal-800/60"
+                : "bg-amber-50/70 dark:bg-amber-950/30 border-amber-200/80 dark:border-amber-800/60"
+            }`}
+          >
+            <button
+              type="button"
+              onClick={() => setShowPrayerPsalm((prev) => !prev)}
+              aria-expanded={showPrayerPsalm}
+              className="w-full flex items-center justify-between gap-3 px-4 py-3 text-left cursor-pointer hover:bg-white/40 dark:hover:bg-white/5 transition"
+            >
+              <div className="flex flex-wrap items-center gap-2 min-w-0">
+                <BookMarked
+                  className={`w-4 h-4 shrink-0 ${
+                    isExegesis
+                      ? "text-purple-600 dark:text-purple-400"
+                      : isSolace
+                      ? "text-sky-600 dark:text-sky-400"
+                      : isMission
+                      ? "text-indigo-600 dark:text-indigo-400"
+                      : isEncore
+                      ? "text-rose-600 dark:text-rose-400"
+                      : isFamily
+                      ? "text-teal-600 dark:text-teal-400"
+                      : "text-amber-600 dark:text-amber-400"
+                  }`}
+                />
+                <span
+                  className={`text-xs font-bold px-2 py-0.5 rounded-full shrink-0 ${
+                    isExegesis
+                      ? "bg-purple-200/80 dark:bg-purple-900/70 text-purple-900 dark:text-purple-200"
+                      : isSolace
+                      ? "bg-sky-200/80 dark:bg-sky-900/70 text-sky-900 dark:text-sky-200"
+                      : isMission
+                      ? "bg-indigo-200/80 dark:bg-indigo-900/70 text-indigo-900 dark:text-indigo-200"
+                      : isEncore
+                      ? "bg-rose-200/80 dark:bg-rose-900/70 text-rose-900 dark:text-rose-200"
+                      : isFamily
+                      ? "bg-teal-200/80 dark:bg-teal-900/70 text-teal-900 dark:text-teal-200"
+                      : "bg-amber-200/80 dark:bg-amber-900/70 text-amber-900 dark:text-amber-200"
+                  }`}
+                >
+                  以詩篇學習禱告
+                </span>
+                <span className="text-xs sm:text-sm font-bold text-stone-900 dark:text-stone-100">
+                  {day.prayerPsalm.reference}
+                </span>
+                <span className="text-xs sm:text-sm text-stone-600 dark:text-stone-300 truncate">
+                  ・{day.prayerPsalm.theme}
+                </span>
+              </div>
+              <ChevronDown
+                className={`w-4 h-4 shrink-0 text-stone-500 dark:text-stone-400 transition-transform duration-200 ${
+                  showPrayerPsalm ? "rotate-180" : ""
+                }`}
+              />
+            </button>
+
+            {showPrayerPsalm && (
+              <div className="px-4 pb-4 pt-2 border-t border-stone-200/60 dark:border-stone-800/80 space-y-3 bg-white/50 dark:bg-stone-950/30">
+                {day.prayerPsalm.text ? (
+                  <blockquote className="font-serif text-sm sm:text-base leading-relaxed text-stone-800 dark:text-stone-200 whitespace-pre-line">
+                    {day.prayerPsalm.text}
+                  </blockquote>
+                ) : (
+                  <p className="text-xs sm:text-sm text-stone-500 dark:text-stone-400">
+                    請翻開聖經閱讀 {day.prayerPsalm.reference}，讓詩人的話語成為你今日向神的呼求。
+                  </p>
+                )}
+                <div className="flex flex-wrap items-center justify-between gap-2 pt-1 text-xs text-stone-500 dark:text-stone-400">
+                  <span>先慢讀這段詩篇，再讓詩人的呼求引導你的心向神傾吐。</span>
+                  {day.prayerPsalm.bibliaUrl && (
+                    <a
+                      href={day.prayerPsalm.bibliaUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={`inline-flex items-center gap-1 font-semibold hover:underline ${
+                        isExegesis
+                          ? "text-purple-700 dark:text-purple-400"
+                          : isSolace
+                          ? "text-sky-700 dark:text-sky-400"
+                          : isMission
+                          ? "text-indigo-700 dark:text-indigo-400"
+                          : isEncore
+                          ? "text-rose-700 dark:text-rose-400"
+                          : isFamily
+                          ? "text-teal-700 dark:text-teal-400"
+                          : "text-amber-700 dark:text-amber-400"
+                      }`}
+                    >
+                      <span>閱讀整章</span>
+                      <ExternalLink className="w-3 h-3" />
+                    </a>
+                  )}
+                </div>
+              </div>
+            )}
+          </div>
+        )}
 
         <div className={`font-serif text-stone-800 dark:text-stone-200 ${prayerClasses} bg-white/60 dark:bg-stone-950/40 p-5 rounded-2xl border border-stone-200/60 dark:border-stone-800`}>
           {day.suggestedPrayer}
