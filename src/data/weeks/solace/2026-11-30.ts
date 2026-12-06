@@ -248,5 +248,5 @@ export const solace_2026_11_30: DevotionalWeek = {
     }
   ],
   "publishedAt": "2026-11-30",
-  "isCurrentWeek": true
+  "isCurrentWeek": false
 };

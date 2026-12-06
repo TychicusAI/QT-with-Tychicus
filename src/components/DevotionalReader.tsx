@@ -66,6 +66,12 @@ import { AngelOfLightMasqueradeChart } from "@/components/charts/AngelOfLightMas
 import { FoolSpeechRingAbuseChart } from "@/components/charts/FoolSpeechRingAbuseChart";
 import { PeristasisHardshipClimaxChart } from "@/components/charts/PeristasisHardshipClimaxChart";
 import { CoronaMuralisBasketChart } from "@/components/charts/CoronaMuralisBasketChart";
+import { Cor2Ch12ParadiseRestraintChart } from "@/components/charts/Cor2Ch12ParadiseRestraintChart";
+import { Cor2Ch12ThornGethsemaneChart } from "@/components/charts/Cor2Ch12ThornGethsemaneChart";
+import { Cor2Ch12WeaknessPowerChart } from "@/components/charts/Cor2Ch12WeaknessPowerChart";
+import { Cor2Ch12ApostolicSignsChart } from "@/components/charts/Cor2Ch12ApostolicSignsChart";
+import { Cor2Ch12FatherlyEdificationChart } from "@/components/charts/Cor2Ch12FatherlyEdificationChart";
+import { Cor2Ch12CourtroomMourningChart } from "@/components/charts/Cor2Ch12CourtroomMourningChart";
 import { ResponsiveChartWrapper } from "@/components/ResponsiveChartWrapper";
 
 interface DevotionalReaderProps {
@@ -145,6 +151,12 @@ export function DevotionalReader({ week, day }: DevotionalReaderProps) {
     "fool-speech-ring-abuse": <FoolSpeechRingAbuseChart />,
     "peristasis-hardship-climax": <PeristasisHardshipClimaxChart />,
     "corona-muralis-basket": <CoronaMuralisBasketChart />,
+    "cor2-ch12-paradise-restraint": <Cor2Ch12ParadiseRestraintChart />,
+    "cor2-ch12-thorn-gethsemane": <Cor2Ch12ThornGethsemaneChart />,
+    "cor2-ch12-weakness-power": <Cor2Ch12WeaknessPowerChart />,
+    "cor2-ch12-apostolic-signs": <Cor2Ch12ApostolicSignsChart />,
+    "cor2-ch12-fatherly-edification": <Cor2Ch12FatherlyEdificationChart />,
+    "cor2-ch12-courtroom-mourning": <Cor2Ch12CourtroomMourningChart />,
   };
 
   const exegesisDayChartFallback: Record<string, React.ReactNode> = {
