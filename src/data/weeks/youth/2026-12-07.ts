@@ -55,7 +55,7 @@ export const youth_2026_12_07: DevotionalWeek = {
       ],
       "meditationQuestion": "最近在職場、社群或教會圈裡，哪一個瞬間讓你最忍不住想亮出自己的「兩百瓦王牌」來證明自己夠優秀？如果今天你選擇像保羅一樣「禁止不說」，單單讓人從你日常可看、可聽的真實言行認識你，這會為你帶來怎樣的自由？",
       "audioUrl": "/audio/2026-12-07/youth/mon.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "tue",
@@ -100,7 +100,7 @@ export const youth_2026_12_07: DevotionalWeek = {
       ],
       "meditationQuestion": "在你目前的生活、身體、原生家庭或生涯規劃裡，有沒有一根「禱告了三次卻依然沒有被挪去」的刺？如果試著從「保護我不在驕傲急流裡被沖走」的壓艙巨石角度重新看待它，這會如何改變你今天面對這份限制的態度？",
       "audioUrl": "/audio/2026-12-07/youth/tue.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "wed",
@@ -145,7 +145,7 @@ export const youth_2026_12_07: DevotionalWeek = {
       ],
       "meditationQuestion": "在最近的生活、工作或事奉裡，哪一個領域最讓你感到「電量歸零、籌碼不夠用」的匱乏焦慮？如果今天你試著停止硬撐，坦然在神與可信任的肢體面前承認這份軟弱，你最渴望經歷基督哪一方面的「恩典覆庇」？",
       "audioUrl": "/audio/2026-12-07/youth/wed.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "thu",
@@ -190,7 +190,7 @@ export const youth_2026_12_07: DevotionalWeek = {
       ],
       "meditationQuestion": "在你的工作、學業或教會服事裡，有沒有哪件事讓你其實更在意「擺出好看的姿勢讓人肯定」，而不是「用百般忍耐實際造就人」？本週哪一項沒有掌聲、卻需要長久耐心的責任，是主正邀請你踏實堅持下去的？",
       "audioUrl": "/audio/2026-12-07/youth/thu.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "fri",
@@ -235,7 +235,7 @@ export const youth_2026_12_07: DevotionalWeek = {
       ],
       "meditationQuestion": "最近在你的友誼、感情、家庭或團契關係裡，有沒有哪一段互動讓你正暗暗按下「劃不划算」的計算機？如果今天你試著從「我能從對方身上得到什麼」轉向「我如何能清白、不求回報地祝福對方的生命」，你會想為誰跨出一個具體的行動？",
       "audioUrl": "/audio/2026-12-07/youth/fri.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "sat",

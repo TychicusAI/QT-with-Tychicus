@@ -4,6 +4,7 @@ import React from "react";
 import Link from "next/link";
 import {
   BookOpen,
+  BookMarked,
   Sparkles,
   Layers,
   Users,
@@ -18,6 +19,7 @@ import {
   FileText,
   Scale,
   Mail,
+  HandHeart,
 } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { usePreferredVersion } from "@/lib/storage";
@@ -125,10 +127,10 @@ export function AboutViewer() {
                 02
               </div>
               <h3 className="text-base sm:text-lg font-bold text-stone-900 dark:text-stone-100">
-                雙基石研經工程
+                三基石研經與禱告工程
               </h3>
               <p className="text-sm text-stone-600 dark:text-stone-400 leading-relaxed">
-                每週先產出萬字級<strong>學術微觀釋經筆記 (study.md)</strong> 與<strong>三軌真實具名見證庫 (illustrations.md)</strong>。在學術地基與真實生活未奠定前，絕不盲目產出每日靈修。
+                每週先產出萬字級<strong>學術微觀釋經筆記 (study.md)</strong>、<strong>三軌真實具名見證庫 (illustrations.md)</strong> 與<strong>逐日詩篇禱讀素材庫 (prayers.md)</strong>。在學術、見證與禱告地基未奠定前，絕不盲目產出每日靈修。
               </p>
             </div>
 
@@ -180,7 +182,7 @@ export function AboutViewer() {
                 經文快取全覆蓋與離線打卡
               </h3>
               <p className="text-sm text-stone-600 dark:text-stone-400 leading-relaxed">
-                建置 300+ 條目聖經快取，經文點擊即閱且百分之百正確；使用本機儲存技術，閱讀進度與筆記安全保留於用戶裝置，保護私密靈修隱私。
+                建置 690+ 條目聖經快取（完整涵蓋延伸研讀與每日禱讀詩篇），點擊即閱且百分之百正確；閱讀進度與筆記安全保留於用戶裝置，保護私密靈修隱私。
               </p>
             </div>
           </div>
@@ -348,6 +350,46 @@ export function AboutViewer() {
           </div>
         </section>
 
+        {/* 3.4. Learning to Pray with the Psalms (以詩篇學習禱告) */}
+        <section className="space-y-6">
+          <div className="space-y-2">
+            <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-purple-700 dark:text-purple-400">
+              <BookMarked className="w-4 h-4" />
+              <span>聖經的禱告書</span>
+            </div>
+            <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-stone-900 dark:text-stone-100">
+              以詩篇學習禱告（每日禱讀配對 × 權威詩篇神學底層）
+            </h2>
+            <p className="text-sm text-stone-600 dark:text-stone-400 max-w-2xl">
+              禱告不是靠個人情緒勉強拼湊的套話，而是學著用神所賜下的話語向神說話。本站每篇【建議禱告】皆按當日經文精準配對一段詩篇，引導讀者一步步在聖經的禱告學校中成長。
+            </p>
+          </div>
+
+          <div className="p-6 sm:p-8 rounded-3xl bg-gradient-to-br from-amber-50/90 via-stone-50 to-purple-50/60 dark:from-stone-900 dark:via-stone-900/95 dark:to-purple-950/30 border border-amber-200/80 dark:border-purple-800/50 shadow-sm space-y-5">
+            <div className="space-y-3">
+              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-amber-200/70 dark:bg-amber-900/50 text-amber-900 dark:text-amber-200 border border-amber-300/60 dark:border-amber-700/50">
+                <HandHeart className="w-3.5 h-3.5" />
+                <span>定向頌讚 × 失向哀歌 × 重新定向信靠</span>
+              </div>
+              <h3 className="text-xl sm:text-2xl font-extrabold text-stone-900 dark:text-stone-50">
+                讓詩人的誠實呼求，成為你今日向神傾心吐意的語言
+              </h3>
+              <p className="text-sm sm:text-base text-stone-700 dark:text-stone-300 leading-relaxed">
+                每篇靈修的【建議禱告】上方均內建可展開的<strong>「以詩篇學習禱告」</strong>禱讀卡片，呈現當日配對詩篇的新標點和合本完整經文與「閱讀整章」連結，並將詩篇原句與意象自然編織進六軌專屬的第一人稱禱文中——無論身處感恩頌讚、暗夜哀歌或重新信靠，讀者皆能以有根有據的聖經語言回應神。
+              </p>
+            </div>
+
+            <div className="pt-4 border-t border-amber-200/70 dark:border-stone-800 space-y-2.5">
+              <div className="text-xs font-bold uppercase tracking-wider text-stone-500 dark:text-stone-400">
+                權威詩篇神學與禱告靈修底層書目
+              </div>
+              <p className="text-xs sm:text-sm text-stone-600 dark:text-stone-400 leading-relaxed">
+                本站「以詩篇學習禱告」架構扎根於當代與經典詩篇神學權威著作：<strong>潘霍華（Dietrich Bonhoeffer）</strong><em>《Psalms: The Prayer Book of the Bible》</em>、<strong>華特·布魯格曼（Walter Brueggemann）</strong><em>《Praying the Psalms》</em>、<strong>尤金·畢德生（Eugene Peterson）</strong><em>《Where Your Treasure Is》</em>與<em>《As Kingfishers Catch Fire》</em>、<strong>提摩太·凱勒與凱西·凱勒（Timothy &amp; Kathy Keller）</strong><em>《The Songs of Jesus》</em>、<strong>戈登·溫漢（Gordon Wenham）</strong><em>《The Psalter Reclaimed》</em>、<strong>陶德·比林斯（J. Todd Billings）</strong><em>《Rejoicing in Lament》</em>，以及 <strong>Ryan Whitaker Smith &amp; Dan Wilt</strong><em>《Endless Grace》</em>——將深厚神學底蘊化為日常可禱讀的生命泉源，絕不以生硬術語打斷敬拜。
+              </p>
+            </div>
+          </div>
+        </section>
+
         {/* 3.5. Tychi-Coo Mailbox (阿咕信箱) */}
         <section className="space-y-6">
           <div className="space-y-2">
@@ -418,7 +460,7 @@ export function AboutViewer() {
                 <span>零幻覺保證與經文快取全覆蓋</span>
               </div>
               <p className="text-sm text-stone-600 dark:text-stone-400 leading-relaxed">
-                傳統大型語言模型最常見的毛病是捏造經文或張冠李戴。推基古建立高達 307 條目聖經快取，經文範圍全數核實對照，提供百分之百精準的經文參照與彈出檢視。
+                傳統大型語言模型最常見的毛病是捏造經文或張冠李戴。推基古建立超過 690 條目聖經快取（涵蓋延伸研讀與每日禱讀詩篇），全數核實對照，提供百分之百精準的經文參照與展開檢視。
               </p>
             </div>
 
@@ -514,6 +556,21 @@ export function AboutViewer() {
 
                 <tr>
                   <td className="py-3.5 px-4 font-bold text-stone-800 dark:text-stone-200">
+                    禱告引導與詩篇根基
+                  </td>
+                  <td className="py-3.5 px-4 text-stone-600 dark:text-stone-400">
+                    多為 2～3 句簡短結語禱告，較少系統性引導讀者以聖經經文學習禱告。
+                  </td>
+                  <td className="py-3.5 px-4 text-stone-600 dark:text-stone-400">
+                    容易流於制式套話與空泛祝福，缺乏哀歌張力與聖經禱告神學深度。
+                  </td>
+                  <td className="py-3.5 px-4 bg-purple-50/40 dark:bg-purple-950/20 font-semibold text-purple-900 dark:text-purple-200">
+                    奠基潘霍華、布魯格曼、畢德生、凱勒、溫漢等權威詩篇神學，每日配對「禱讀詩篇」卡片與六軌專屬禱文。
+                  </td>
+                </tr>
+
+                <tr>
+                  <td className="py-3.5 px-4 font-bold text-stone-800 dark:text-stone-200">
                     聖經引用與幻覺控制
                   </td>
                   <td className="py-3.5 px-4 text-stone-600 dark:text-stone-400">
@@ -523,7 +580,7 @@ export function AboutViewer() {
                     高幻覺風險！經常憑空捏造章節、混淆先知名字或張冠李戴經文。
                   </td>
                   <td className="py-3.5 px-4 bg-purple-50/40 dark:bg-purple-950/20 font-semibold text-purple-900 dark:text-purple-200">
-                    零幻覺保證！300+ 條目聖經快取，100% 本地精準比對與點擊即閱。
+                    零幻覺保證！690+ 條目聖經快取（含禱讀詩篇），100% 本地精準比對與點擊即閱。
                   </td>
                 </tr>
 
