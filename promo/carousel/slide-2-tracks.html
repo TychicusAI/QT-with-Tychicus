@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, initial-scale=1.0" />
+  <title>靈修推基古 輪播 02 - 六種牧養分流</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1080px;
+      height: 1350px;
+      overflow: hidden;
+      background: #FAF6F0;
+      color: #1F2937;
+      font-family: "PingFang TC", "Hiragino Sans CNS", "Microsoft JhengHei", -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .canvas {
+      width: 1080px;
+      height: 1350px;
+      padding: 52px 54px 48px;
+      background:
+        radial-gradient(circle at 12% 8%, rgba(217, 119, 6, 0.08), transparent 36%),
+        radial-gradient(circle at 88% 92%, rgba(27, 54, 93, 0.08), transparent 40%),
+        #FAF6F0;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+    .canvas::before {
+      content: "";
+      position: absolute;
+      inset: 22px;
+      border: 2px solid rgba(27, 54, 93, 0.12);
+      border-radius: 32px;
+      pointer-events: none;
+    }
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .sec-pill {
+      padding: 8px 22px;
+      border-radius: 999px;
+      background: #1B365D;
+      color: #FDE68A;
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+    }
+    .page-ind {
+      font-size: 24px;
+      font-weight: 800;
+      color: #64748B;
+      letter-spacing: 0.1em;
+    }
+    .header {
+      margin-top: 18px;
+      margin-bottom: 24px;
+    }
+    .title {
+      font-family: "Songti TC", "STSong", "PingFang TC", serif;
+      font-size: 56px;
+      font-weight: 800;
+      color: #1B365D;
+      line-height: 1.18;
+      margin-bottom: 10px;
+    }
+    .sub {
+      font-size: 27px;
+      font-weight: 600;
+      color: #475569;
+    }
+    .tracks-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      flex: 1;
+      align-content: center;
+    }
+    .track-card {
+      background: #FFFFFF;
+      border-radius: 24px;
+      padding: 28px 28px 28px 34px;
+      border: 1.5px solid rgba(27, 54, 93, 0.1);
+      box-shadow: 0 6px 18px rgba(27, 54, 93, 0.05);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      position: relative;
+      overflow: hidden;
+    }
+    .track-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 9px;
+      height: 100%;
+      background: var(--accent);
+    }
+    .track-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .track-name {
+      font-size: 34px;
+      font-weight: 800;
+      color: #0F172A;
+    }
+    .track-tag {
+      font-size: 21px;
+      font-weight: 800;
+      padding: 5px 15px;
+      border-radius: 999px;
+      background: var(--soft);
+      color: var(--accent);
+    }
+    .track-text {
+      font-size: 25px;
+      color: #334155;
+      line-height: 1.48;
+      font-weight: 500;
+    }
+    .bottom-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 22px;
+      margin-top: 20px;
+      border-top: 1.5px solid rgba(27, 54, 93, 0.12);
+    }
+    .brand-foot {
+      font-size: 22px;
+      font-weight: 800;
+      color: #1B365D;
+    }
+    .swipe-cue {
+      font-size: 24px;
+      font-weight: 800;
+      color: #B45309;
+    }
+  </style>
+</head>
+<body>
+  <div class="canvas">
+    <div>
+      <div class="top-bar">
+        <span class="sec-pill">01 · 六軌牧養分流</span>
+        <span class="page-ind">02 / 04</span>
+      </div>
+      <div class="header">
+        <h1 class="title">一卷書・六種牧養分流</h1>
+        <p class="sub">同一週經文，陪伴教會各年齡層與生命處境同行</p>
+      </div>
+    </div>
+
+    <div class="tracks-grid">
+      <div class="track-card" style="--accent:#D97706; --soft:#FEF3C7;">
+        <div class="track-head">
+          <span class="track-name">青年版</span>
+          <span class="track-tag">職場與身分</span>
+        </div>
+        <p class="track-text">撕下完美人設與比較焦慮，在十架福音裡重塑真實呼召。</p>
+      </div>
+      <div class="track-card" style="--accent:#0F766E; --soft:#CCFBF1;">
+        <div class="track-head">
+          <span class="track-name">家庭版</span>
+          <span class="track-tag">婚姻與親子</span>
+        </div>
+        <p class="track-text">專為餐桌共讀設計，在恩典與真實對話中建造合神心意的家。</p>
+      </div>
+      <div class="track-card" style="--accent:#BE123C; --soft:#FFE4E6;">
+        <div class="track-head">
+          <span class="track-name">樂齡版</span>
+          <span class="track-tag">人生安可</span>
+        </div>
+        <p class="track-text">字體舒適、語氣溫潤，在歲月有限中領受主永恆的力量。</p>
+      </div>
+      <div class="track-card" style="--accent:#4338CA; --soft:#E0E7FF;">
+        <div class="track-head">
+          <span class="track-name">宣教版</span>
+          <span class="track-tag">國度與差遣</span>
+        </div>
+        <p class="track-text">連結前線與日常職場見證，在百般忍耐中活出和好使命。</p>
+      </div>
+      <div class="track-card" style="--accent:#0369A1; --soft:#E0F2FE;">
+        <div class="track-head">
+          <span class="track-name">微光版</span>
+          <span class="track-tag">病痛與暗夜</span>
+        </div>
+        <p class="track-text">不給廉價口號，溫柔陪伴病友、哀傷心靈與長期照護者。</p>
+      </div>
+      <div class="track-card" style="--accent:#7E22CE; --soft:#F3E8FF;">
+        <div class="track-head">
+          <span class="track-name">釋經版</span>
+          <span class="track-tag">深研與備課</span>
+        </div>
+        <p class="track-text">融合原文微觀解經與救贖歷史，支援小組長與同工查經。</p>
+      </div>
+    </div>
+
+    <div class="bottom-bar">
+      <span class="brand-foot">靈修推基古 · QT with Tychicus</span>
+      <span class="swipe-cue">往右滑看研經與主日節奏 →</span>
+    </div>
+  </div>
+</body>
+</html>

@@ -41,3 +41,7 @@ next-env.d.ts
 # python
 __pycache__/
 *.py[cod]
+
+# promo exported images (keep HTML templates & export script tracked)
+promo/out/
+promo/*.png

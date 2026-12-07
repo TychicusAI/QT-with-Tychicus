@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, initial-scale=1.0" />
+  <title>靈修推基古 輪播 03 - 三基石與一週靈修節奏</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1080px;
+      height: 1350px;
+      overflow: hidden;
+      background: #FAF6F0;
+      color: #1F2937;
+      font-family: "PingFang TC", "Hiragino Sans CNS", "Microsoft JhengHei", -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .canvas {
+      width: 1080px;
+      height: 1350px;
+      padding: 50px 54px 46px;
+      background:
+        radial-gradient(circle at 12% 8%, rgba(217, 119, 6, 0.08), transparent 36%),
+        radial-gradient(circle at 88% 92%, rgba(27, 54, 93, 0.08), transparent 40%),
+        #FAF6F0;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+    }
+    .canvas::before {
+      content: "";
+      position: absolute;
+      inset: 22px;
+      border: 2px solid rgba(27, 54, 93, 0.12);
+      border-radius: 32px;
+      pointer-events: none;
+    }
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .sec-pill {
+      padding: 8px 22px;
+      border-radius: 999px;
+      background: #1B365D;
+      color: #FDE68A;
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+    }
+    .page-ind {
+      font-size: 24px;
+      font-weight: 800;
+      color: #64748B;
+      letter-spacing: 0.1em;
+    }
+    .block-title {
+      font-family: "Songti TC", "STSong", "PingFang TC", serif;
+      font-size: 42px;
+      font-weight: 800;
+      color: #1B365D;
+      margin-bottom: 16px;
+    }
+    .pillars-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .pillar-row {
+      background: #FFFFFF;
+      border-radius: 22px;
+      padding: 22px 28px;
+      border: 1.5px solid rgba(217, 119, 6, 0.28);
+      box-shadow: 0 5px 14px rgba(180, 83, 9, 0.05);
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+    .pillar-num {
+      width: 58px;
+      height: 58px;
+      border-radius: 16px;
+      background: #FEF3C7;
+      color: #B45309;
+      font-size: 26px;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .pillar-head {
+      font-size: 30px;
+      font-weight: 800;
+      color: #1B365D;
+      margin-bottom: 4px;
+    }
+    .pillar-desc {
+      font-size: 24px;
+      color: #334155;
+      line-height: 1.4;
+      font-weight: 500;
+    }
+    .rhythm-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+    }
+    .rhythm-card {
+      border-radius: 24px;
+      padding: 26px 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .rhythm-weekday {
+      background: #FFFFFF;
+      border: 2px solid rgba(27, 54, 93, 0.16);
+    }
+    .rhythm-sunday {
+      background: linear-gradient(135deg, #FFFBEB 0%, #FEF3C7 100%);
+      border: 2px solid rgba(217, 119, 6, 0.5);
+    }
+    .rhythm-tag {
+      font-size: 21px;
+      font-weight: 800;
+      color: #B45309;
+    }
+    .rhythm-weekday .rhythm-tag {
+      color: #1B365D;
+    }
+    .rhythm-title {
+      font-size: 31px;
+      font-weight: 800;
+      color: #0F172A;
+      line-height: 1.25;
+    }
+    .rhythm-text {
+      font-size: 24px;
+      color: #334155;
+      line-height: 1.45;
+      font-weight: 500;
+    }
+    .church-note {
+      margin-top: 14px;
+      padding: 13px 24px;
+      border-radius: 16px;
+      background: rgba(27, 54, 93, 0.08);
+      color: #1B365D;
+      font-size: 22px;
+      font-weight: 800;
+      text-align: center;
+    }
+    .bottom-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 20px;
+      border-top: 1.5px solid rgba(27, 54, 93, 0.12);
+    }
+    .brand-foot {
+      font-size: 22px;
+      font-weight: 800;
+      color: #1B365D;
+    }
+    .swipe-cue {
+      font-size: 24px;
+      font-weight: 800;
+      color: #B45309;
+    }
+  </style>
+</head>
+<body>
+  <div class="canvas">
+    <div class="top-bar">
+      <span class="sec-pill">02 · 研經底蘊與靈修節奏</span>
+      <span class="page-ind">03 / 04</span>
+    </div>
+
+    <section>
+      <h2 class="block-title">三基石研經與禱告工程</h2>
+      <div class="pillars-stack">
+        <div class="pillar-row">
+          <div class="pillar-num">一</div>
+          <div>
+            <div class="pillar-head">權威微觀釋經</div>
+            <div class="pillar-desc">逐卷循序查考，扎根國際權威註釋，告別碎片化雞湯。</div>
+          </div>
+        </div>
+        <div class="pillar-row">
+          <div class="pillar-num">二</div>
+          <div>
+            <div class="pillar-head">歷代見證喻道</div>
+            <div class="pillar-desc">嚴選真實歷史人物見證融入靈修，讓真理照進生活。</div>
+          </div>
+        </div>
+        <div class="pillar-row">
+          <div class="pillar-num">三</div>
+          <div>
+            <div class="pillar-head">以詩篇學習禱告</div>
+            <div class="pillar-desc">每日精選對應詩篇，照著聖經自己的語言向神祈禱。</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="block-title">週一到主日・完整靈修節奏</h2>
+      <div class="rhythm-grid">
+        <div class="rhythm-card rhythm-weekday">
+          <span class="rhythm-tag">週一至週六 · 每天 10 分鐘</span>
+          <h3 class="rhythm-title">每日靈修 × 語音伴讀</h3>
+          <p class="rhythm-text">循序細讀經文與反思問題，通勤或晨更都能輕鬆跟上。</p>
+        </div>
+        <div class="rhythm-card rhythm-sunday">
+          <span class="rhythm-tag">主日預備 · 見樹也見林</span>
+          <h3 class="rhythm-title">全章脈絡圖 × 赴會禱告</h3>
+          <p class="rhythm-text">赴會前 5 分鐘綜覽全章，以詩篇收心並為牧者與教會代禱。</p>
+        </div>
+      </div>
+      <div class="church-note">✦ 輔助平日靈修與赴會預備，絕不取代地方教會主日崇拜</div>
+    </section>
+
+    <div class="bottom-bar">
+      <span class="brand-foot">靈修推基古 · QT with Tychicus</span>
+      <span class="swipe-cue">往右滑看阿咕信箱與掃碼 →</span>
+    </div>
+  </div>
+</body>
+</html>
