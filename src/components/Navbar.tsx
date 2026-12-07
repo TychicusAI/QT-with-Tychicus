@@ -4,7 +4,7 @@ import React from "react";
 import Link from "next/link";
 import { useRouter, usePathname } from "next/navigation";
 import { setStoredVersion } from "@/lib/storage";
-import { BookOpen, Users, Sparkle, Library, Calendar, Sun, Compass, HeartHandshake, ScrollText, Mail } from "lucide-react";
+import { BookOpen, Users, Sparkle, Library, Calendar, Sun, Compass, HeartHandshake, ScrollText, Mail, Church } from "lucide-react";
 import { DevotionalVersion } from "@/types/devotional";
 import { ThemeToggle } from "@/components/ThemeToggle";
 
@@ -133,6 +133,20 @@ export function Navbar({
 
         {/* Right: Interactive Controls */}
         <div className="flex items-center gap-1 sm:gap-2 shrink-0">
+          {/* 主日預備 (Sunday Prep) Link */}
+          <Link
+            href="/sunday-prep"
+            className={`flex items-center justify-center gap-1 sm:gap-1.5 p-2 min-w-[36px] min-h-[38px] sm:min-h-[34px] sm:px-3 sm:py-1.5 rounded-full border text-xs sm:text-[13px] font-semibold transition cursor-pointer ${
+              pathname.startsWith("/sunday-prep")
+                ? "bg-amber-600 text-white border-amber-600 dark:bg-amber-500/25 dark:text-amber-200 dark:border-amber-500/50 shadow-xs"
+                : "bg-amber-500/10 dark:bg-amber-500/10 hover:bg-amber-500/20 dark:hover:bg-amber-500/20 text-amber-800 dark:text-amber-300 border-amber-500/25 dark:border-amber-500/30"
+            }`}
+            title="前往「主日預備」複習本週全章並以詩篇預備心赴會"
+          >
+            <Church className={`w-4 h-4 sm:w-3.5 sm:h-3.5 shrink-0 ${pathname.startsWith("/sunday-prep") ? "text-amber-100 dark:text-amber-300" : "text-amber-600 dark:text-amber-400"}`} />
+            <span className="hidden sm:inline">主日預備</span>
+          </Link>
+
           {/* 阿咕信箱 (QA Mailbox) Link */}
           <Link
             href="/qa"

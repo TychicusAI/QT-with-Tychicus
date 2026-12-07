@@ -10,6 +10,7 @@ import {
 } from "@/lib/devotional-service";
 import { getPublishedQAArticles } from "@/lib/qa-service";
 import { getAllBookBibliographies } from "@/lib/books-service";
+import { getAllSundayPrepsSorted } from "@/lib/sunday-prep-service";
 
 const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ||
@@ -36,6 +37,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: now,
       changeFrequency: "weekly",
       priority: 0.8,
+    },
+    {
+      url: `${SITE_URL}/sunday-prep`,
+      lastModified: now,
+      changeFrequency: "weekly",
+      priority: 0.9,
     },
     {
       url: `${SITE_URL}/qa`,
@@ -85,6 +92,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })
   );
 
+  const sundayPrepRoutes: MetadataRoute.Sitemap = getAllSundayPrepsSorted().map(
+    (prep) => ({
+      url: `${SITE_URL}/sunday-prep/${prep.weekId}`,
+      lastModified: parseValidDate(prep.publishedAt, now),
+      changeFrequency: "monthly",
+      priority: 0.85,
+    })
+  );
+
   // /books 本身為重新導向頁，直接收錄各卷書目實體頁面
   const bookRoutes: MetadataRoute.Sitemap = getAllBookBibliographies().map(
     (book) => ({
@@ -95,5 +111,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })
   );
 
-  return [...staticRoutes, ...devotionalRoutes, ...qaRoutes, ...bookRoutes];
+  return [...staticRoutes, ...sundayPrepRoutes, ...devotionalRoutes, ...qaRoutes, ...bookRoutes];
 }

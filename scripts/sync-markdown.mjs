@@ -1,7 +1,7 @@
 import fs from "fs";
 import path from "path";
 import { syncQA } from "./sync-qa.mjs";
-import { syncSermons } from "./sync-sermons.mjs";
+import { syncSundayPrep } from "./sync-sunday-prep.mjs";
 
 let BIBLE_CACHE = {};
 const bibleCachePath = path.join(process.cwd(), "data", "bible-cache.json");
@@ -1155,6 +1155,6 @@ console.log(`✓ Updated books-service.ts with ${allBibliographies.length} bibli
 syncQA();
 
 // ==========================================
-// Sunday Sermons / 主日證道 Scanning Routine
+// Sunday Prep / 主日預備 Scanning Routine
 // ==========================================
-syncSermons(BIBLE_CACHE, getBibliaUrl);
+syncSundayPrep(BIBLE_CACHE, getBibliaUrl);

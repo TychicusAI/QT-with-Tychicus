@@ -1,6 +1,6 @@
 import { PrayerPsalmInfo } from "@/types/devotional";
 
-export interface SermonChapter {
+export interface SundayPrepChapter {
   id: string; // e.g. 'ch-1', 'ch-2'
   index: number; // 1-based chapter index
   title: string;
@@ -10,7 +10,7 @@ export interface SermonChapter {
   startSec: number; // Cumulative start second (overridden by TTS chapters.json when available)
 }
 
-export interface SundaySermon {
+export interface SundayPrep {
   weekId: string; // e.g. '2026-12-07'
   title: string;
   scriptureRef: string; // e.g. '哥林多後書 12:1-21'
@@ -18,13 +18,13 @@ export interface SundaySermon {
   goldenVerseText?: string;
   goldenVerseBibliaUrl?: string;
   prayerPsalm?: PrayerPsalmInfo;
-  estimatedDurationLabel: string; // e.g. '約 30 分鐘'
+  estimatedDurationLabel: string; // e.g. '約 13–15 分鐘'
   estimatedDurationSeconds: number;
   summary: string;
-  chapters: SermonChapter[];
+  chapters: SundayPrepChapter[];
   fullTranscript: string;
   totalPureChineseChars: number;
-  audioUrl: string; // e.g. '/audio/2026-12-07/sermon.mp3'
+  audioUrl: string; // e.g. '/audio/2026-12-07/sunday-prep.mp3'
   hasAudio: boolean;
   publishedAt: string;
   isCurrent?: boolean;
