@@ -55,7 +55,7 @@ export const encore_2026_12_07: DevotionalWeek = {
       ],
       "meditationQuestion": "步入人生下半場後，有沒有哪一段昔日的頭銜、功績或資歷，是您偶爾仍會不自覺拿出來證明自我價值的？今天在最平凡的居家日常裡，哪一件微小不起眼的動作（就像為愛神撿起一根草桿），能成為您向主獻上的喜樂敬拜？",
       "audioUrl": "/audio/2026-12-07/encore/mon.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "tue",
@@ -100,7 +100,7 @@ export const encore_2026_12_07: DevotionalWeek = {
       ],
       "meditationQuestion": "步入人生下半場後，身體裡哪一處「吃藥也無法完全消除」的慢性不適或體力限制，是您至今最難和解的？回頭細看，這份限制有沒有在某些意想不到的時刻，反而成為保守您謙卑放慢腳步、更緊密倚靠主的「壓艙石」？",
       "audioUrl": "/audio/2026-12-07/encore/tue.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "wed",
@@ -145,7 +145,7 @@ export const encore_2026_12_07: DevotionalWeek = {
       ],
       "meditationQuestion": "最近這段時間，有沒有哪一件事（體力、健康、財務或孤單感）悄悄讓您產生「不夠用」的焦慮？讀完海邊貧婦與司布真在馬車上大笑的見證後，今天您可以如何把這份擔憂放進基督「絕對夠用」的恩典大海裡？",
       "audioUrl": "/audio/2026-12-07/encore/wed.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "thu",
@@ -190,7 +190,7 @@ export const encore_2026_12_07: DevotionalWeek = {
       ],
       "meditationQuestion": "回顧您走過的這大半輩子，哪一段「沒有掌聲、沒有人頒獎、卻靠著主默默忍耐撐過來」的歲月，如今在哥林多後書 12 章 12 節的光照下，讓您重新看見神大能的奇妙憑據？今天您願意如何向主為那段日子獻上感謝？",
       "audioUrl": "/audio/2026-12-07/encore/thu.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "fri",
@@ -235,7 +235,7 @@ export const encore_2026_12_07: DevotionalWeek = {
       ],
       "meditationQuestion": "在與兒女、晚輩或教會年輕人的互動中，有沒有哪一份我曾經付出的心力，至今仍讓我心裡隱隱期待回報或感到委屈？今天我可以如何把這份期待交託給主，讓自己在基督的愛裡得著完全滿足，成為一位更自由、不越界的祝福者？",
       "audioUrl": "/audio/2026-12-07/encore/fri.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "sat",
@@ -280,7 +280,7 @@ export const encore_2026_12_07: DevotionalWeek = {
       ],
       "meditationQuestion": "在教會團契、親友茶敘或手機群組裡，當有人開始流露不滿、批評同工或議論世代差異時，我平常會如何回應？今天我可以如何實際操練「在神面前說話、只求造就教會」，並為教會裡哪一位牧者或年輕世代獻上流淚守望的禱告？",
       "audioUrl": "/audio/2026-12-07/encore/sat.mp3",
-      "hasAudio": false
+      "hasAudio": true
     }
   ],
   "publishedAt": "2026-12-07",

@@ -130,7 +130,7 @@ export function AboutViewer() {
                 三基石研經與禱告工程
               </h3>
               <p className="text-sm text-stone-600 dark:text-stone-400 leading-relaxed">
-                每週先產出萬字級<strong>學術微觀釋經筆記 (study.md)</strong>、<strong>三軌真實具名見證庫 (illustrations.md)</strong> 與<strong>逐日詩篇禱讀素材庫 (prayers.md)</strong>。在學術、見證與禱告地基未奠定前，絕不盲目產出每日靈修。
+                每週先產出萬字級<strong>學術微觀釋經筆記</strong>、<strong>三軌真實具名見證庫</strong>與<strong>逐日詩篇禱讀素材庫</strong>。在學術、見證與禱告地基未奠定前，絕不盲目產出每日靈修。
               </p>
             </div>
 

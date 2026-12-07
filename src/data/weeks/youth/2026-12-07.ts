@@ -280,7 +280,7 @@ export const youth_2026_12_07: DevotionalWeek = {
       ],
       "meditationQuestion": "最近在你的私密聊天群組、職場茶水間或心裡暗處，有沒有哪幾根「毀謗、讒言或嫉妒」的羽毛正準備撒出去，或者有沒有某個反覆妥協卻還沒徹底交給主的隱蔽破口？今天你願意在神面前採取哪一個具體的悔改與「造就人」的行動？",
       "audioUrl": "/audio/2026-12-07/youth/sat.mp3",
-      "hasAudio": false
+      "hasAudio": true
     }
   ],
   "publishedAt": "2026-12-07",

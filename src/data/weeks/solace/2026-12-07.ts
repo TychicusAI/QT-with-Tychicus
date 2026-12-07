@@ -55,7 +55,7 @@ export const solace_2026_12_07: DevotionalWeek = {
       ],
       "meditationQuestion": "今天如果有任何時刻覺得自己「不夠喜樂、不夠剛強、禱告沒力氣」，或感覺旁人的屬靈鼓勵反而帶來壓力，請不要責怪自己。安靜地靠在椅背或枕頭上，輕輕閉上眼睛，在心裡對主耶穌說：「主啊，我撕掉屬靈超人的標籤了；我現在真的很累，謝謝祢允許我誠實軟弱地待在祢身邊。",
       "audioUrl": "/audio/2026-12-07/solace/mon.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "tue",
@@ -100,7 +100,7 @@ export const solace_2026_12_07: DevotionalWeek = {
       ],
       "meditationQuestion": "今天如果在疼痛發作、檢查未見好轉，或為親人代禱感到無力時，心裡再次冒出「為什麼神不聽我的禱告」的孤單感，請輕輕把手掌向上攤開放在棉被或膝上。不需要強迫自己想通原因，只要在心裡對主耶穌輕聲說：「主啊，我還是好希望這根刺能離開，我不明白為什麼它還在；但我知道祢沒有拒絕我，我把今天交在祢釘痕的手裡。",
       "audioUrl": "/audio/2026-12-07/solace/tue.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "wed",
@@ -145,7 +145,7 @@ export const solace_2026_12_07: DevotionalWeek = {
       ],
       "meditationQuestion": "今天當你因為身體限制或情緒低落而懷念「從前健康的自己」、覺得自己什麼都做不了時，請不要自責。安靜靠在椅背或枕頭上，想像一座溫暖堅固的榮耀帳棚正輕輕覆蓋在你身上，在心裡對主耶穌說：「主啊，我把對舊日自己的不捨交給祢；今天我就安靜待在祢夠用恩典的帳棚裡歇息。",
       "audioUrl": "/audio/2026-12-07/solace/wed.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "thu",
@@ -190,7 +190,7 @@ export const solace_2026_12_07: DevotionalWeek = {
       ],
       "meditationQuestion": "今天如果聽見旁人無心的話語而感到委屈，或在疼痛中覺得「全世界沒人懂我有多難熬」，請輕輕閉上眼睛，在心裡想像主耶穌安靜坐在你床邊、向你伸出帶著釘痕的雙手。不需要說長篇大論，只要輕聲對祂說：「主耶穌，謝謝祢不是局外人，謝謝祢真的懂我現在有多痛。",
       "audioUrl": "/audio/2026-12-07/solace/thu.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "fri",
@@ -235,7 +235,7 @@ export const solace_2026_12_07: DevotionalWeek = {
       ],
       "meditationQuestion": "如果你今天是照顧者，請給自己十分鐘完全不處理雜務的安靜空檔，坐下來喝一杯溫水，輕聲對主說：「主啊，照顧我親人這件事太大了，我不是救主，今天請祢親自接手。」如果你今天是病友，請輕輕對身邊照顧你的人說一句「謝謝你」，同時在心裡對主說：「主啊，謝謝祢讓我知道我不是拖油瓶，我依然被愛。",
       "audioUrl": "/audio/2026-12-07/solace/fri.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "sat",
@@ -280,7 +280,7 @@ export const solace_2026_12_07: DevotionalWeek = {
       ],
       "meditationQuestion": "今天是本週微光靈修的最後一天。如果這週有任何時刻讓你覺得心裡沉重想哭，請允許自己在主面前自然地流淚或長長嘆一口氣，不必強迫自己擠出微笑。安靜地閉上眼睛，想像主耶穌坐在你身旁輕輕握著你的手，在心裡默念：「主啊，謝謝祢陪我走過這一週，刺雖然還在，但祢夠用的恩典覆庇著我；我安靜等候祢親手擦去一切眼淚的那一天。",
       "audioUrl": "/audio/2026-12-07/solace/sat.mp3",
-      "hasAudio": false
+      "hasAudio": true
     }
   ],
   "publishedAt": "2026-12-07",

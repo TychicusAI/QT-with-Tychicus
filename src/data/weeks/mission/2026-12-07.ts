@@ -55,7 +55,7 @@ export const mission_2026_12_07: DevotionalWeek = {
       ],
       "meditationQuestion": "無論你是在前線禾場還是本地日常職場，有沒有哪些時刻你因為日子太過瑣碎平凡、缺乏「可以寫進見證裡的戲劇突破」而感到灰心？今天在你所處的環境裡，哪一件別人能親眼「看見、聽見」的微小忠心，是你願意單單為了愛主而認真去做的？",
       "audioUrl": "/audio/2026-12-07/mission/mon.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "tue",
@@ -100,7 +100,7 @@ export const mission_2026_12_07: DevotionalWeek = {
       ],
       "meditationQuestion": "在你的跨文化服事或日常職場、鄰舍見證裡，有沒有哪一根「尚未被神挪去的刺」（身體限制、口才笨拙、時間緊繃或性格弱點），正被你當成暫時不敢跨出一步的理由？今天你可以如何像亞斯理與史萊瑟一樣，帶著這份有限依然忠心愛身邊的一個人？",
       "audioUrl": "/audio/2026-12-07/mission/tue.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "wed",
@@ -145,7 +145,7 @@ export const mission_2026_12_07: DevotionalWeek = {
       ],
       "meditationQuestion": "在你的跨文化服事或日常職場、鄰舍見證裡，哪一個「我覺得自己不夠格、不夠強」的軟弱裂縫，最常讓你停滯不前？如果神此刻正邀請你就在這份不足裡經歷基督能力的「覆庇」，你願意今天踏出哪一個倚靠祂的小小步伐？",
       "audioUrl": "/audio/2026-12-07/mission/wed.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "thu",
@@ -190,7 +190,7 @@ export const mission_2026_12_07: DevotionalWeek = {
       ],
       "meditationQuestion": "作為後方支持者或本地教會成員，我們在為宣教士代禱與奉獻時，是否常不自覺期待聽到「戲劇性的突破」，而忽略了長期托住那些在枯燥日常中默默「苦撐」的工人？今天你可以特別聯繫或寫一封鼓勵訊息給哪一位長期默默服事的同工或前線宣教士？",
       "audioUrl": "/audio/2026-12-07/mission/thu.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "fri",
@@ -235,7 +235,7 @@ export const mission_2026_12_07: DevotionalWeek = {
       ],
       "meditationQuestion": "面對身邊尚未認識基督的同事、鄰舍或特定群體，我們是習慣站在安全距離外談論「他們」，還是願意像保羅與達米安一樣走進「我們」、甘心為他們的真實需要費財費力？在我們的教會或服事團隊中，還可以如何強化財務與動機的透明清白，使福音毫無破口？",
       "audioUrl": "/audio/2026-12-07/mission/fri.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "sat",
@@ -280,7 +280,7 @@ export const mission_2026_12_07: DevotionalWeek = {
       ],
       "meditationQuestion": "在我們所屬的本地教會、團契或事奉團隊裡，有沒有哪些正在悄悄滲水的「紛爭、嫉妒、結黨或背後耳語」可能讓我們的福音見證成為沉船？本週我們可以如何實際為海內外宣教團隊的合一與聖潔代禱，並在自己所處的群體中率先活出悔改與造就？",
       "audioUrl": "/audio/2026-12-07/mission/sat.mp3",
-      "hasAudio": false
+      "hasAudio": true
     }
   ],
   "publishedAt": "2026-12-07",

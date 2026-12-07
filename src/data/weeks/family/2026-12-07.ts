@@ -55,7 +55,7 @@ export const family_2026_12_07: DevotionalWeek = {
       ],
       "meditationQuestion": "在我們家最近的相處裡，有沒有哪一塊看不見的「計分板」（例如比誰比較累、比誰比較有道理、比誰表現較好）正悄悄製造壓力？如果今晚全家人只看彼此在日常裡「所看見、所聽見」的一件真實好品格，你最想當面感謝哪一位家人？",
       "audioUrl": "/audio/2026-12-07/family/mon.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "tue",
@@ -100,7 +100,7 @@ export const family_2026_12_07: DevotionalWeek = {
       ],
       "meditationQuestion": "在我們家目前的日常裡，哪一個「暫時趕不走的難題或限制」最常讓大家感到疲憊或容易動怒？如果全家人今天試著一起數算，這個重擔其實在哪些方面反而讓我們更緊密地倚靠神或更懂得體諒彼此，你們會發現什麼？",
       "audioUrl": "/audio/2026-12-07/family/tue.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "wed",
@@ -145,7 +145,7 @@ export const family_2026_12_07: DevotionalWeek = {
       ],
       "meditationQuestion": "這週家裡有哪些時刻，讓你覺得自己的耐心、體力或情緒水缸「徹底見底」了？如果下次再遇到這種快沒電的瞬間，全家人可以如何彼此提醒，先停下來向主呼求「祢的恩典夠我們用」，讓基督的帳棚覆庇在我們中間？",
       "audioUrl": "/audio/2026-12-07/family/wed.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "thu",
@@ -190,7 +190,7 @@ export const family_2026_12_07: DevotionalWeek = {
       ],
       "meditationQuestion": "回想最近一週家裡的互動，哪一件事最考驗你們全家的耐心？身為父母或孩子，過去這段時間對方哪一個默默堅持的「百般忍耐」（或許平常被我們習以為常忽略了），是你今晚最想親口向對方表達感謝的？",
       "audioUrl": "/audio/2026-12-07/family/thu.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "fri",
@@ -235,7 +235,7 @@ export const family_2026_12_07: DevotionalWeek = {
       ],
       "meditationQuestion": "父母與孩子可以一起溫柔地聊聊：作為父母，我有沒有在不自覺中讓孩子覺得我的付出帶著「期待回報或控制」的壓力？作為孩子，我最近有沒有因為誤解或急躁，而忽略了父母默默為家「費財費力」的愛？今晚可以如何用一句具體的感謝或擁抱來修復彼此的信任？",
       "audioUrl": "/audio/2026-12-07/family/fri.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "sat",
@@ -280,7 +280,7 @@ export const family_2026_12_07: DevotionalWeek = {
       ],
       "meditationQuestion": "這週在家裡，有沒有哪幾句出於惱怒或翻舊帳的「羽毛」不小心傷到了伴侶、父母或孩子？今晚全家可以一起做哪一個具體的修復行動（例如為急躁的口氣道歉、彼此說一句真心造就的話），好叫我們的家在主面前重新得著潔淨與合一？",
       "audioUrl": "/audio/2026-12-07/family/sat.mp3",
-      "hasAudio": false
+      "hasAudio": true
     }
   ],
   "publishedAt": "2026-12-07",
