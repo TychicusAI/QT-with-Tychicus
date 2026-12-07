@@ -102,7 +102,7 @@ function parseSundayPrepMarkdown(content, weekId, isCurrent, bibleCache, getBibl
   // Optional ## [MAP] section parsing (interactive 6-day chapter flow diagram)
   let chapterMap = undefined;
   let contentWithoutMap = content;
-  const mapMatch = content.match(/^##\s+\[MAP\][^\n]*\n([\s\S]*?)(?=\n---\s*\n|\n##\s+\[CHAPTER\]|$)/m);
+  const mapMatch = content.match(/(?:^|\n)##\s+\[MAP\][^\n]*\n([\s\S]*?)(?=\n---[ \t]*(?:\n|$)|\n##\s+\[CHAPTER\]|$)/);
   if (mapMatch) {
     const mapLines = mapMatch[1]
       .split("\n")
@@ -250,8 +250,9 @@ export function syncSundayPrep(bibleCache, getBibliaUrl) {
       prepObj.totalPureChineseChars >= SUNDAY_PREP_CJK_TARGET.min &&
       prepObj.totalPureChineseChars <= SUNDAY_PREP_CJK_TARGET.max;
     const wcFlag = wcOk ? "✓" : "⚠️";
+    const mapCount = prepObj.chapterMap ? prepObj.chapterMap.length : 0;
     console.log(
-      `${wcFlag} [SundayPrep] Generated ${outTs} (${prepObj.title}, ${prepObj.chapters.length} chapters, ${prepObj.totalPureChineseChars} 純中文字, 約 ${prepObj.estimatedReadingMinutes} 分鐘閱讀)`
+      `${wcFlag} [SundayPrep] Generated ${outTs} (${prepObj.title}, ${prepObj.chapters.length} chapters, ${mapCount} map nodes, ${prepObj.totalPureChineseChars} 純中文字, 約 ${prepObj.estimatedReadingMinutes} 分鐘閱讀)`
     );
     synced.push({ weekId, varName });
   }
