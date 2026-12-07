@@ -1007,6 +1007,7 @@ export function getRecommendedDayIdForToday(): string {
     case 6:
       return "sat";
     case 0:
+      return "sun";
     default:
       return "mon";
   }

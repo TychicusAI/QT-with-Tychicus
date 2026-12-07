@@ -267,7 +267,7 @@ export function SundayPrepViewer({
   };
 
   return (
-    <div className="min-h-screen bg-stone-50 dark:bg-slate-950 text-stone-800 dark:text-stone-200 transition-colors duration-200">
+    <div className="min-h-screen overflow-x-hidden w-full bg-stone-50 dark:bg-slate-950 text-stone-800 dark:text-stone-200 transition-colors duration-200">
       <Navbar />
 
       <main className="max-w-4xl mx-auto px-4 sm:px-6 pt-8 pb-24 space-y-8">
@@ -471,7 +471,7 @@ export function SundayPrepViewer({
         {/* Full Article Reader */}
         <section
           id="reading-start"
-          className="rounded-3xl bg-white dark:bg-slate-900 border border-stone-200/80 dark:border-slate-800 p-6 sm:p-10 shadow-sm space-y-8 scroll-mt-20"
+          className="rounded-3xl bg-white dark:bg-slate-900 border border-stone-200/80 dark:border-slate-800 p-5 sm:p-10 shadow-sm space-y-8 scroll-mt-20"
         >
           <div className="flex items-center justify-between flex-wrap gap-3 pb-4 border-b border-stone-200/70 dark:border-slate-800">
             <div className="flex items-center gap-2">

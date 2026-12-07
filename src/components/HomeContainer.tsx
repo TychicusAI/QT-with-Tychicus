@@ -5,6 +5,7 @@ import { Navbar } from "@/components/Navbar";
 import { TodayHeroCard } from "@/components/TodayHeroCard";
 import { WeeklyTimeline } from "@/components/WeeklyTimeline";
 import { getCurrentWeek, getAllWeeksSorted, formatWeekDateRange, getRecommendedDayIdForToday } from "@/lib/devotional-service";
+import { getSundayPrepByWeekId } from "@/lib/sunday-prep-service";
 import { usePreferredVersion } from "@/lib/storage";
 import Link from "next/link";
 import { Sparkles, Heart, Layers, Users, Sparkle, Library, Calendar, ChevronRight, History, Sun, Compass, HeartHandshake, ScrollText, Mail } from "lucide-react";
@@ -30,6 +31,10 @@ export function HomeContainer() {
   const rawActiveWeek = allWeeks.find((w) => w.id === selectedWeekId) || currentWeek;
   const activeWeek = React.useMemo(() => ({ ...rawActiveWeek, version }), [rawActiveWeek, version]);
   const heroWeek = React.useMemo(() => ({ ...currentWeek, version }), [currentWeek, version]);
+  const heroSundayPrep = React.useMemo(
+    () => getSundayPrepByWeekId(currentWeek.id) ?? null,
+    [currentWeek.id]
+  );
 
   return (
     <div className="min-h-screen flex flex-col bg-[#fbfbf9] dark:bg-[#090d16] text-stone-900 dark:text-stone-100 selection:bg-amber-500/20 overflow-x-hidden w-full">
@@ -188,7 +193,12 @@ export function HomeContainer() {
         </section>
 
         {/* 1. Hero: Today's Devotional Quick Card */}
-        <TodayHeroCard key={`hero-${version}`} week={heroWeek} recommendedDayId={recommendedDayId} />
+        <TodayHeroCard
+          key={`hero-${version}`}
+          week={heroWeek}
+          recommendedDayId={recommendedDayId}
+          sundayPrep={heroSundayPrep}
+        />
 
         {/* 2. Week Selector Bar & 6-Day Devotional Journey */}
         <section className="space-y-4">
