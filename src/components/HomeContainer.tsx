@@ -4,17 +4,20 @@ import React, { useState, useEffect } from "react";
 import { Navbar } from "@/components/Navbar";
 import { TodayHeroCard } from "@/components/TodayHeroCard";
 import { WeeklyTimeline } from "@/components/WeeklyTimeline";
-import { getCurrentWeek, getAllWeeksSorted, formatWeekDateRange, getRecommendedDayIdForToday } from "@/lib/devotional-service";
+import { getCurrentWeek, getCurrentWeekForDate, getAllWeeksSorted, formatWeekDateRange, getRecommendedDayIdForToday } from "@/lib/devotional-service";
 import { getSundayPrepByWeekId } from "@/lib/sunday-prep-service";
 import { usePreferredVersion } from "@/lib/storage";
 import Link from "next/link";
 import { Sparkles, Heart, Layers, Users, Sparkle, Library, Calendar, ChevronRight, History, Sun, Compass, HeartHandshake, ScrollText, Mail } from "lucide-react";
 
 export function HomeContainer() {
+  const [clientDate, setClientDate] = useState<Date | null>(null);
   const [recommendedDayId, setRecommendedDayId] = useState("mon");
 
   useEffect(() => {
-    setRecommendedDayId(getRecommendedDayIdForToday());
+    const now = new Date();
+    setClientDate(now);
+    setRecommendedDayId(getRecommendedDayIdForToday(now));
   }, []);
   const [version, setVersion] = usePreferredVersion();
 
@@ -24,8 +27,12 @@ export function HomeContainer() {
   const isSolace = version === "solace";
   const isExegesis = version === "exegesis";
   const allWeeks = React.useMemo(() => getAllWeeksSorted(version), [version]);
-  const currentWeek = getCurrentWeek(version);
-  const [selectedWeekId, setSelectedWeekId] = useState<string>(() => currentWeek.id);
+  const currentWeek = React.useMemo(
+    () => (clientDate ? getCurrentWeekForDate(version, clientDate) : getCurrentWeek(version)),
+    [version, clientDate]
+  );
+  const [userSelectedWeekId, setUserSelectedWeekId] = useState<string | null>(null);
+  const selectedWeekId = userSelectedWeekId ?? currentWeek.id;
 
   // If version changed and selected week doesn't exist, fallback to currentWeek
   const rawActiveWeek = allWeeks.find((w) => w.id === selectedWeekId) || currentWeek;
@@ -215,7 +222,7 @@ export function HomeContainer() {
                 return (
                   <button
                     key={w.id}
-                    onClick={() => setSelectedWeekId(w.id)}
+                    onClick={() => setUserSelectedWeekId(w.id === currentWeek.id ? null : w.id)}
                     className={`flex items-center gap-1.5 px-3 py-2 min-h-[38px] rounded-xl text-xs sm:text-sm font-bold transition cursor-pointer ${
                       isSelected
                         ? isExegesis
@@ -233,7 +240,7 @@ export function HomeContainer() {
                     }`}
                   >
                     <span>{rangeText}</span>
-                    {w.isCurrentWeek && (
+                    {w.id === currentWeek.id && (
                       <span
                         className={`text-xs px-2 py-0.5 rounded-full font-semibold ${
                           isSelected
@@ -280,20 +287,23 @@ export function HomeContainer() {
             </Link>
           </div>
 
-          {/* Past week indicator banner if activeWeek is not currentWeek */}
-          {!activeWeek.isCurrentWeek && (
+          {/* Non-current week indicator banner if activeWeek is not currentWeek */}
+          {activeWeek.id !== currentWeek.id && (
             <div className="flex flex-wrap items-center justify-between gap-3 px-4 py-2.5 rounded-xl bg-amber-500/10 dark:bg-amber-950/30 border border-amber-300/60 dark:border-amber-700/60 text-xs sm:text-sm text-amber-900 dark:text-amber-200">
               <span className="flex items-center gap-1.5">
                 <History className="w-4 h-4 text-amber-600 dark:text-amber-400 shrink-0" />
                 <span>
-                  您目前檢視的是過往靈修週次（{formatWeekDateRange(activeWeek)}・{activeWeek.title}）。
+                  {activeWeek.id > currentWeek.id
+                    ? "您目前檢視的是預先上架的未來靈修週次"
+                    : "您目前檢視的是過往靈修週次"}
+                  （{formatWeekDateRange(activeWeek)}・{activeWeek.title}）。
                 </span>
               </span>
               <button
-                onClick={() => setSelectedWeekId(currentWeek.id)}
+                onClick={() => setUserSelectedWeekId(null)}
                 className="font-bold underline hover:text-amber-700 dark:hover:text-amber-100 cursor-pointer shrink-0 min-h-[36px] py-1"
               >
-                回到最新當週
+                回到當週
               </button>
             </div>
           )}
@@ -302,7 +312,7 @@ export function HomeContainer() {
           <WeeklyTimeline
             key={`timeline-${version}-${activeWeek.id}`}
             week={activeWeek}
-            recommendedDayId={recommendedDayId}
+            recommendedDayId={activeWeek.id === currentWeek.id ? recommendedDayId : ""}
           />
         </section>
 

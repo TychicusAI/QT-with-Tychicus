@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useMemo } from "react";
+import React, { useState, useMemo, useEffect } from "react";
 import Link from "next/link";
 import {
   Calendar,
@@ -19,14 +19,19 @@ import {
   ScrollText,
 } from "lucide-react";
 import { DevotionalWeek } from "@/types/devotional";
-import { getWeeksByVersion, formatWeekDateRange } from "@/lib/devotional-service";
+import { getWeeksByVersion, getCurrentWeek, getCurrentWeekForDate, formatWeekDateRange } from "@/lib/devotional-service";
 import { usePreferredVersion, useCompletedDays } from "@/lib/storage";
 import { Navbar } from "@/components/Navbar";
 
 export function ArchiveViewer() {
   const [version, setVersion] = usePreferredVersion();
+  const [clientDate, setClientDate] = useState<Date | null>(null);
   const [searchQuery, setSearchQuery] = useState("");
   const completedMap = useCompletedDays();
+
+  useEffect(() => {
+    setClientDate(new Date());
+  }, []);
 
   const isFamily = version === "family";
   const isEncore = version === "encore";
@@ -34,6 +39,10 @@ export function ArchiveViewer() {
   const isSolace = version === "solace";
   const isExegesis = version === "exegesis";
   const allWeeks: DevotionalWeek[] = getWeeksByVersion(version);
+  const currentWeek = useMemo(
+    () => (clientDate ? getCurrentWeekForDate(version, clientDate) : getCurrentWeek(version)),
+    [version, clientDate]
+  );
 
   // Sort descending: newest week first
   const sortedWeeks = useMemo(() => {
@@ -331,11 +340,13 @@ export function ArchiveViewer() {
                     );
                     const dateRangeStr = formatWeekDateRange(week);
 
+                    const isCurrent = week.id === currentWeek.id;
+
                     return (
                       <article
                         key={week.id}
                         className={`rounded-3xl p-6 sm:p-7 border transition-all duration-200 ${
-                          week.isCurrentWeek
+                          isCurrent
                             ? isExegesis
                               ? "bg-gradient-to-br from-purple-500/10 via-white dark:via-stone-900 to-purple-500/5 border-purple-400/80 dark:border-purple-700/80 shadow-md shadow-purple-500/5"
                               : isSolace
@@ -354,7 +365,7 @@ export function ArchiveViewer() {
                         <div className="flex flex-col md:flex-row md:items-start justify-between gap-4 pb-4 border-b border-stone-200/70 dark:border-stone-800">
                           <div className="space-y-2">
                             <div className="flex flex-wrap items-center gap-2">
-                              {week.isCurrentWeek && (
+                              {isCurrent && (
                                 <span
                                   className={`px-2.5 py-0.5 rounded-full text-xs font-extrabold text-white shadow-xs ${
                                     isExegesis

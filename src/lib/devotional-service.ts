@@ -302,11 +302,40 @@ export function formatWeekDateRange(week: DevotionalWeek): string {
   }
 }
 
-export function getRecommendedDayIdForToday(): string {
+export function getMondayDateString(date: Date = new Date()): string {
+  const d = new Date(date.getFullYear(), date.getMonth(), date.getDate());
+  const day = d.getDay();
+  const diffToMonday = day === 0 ? -6 : 1 - day;
+  d.setDate(d.getDate() + diffToMonday);
+  const pad = (n: number) => String(n).padStart(2, "0");
+  return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+}
+
+export function getCurrentWeekForDate(
+  version: DevotionalVersion = "youth",
+  date: Date = new Date()
+): DevotionalWeek {
+  const weeks = getWeeksByVersion(version);
+  if (weeks.length === 0) return getCurrentWeek(version);
+
+  const mondayStr = getMondayDateString(date);
+  const exact = weeks.find((w) => w.id === mondayStr);
+  if (exact) return exact;
+
+  const weeksAsc = [...weeks].sort((a, b) => a.id.localeCompare(b.id));
+  const startedWeeks = weeksAsc.filter((w) => w.id <= mondayStr);
+  if (startedWeeks.length > 0) {
+    return startedWeeks[startedWeeks.length - 1];
+  }
+
+  return weeksAsc[0];
+}
+
+export function getRecommendedDayIdForToday(date: Date = new Date()): string {
   if (typeof window === "undefined") {
     return "mon";
   }
-  const dayOfWeek = new Date().getDay();
+  const dayOfWeek = date.getDay();
   switch (dayOfWeek) {
     case 1:
       return "mon";
