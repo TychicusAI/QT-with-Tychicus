@@ -1037,9 +1037,9 @@ function parseBookMarkdown(content, filename) {
 
   function getCategory(author, series, titleStr) {
     const accessibleSeries = ["TNTC", "For Everyone", "BST", "聖經信息", "丁道爾"];
-    const pastoralSeries = ["CSC", "SoGBC", "TTCS", "NIVAC", "Teach the Text", "Story of God", "Application Commentary"];
+    const pastoralSeries = ["CSC", "SoGBC", "TTCS", "NIVAC", "REC", "Teach the Text", "Story of God", "Application Commentary", "Reformed Expository"];
     
-    if (author.includes("Packer") || accessibleSeries.some(s => series.includes(s) || titleStr.includes(s))) {
+    if (author.includes("Packer") || author.includes("Bailey") || accessibleSeries.some(s => series.includes(s) || titleStr.includes(s))) {
       return { category: "accessible", categoryLabel: "大眾初學與靈修入門" };
     }
     if (pastoralSeries.some(s => series.includes(s) || titleStr.includes(s))) {

@@ -75,6 +75,12 @@ import { Cor2Ch12WeaknessPowerChart } from "@/components/charts/Cor2Ch12Weakness
 import { Cor2Ch12ApostolicSignsChart } from "@/components/charts/Cor2Ch12ApostolicSignsChart";
 import { Cor2Ch12FatherlyEdificationChart } from "@/components/charts/Cor2Ch12FatherlyEdificationChart";
 import { Cor2Ch12CourtroomMourningChart } from "@/components/charts/Cor2Ch12CourtroomMourningChart";
+import { Luke2CensusDavidChart } from "@/components/charts/Luke2CensusDavidChart";
+import { Luke2KatalymaMangerChart } from "@/components/charts/Luke2KatalymaMangerChart";
+import { Luke2ShepherdsTitlesChart } from "@/components/charts/Luke2ShepherdsTitlesChart";
+import { Luke2HeavenlyHostPeaceChart } from "@/components/charts/Luke2HeavenlyHostPeaceChart";
+import { Luke2RhemaWitnessesChart } from "@/components/charts/Luke2RhemaWitnessesChart";
+import { Luke2MaryShepherdsResponseChart } from "@/components/charts/Luke2MaryShepherdsResponseChart";
 import { ResponsiveChartWrapper } from "@/components/ResponsiveChartWrapper";
 
 interface DevotionalReaderProps {
@@ -165,6 +171,12 @@ export function DevotionalReader({ week, day }: DevotionalReaderProps) {
     "cor2-ch12-apostolic-signs": <Cor2Ch12ApostolicSignsChart />,
     "cor2-ch12-fatherly-edification": <Cor2Ch12FatherlyEdificationChart />,
     "cor2-ch12-courtroom-mourning": <Cor2Ch12CourtroomMourningChart />,
+    "luke2-census-david": <Luke2CensusDavidChart />,
+    "luke2-katalyma-manger": <Luke2KatalymaMangerChart />,
+    "luke2-shepherds-titles": <Luke2ShepherdsTitlesChart />,
+    "luke2-heavenly-host-peace": <Luke2HeavenlyHostPeaceChart />,
+    "luke2-rhema-witnesses": <Luke2RhemaWitnessesChart />,
+    "luke2-mary-shepherds-response": <Luke2MaryShepherdsResponseChart />,
   };
 
   const exegesisDayChartFallback: Record<string, React.ReactNode> = {
