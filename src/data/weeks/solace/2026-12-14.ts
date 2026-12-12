@@ -55,7 +55,7 @@ export const solace_2026_12_14: DevotionalWeek = {
       ],
       "meditationQuestion": "今天不需要急著整理所有被打亂的計畫，也不必強迫自己立刻想通這段路要走多久。你可以閉上眼睛，輕輕把手放在胸口，把此刻最讓你感到「失控與沉重」的那一件事在心裡交給主，慢慢默念三次：「主啊，人間劇本打亂了，祢仍是與我同行的以馬內利。",
       "audioUrl": "/audio/2026-12-14/solace/mon.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "tue",
@@ -100,7 +100,7 @@ export const solace_2026_12_14: DevotionalWeek = {
       ],
       "meditationQuestion": "如果你此刻正感到身體某處疼痛、疲倦，或照顧家人到了極限，請試著先放下必須「振作起來」的壓力。輕輕蓋好被子或靠在椅背上，感受這份真實的溫暖，想像那位曾經需要被布條溫柔包裹的主耶穌，此刻正溫柔地托住你，在心裡輕聲對祂說：「主啊，祢懂這具會痛的身體，我把自己交在祢懷裡休息。",
       "audioUrl": "/audio/2026-12-14/solace/tue.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "wed",
@@ -145,7 +145,7 @@ export const solace_2026_12_14: DevotionalWeek = {
       ],
       "meditationQuestion": "今晚當恐懼、疼痛或孤獨感悄悄襲來時，不需要急著強迫自己「變得勇敢」或「趕快有信心」。你可以靜靜靠在枕頭上，想像主耶穌就安靜坐在你的床沿，沒有責備、沒有催促，只是溫柔地握著你的手。在呼吸之間輕輕默念：「主啊，我這困苦人呼求祢，謝謝祢跨過深淵在這裡陪我。",
       "audioUrl": "/audio/2026-12-14/solace/wed.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "thu",
@@ -190,7 +190,7 @@ export const solace_2026_12_14: DevotionalWeek = {
       ],
       "meditationQuestion": "今天不需要勉強自己配合周圍的歡樂氣氛，也不必為了「笑不出來」感到愧疚。你可以找一個安靜的角落，如果心裡酸楚就放心流淚，把這份對整全平安的渴慕誠實告訴主。輕輕閉上眼睛，在呼吸間慢慢默念：「和平之主啊，祢作王掌權，求祢把祢所喜悅的平安放進我動搖的心。",
       "audioUrl": "/audio/2026-12-14/solace/thu.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "fri",
@@ -235,7 +235,7 @@ export const solace_2026_12_14: DevotionalWeek = {
       ],
       "meditationQuestion": "如果你此刻正等待一份令人緊張的醫療報告，或剛聽見一個讓人心碎的壞消息，不需要強迫自己立刻看見光明。你可以打開聖經或閉上眼睛，抓住一句你最熟悉的主的話語，想像烈火窯中的第四人就站在你身旁，輕輕默念：「主啊，祢是我的福分，求祢照祢的話在這深夜裡憐憫我。",
       "audioUrl": "/audio/2026-12-14/solace/fri.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "sat",
@@ -280,7 +280,7 @@ export const solace_2026_12_14: DevotionalWeek = {
       ],
       "meditationQuestion": "今天不需要再逼自己把「為什麼會這樣」想出答案。你可以舒舒服服地靠在枕頭或椅背上，想像自己就像一個已經不再哭鬧索討的孩子，把頭輕輕靠在天父溫暖安穩的懷中，慢慢深呼吸，在心裡輕聲默念：「主啊，我雖看不透一切，卻願如安靜的孩子靠在祢懷中。",
       "audioUrl": "/audio/2026-12-14/solace/sat.mp3",
-      "hasAudio": false
+      "hasAudio": true
     }
   ],
   "publishedAt": "2026-12-14",

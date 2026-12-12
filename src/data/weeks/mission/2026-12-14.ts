@@ -55,7 +55,7 @@ export const mission_2026_12_14: DevotionalWeek = {
       ],
       "meditationQuestion": "當你看見全球政局變動、前線宣教門戶收緊，或身邊出現越來越多跨文化面孔（移工、新住民、留學生）時，你習慣用焦慮與冷漠的眼光看待，還是能看見「神的宣教」正在背後調度？本週你可以為哪一位前線工人或身邊的跨文化鄰舍，跨出一個具體的代禱或接待行動？",
       "audioUrl": "/audio/2026-12-14/mission/mon.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "tue",
@@ -100,7 +100,7 @@ export const mission_2026_12_14: DevotionalWeek = {
       ],
       "meditationQuestion": "如果「聖誕節的意義不是回家，而是離家就近人」，這句話對此刻的你帶來什麼觸動？如果你在異鄉前線，哪份「待錯地方」的孤單最需要交給馬槽裡的基督？如果你在本地日常，本週你願意跨出安舒區，去主動關心哪一位離鄉背井的異鄉鄰舍或前線工人？",
       "audioUrl": "/audio/2026-12-14/mission/tue.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "wed",
@@ -145,7 +145,7 @@ export const mission_2026_12_14: DevotionalWeek = {
       ],
       "meditationQuestion": "檢視你在前線服事或本地日常的人際圈，有沒有哪一群人（例如不同社經背景、文化、語言或移工鄰舍）是你心裡總帶著一絲隱形優越感或疏離感的？效法耶穌用「馬槽」作為向牧羊人敞開歡迎的記號，本週你可以放下哪一項身段，主動走近他們建立平視的友誼？",
       "audioUrl": "/audio/2026-12-14/mission/wed.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "thu",
@@ -190,7 +190,7 @@ export const mission_2026_12_14: DevotionalWeek = {
       ],
       "meditationQuestion": "在充滿立場對立、族群隔閡或文化誤解的環境裡，你是否曾灰心覺得「對方太剛硬、福音根本傳不進去」？思想上帝把獨生子交給敵對人類作為「和平之子」，本週你可以在前線轉譯、日常對話或後方代禱中，採取哪一個柔和卻堅定的復和行動？",
       "audioUrl": "/audio/2026-12-14/mission/thu.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "fri",
@@ -235,7 +235,7 @@ export const mission_2026_12_14: DevotionalWeek = {
       ],
       "meditationQuestion": "思想上帝把福音第一棒交給「法庭上無作證資格的牧羊人」，這對你心裡「覺得自己不夠專業、沒資格作見證」的退縮帶來什麼釋放？如果你在前線，你如何更有意識地賦權與成全本土信徒？如果你在本地日常，本週你願意向哪一位身邊的朋友自然傳開一件主在你生命中所成的事？",
       "audioUrl": "/audio/2026-12-14/mission/fri.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "sat",
@@ -280,7 +280,7 @@ export const mission_2026_12_14: DevotionalWeek = {
       ],
       "meditationQuestion": "當宣教的熱情回歸平凡的日常工作，或者在前線工場看不見立竿見影的果效時，你最容易陷入哪一種疲乏或動搖？效法馬利亞把主的話存記心裡，以及牢房裡用稻草拼出「以馬內利」的宣教士，你打算如何在下週平凡的歸途裡，持續活出「只為基督」的讚美與忠心？",
       "audioUrl": "/audio/2026-12-14/mission/sat.mp3",
-      "hasAudio": false
+      "hasAudio": true
     }
   ],
   "publishedAt": "2026-12-14",

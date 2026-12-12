@@ -55,7 +55,7 @@ export const encore_2026_12_14: DevotionalWeek = {
       ],
       "meditationQuestion": "回首您這半生走過的歲月，有沒有哪一次當年以為「完全打亂計畫、令人措手不及」的外在變動，如今事過境遷回頭一看，卻驚喜地發現神正藉此把您帶進了祂的應許裡？這份過往的見證，如何幫助您今天更從容地為兒女或下半場的未知禱告交託？",
       "audioUrl": "/audio/2026-12-14/encore/mon.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "tue",
@@ -100,7 +100,7 @@ export const encore_2026_12_14: DevotionalWeek = {
       ],
       "meditationQuestion": "當年輕時忙碌的職場頭銜、外在排場與許多非做不可的事務漸漸卸下後，您的心靈「客房」騰出了怎樣的空間？在這個階段，您最想邀請馬槽裡的主耶穌走進您平凡日常的哪一個角落，與您同坐暢談？",
       "audioUrl": "/audio/2026-12-14/encore/tue.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "wed",
@@ -145,7 +145,7 @@ export const encore_2026_12_14: DevotionalWeek = {
       ],
       "meditationQuestion": "在退休交棒、空巢或生活步調漸漸安靜下來的這段歲月裡，哪一個瞬間曾讓您隱約有種「離開舞台、不再被需要」的失落感？今天聽見天父向無名牧羊人宣告「為您生了救主」，這份被主定睛看見的確據，如何溫柔地重新定義您下半場的守望價值？",
       "audioUrl": "/audio/2026-12-14/encore/wed.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "thu",
@@ -190,7 +190,7 @@ export const encore_2026_12_14: DevotionalWeek = {
       ],
       "meditationQuestion": "回首前半生，有沒有哪一件陳年的遺憾或虧欠感，至今仍偶爾在深夜裡偷走您心裡的平靜？今天聽見天軍宣告「平安歸與神所喜悅的人」，並領受這份「對神而言不算太多」的白白厚禮，您願意把哪一段過往交在十字架下、讓主為您帶來真正的和解？",
       "audioUrl": "/audio/2026-12-14/encore/thu.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "fri",
@@ -235,7 +235,7 @@ export const encore_2026_12_14: DevotionalWeek = {
       ],
       "meditationQuestion": "回顧您這一生跟隨主的歷程，哪一件親身經歷過的「主所成的奇事」最讓您至今想起來依然眼眶發熱？這週您願不願意找一個自然溫暖的時刻，把它像說故事一樣分享給一位兒孫或同齡老友聽？",
       "audioUrl": "/audio/2026-12-14/encore/fri.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "sat",
@@ -280,7 +280,7 @@ export const encore_2026_12_14: DevotionalWeek = {
       ],
       "meditationQuestion": "走過這半生，您心裡目前還有哪一塊「還沒完全看懂、偶爾仍放不下」的人生拼圖（例如對兒女的牽掛、某段往事或未來的安排），今天願意學像馬利亞先安靜存在心裡、如斷奶嬰孩般交託給主？下週回到平淡日常時，您想如何為自己活出那份「心裡的國度」與讚美？",
       "audioUrl": "/audio/2026-12-14/encore/sat.mp3",
-      "hasAudio": false
+      "hasAudio": true
     }
   ],
   "publishedAt": "2026-12-14",

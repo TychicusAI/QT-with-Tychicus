@@ -55,7 +55,7 @@ export const family_2026_12_14: DevotionalWeek = {
       ],
       "meditationQuestion": "最近在我們家裡，有沒有哪一件「計畫被打亂」或「外在環境變動」的事，讓父母特別焦慮、也讓孩子感到很有壓力？今晚我們能不能放下互相指責，一起聊聊各自心裡最真實的擔心，並把它交給那位掌管明天的主？",
       "audioUrl": "/audio/2026-12-14/family/mon.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "tue",
@@ -100,7 +100,7 @@ export const family_2026_12_14: DevotionalWeek = {
       ],
       "meditationQuestion": "在我們家的日常生活裡，有沒有哪一種「完美主義的排場或標準」（例如總希望家裡看起來無懈可擊、或在別人面前不能丟臉）正讓大人和孩子都覺得緊繃？如果今天我們選擇像伯利恆的平民起居室一樣，在不完美中單純歡迎主耶穌作主角，家裡的氣氛會有什麼不同？",
       "audioUrl": "/audio/2026-12-14/family/tue.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "wed",
@@ -145,7 +145,7 @@ export const family_2026_12_14: DevotionalWeek = {
       ],
       "meditationQuestion": "最近這段時間，有沒有哪一件你默默承受的辛苦、委屈或壓力，讓你覺得「家裡好像沒人真正看見」？今晚在餐桌或客廳裡，我們願不願意先放下防衛與說教，輪流對身邊的家人說一句「我最近看見你很辛苦／很努力的地方是……」？",
       "audioUrl": "/audio/2026-12-14/family/wed.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "thu",
@@ -190,7 +190,7 @@ export const family_2026_12_14: DevotionalWeek = {
       ],
       "meditationQuestion": "最近在我們家裡，有沒有哪一條還沒填平的「無形戰壕」（例如一件沒說開的委屈、一場表面的冷戰，或心裡正等著對方先低頭的僵局）？如果今天我們憑著「神已白白喜悅我們」的恩典，誰願意先跨出一步、用一句溫柔的話把和平帶回家裡？",
       "audioUrl": "/audio/2026-12-14/family/thu.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "fri",
@@ -235,7 +235,7 @@ export const family_2026_12_14: DevotionalWeek = {
       ],
       "meditationQuestion": "在我們家裡，信仰比較像「大家每年都聽過、覺得很不錯的節慶故事」，還是像牧羊人那樣「每天都在生活裡親身尋見、忍不住想分享的真實經歷」？這週你能不能在餐桌上，向家人分享一件最近讓你真實感受到神同在或神話語信實的小事？",
       "audioUrl": "/audio/2026-12-14/family/fri.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "sat",
@@ -280,7 +280,7 @@ export const family_2026_12_14: DevotionalWeek = {
       ],
       "meditationQuestion": "在我們家即將「回去」面對下週忙碌的上班、上學與家務日常之前，有沒有哪一塊「還沒看懂的家庭或未來拼圖」，是我們願意學像馬利亞先安靜存在心裡交託給主的？我們可以一起在這個家裡建立哪一個小小的「日常讚美習慣」（例如飯前分享一件感恩的小事），讓洗碗槽與書桌旁也能延續伯利恆的敬拜？",
       "audioUrl": "/audio/2026-12-14/family/sat.mp3",
-      "hasAudio": false
+      "hasAudio": true
     }
   ],
   "publishedAt": "2026-12-14",

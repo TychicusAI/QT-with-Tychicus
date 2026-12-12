@@ -55,7 +55,7 @@ export const youth_2026_12_14: DevotionalWeek = {
       ],
       "meditationQuestion": "最近在你的學業、職涯或生活藍圖中，有沒有哪一項「無法抗拒的外在變動或系統規則」正硬生生打亂你的計畫？如果試著把目光從令人無力的「該撒詔書」移開，轉向那位正藉此引領你前行的隱形君王，你今天最想交託給祂的是哪一份執著？",
       "audioUrl": "/audio/2026-12-14/youth/mon.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "tue",
@@ -100,7 +100,7 @@ export const youth_2026_12_14: DevotionalWeek = {
       ],
       "meditationQuestion": "檢視你最近一週的時間表與心思焦點，有哪些「厚重大衣」（如待辦事項、績效執念、比較心態或娛樂填塞）正把你的心房塞得滿滿的？如果今天要為馬槽裡的救主騰出一塊真實而安靜的空間，你願意先放下哪一樣東西？",
       "audioUrl": "/audio/2026-12-14/youth/tue.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "wed",
@@ -145,7 +145,7 @@ export const youth_2026_12_14: DevotionalWeek = {
       ],
       "meditationQuestion": "在最近的生活與人際互動裡，哪一個時刻最讓你感到像那個小女孩一樣「我看見了熱鬧的世界，卻覺得沒有人真正看見我」？聽見天使向無名牧羊人宣告「為你們生了救主」以及馬槽敞開的歡迎記號，這份個人化的定睛如何安慰你今天的心？",
       "audioUrl": "/audio/2026-12-14/youth/wed.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "thu",
@@ -190,7 +190,7 @@ export const youth_2026_12_14: DevotionalWeek = {
       ],
       "meditationQuestion": "最近你的內心最常靠什麼條件（例如工作表現、存款數字、伴侶或長輩的肯定、甚至完美的屬靈表現）來換取短暫的「假和平」？如果今天你選擇把這一切條件交給主，單單憑信領受「我已是祂在基督裡所喜悅的人」，這份白白的平安會如何改變你今天的腳步？",
       "audioUrl": "/audio/2026-12-14/youth/thu.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "fri",
@@ -235,7 +235,7 @@ export const youth_2026_12_14: DevotionalWeek = {
       ],
       "meditationQuestion": "最近在你的信仰生活裡，哪一項聖經真理或感動讓你一直停留在「覺得很棒、很驚奇」的旁觀階段，卻遲遲沒有像牧羊人一樣「急忙」付諸行動？本週有沒有一位身邊的朋友，是主正邀請你卸下自卑、自然向他分享一句主恩見證的對象？",
       "audioUrl": "/audio/2026-12-14/youth/fri.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "sat",
@@ -280,7 +280,7 @@ export const youth_2026_12_14: DevotionalWeek = {
       ],
       "meditationQuestion": "走過這週路加福音 2 章 1 至 20 節的旅程，你心裡目前還有哪一塊「還沒完全拼懂的人生拼圖」，需要學像馬利亞先安靜交託、反覆珍藏？下週一當你「回去」面對原本平凡甚至有些疲憊的日常崗位時，你打算如何把伯利恆的讚美帶進那裡？",
       "audioUrl": "/audio/2026-12-14/youth/sat.mp3",
-      "hasAudio": false
+      "hasAudio": true
     }
   ],
   "publishedAt": "2026-12-14",
