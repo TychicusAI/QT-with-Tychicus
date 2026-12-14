@@ -49,7 +49,7 @@ export const youth_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "回顧你最近半年花最多心力焦慮或追求的目標，有沒有哪一項其實是被世界悄悄調包了價目標籤的「廉價飾品」？在你的禱告與信仰期待裡，你更渴望遇見一位「保證人生順遂體面的另一個耶穌」，還是那位呼召你純一委身的十字架新郎？",
       "audioUrl": "/audio/2026-11-30/youth/mon.mp3",
-      "hasAudio": true
+      "hasAudio": false
     },
     {
       "id": "tue",
@@ -88,7 +88,7 @@ export const youth_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "在你的職場、學業或人際圈裡，有沒有哪一種隱形的「恩主與門客」關係，正讓你為了獲得資源、掌聲或安全感，而不敢堅持真理或不敢說真話？如果今天你不再需要靠薪水與頭銜證明身價，你最想勇敢做出的改變是什麼？",
       "audioUrl": "/audio/2026-11-30/youth/tue.mp3",
-      "hasAudio": true
+      "hasAudio": false
     },
     {
       "id": "wed",
@@ -127,7 +127,7 @@ export const youth_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "在過去一週裡，你花最多心力維持的「發光正面」是什麼？如果此刻主耶穌邀請你帶祂繞到你生命的「背面」看一看，哪一個角落最需要你停止偽裝、誠實邀請聖靈進來動工？",
       "audioUrl": "/audio/2026-11-30/youth/wed.mp3",
-      "hasAudio": true
+      "hasAudio": false
     },
     {
       "id": "thu",
@@ -166,7 +166,7 @@ export const youth_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "在你的職場、情感關係或教會群體中，有沒有哪一種「披著金絲長袍的強勢權威」，正讓你不知不覺委屈自己、忍受著不健康的控制或輕視？你覺得為什麼我們常常對溫柔謙卑的勸告不以為意，卻容易對強硬高傲的聲音順服？",
       "audioUrl": "/audio/2026-11-30/youth/thu.mp3",
-      "hasAudio": true
+      "hasAudio": false
     },
     {
       "id": "fri",
@@ -205,7 +205,7 @@ export const youth_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "在你最近忙碌的日程表裡，你是否不知不覺把心力都留給了能替履歷加分的「白宮早餐」，卻忽略了身邊某位正在軟弱、孤單或跌倒中的朋友？本週你可以為了哪一個人暫時放下自己的忙碌，安靜走進他的「廚房」陪他一段路？",
       "audioUrl": "/audio/2026-11-30/youth/fri.mp3",
-      "hasAudio": true
+      "hasAudio": false
     },
     {
       "id": "sat",
@@ -244,7 +244,7 @@ export const youth_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "回顧你過去的經歷，有沒有哪一次讓你覺得最狼狽、最沒面子、完全無力自救的「大馬色筐子時刻」？如果今天你不再用世俗的「城牆冠冕」來評價那段經歷，你能在其中看見上帝哪些出人意料的保守與恩典？",
       "audioUrl": "/audio/2026-11-30/youth/sat.mp3",
-      "hasAudio": true
+      "hasAudio": false
     }
   ],
   "publishedAt": "2026-11-30",

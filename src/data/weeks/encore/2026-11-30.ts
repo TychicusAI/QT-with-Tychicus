@@ -49,7 +49,7 @@ export const encore_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "走過人生大半旅程，回頭看這幾十年的經歷，有哪些當年您曾以為價值連城的事物，如今在基督的真光下已能從容放下？在人生下半場，您最渴望為自己守住哪一份向主「純一清潔」的寶貴心志？",
       "audioUrl": "/audio/2026-11-30/encore/mon.mp3",
-      "hasAudio": true
+      "hasAudio": false
     },
     {
       "id": "tue",
@@ -88,7 +88,7 @@ export const encore_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "卸下過去熟悉的角色、職稱或掌舵位置後，您是否偶爾仍會不自覺用「產值或被需要程度」來衡量自己？在人生下半場，有哪些不需要掌聲、卻能讓您滿懷自由去「彎腰成全他人」的小小服事或祝福，是主正邀請您享受的？",
       "audioUrl": "/audio/2026-11-30/encore/tue.mp3",
-      "hasAudio": true
+      "hasAudio": false
     },
     {
       "id": "wed",
@@ -127,7 +127,7 @@ export const encore_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "走過半百歲月，在無人看見的獨處日常或面對最親近的家人時，有沒有哪一處「生命的背面」是您過去為了顧全體面而忽略的？在人生下半場，您最期待聖靈在您內在品格的哪個角落繼續細細雕琢？",
       "audioUrl": "/audio/2026-11-30/encore/wed.mp3",
-      "hasAudio": true
+      "hasAudio": false
     },
     {
       "id": "thu",
@@ -166,7 +166,7 @@ export const encore_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "在與成年兒女的相處，或在教會與社區的世代交棒中，有沒有哪一件事是您至今仍緊握方向盤、難以放心讓下一代自己去嘗試的？今天您可以如何透過一句不帶指導的祝福或一段安靜的代禱，練習「不轄管而信任神」的放手功課？",
       "audioUrl": "/audio/2026-11-30/encore/thu.mp3",
-      "hasAudio": true
+      "hasAudio": false
     },
     {
       "id": "fri",
@@ -205,7 +205,7 @@ export const encore_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "在您身邊的親友、鄰居或教會團契裡，有沒有哪一位正處在病痛、長照重擔、喪親孤單或人生低谷中？這週您是否願意像山姆·雷伯恩一樣，帶著不帶說教的溫厚心腸，撥出一通電話、送上一碗熱湯，或安靜去陪他喝一杯茶？",
       "audioUrl": "/audio/2026-11-30/encore/fri.mp3",
-      "hasAudio": true
+      "hasAudio": false
     },
     {
       "id": "sat",
@@ -244,7 +244,7 @@ export const encore_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "面對年歲漸長帶來的身體限制與體力變化，有沒有哪一件「再也無法像從前那樣硬撐」的小事，其實正邀請您放下前半生的「城牆冠冕」，練習像樸素瓦瓶一樣單單安息在主夠用的恩典裡？您最想為哪一份歲月中的軟弱向主獻上感謝？",
       "audioUrl": "/audio/2026-11-30/encore/sat.mp3",
-      "hasAudio": true
+      "hasAudio": false
     }
   ],
   "publishedAt": "2026-11-30",

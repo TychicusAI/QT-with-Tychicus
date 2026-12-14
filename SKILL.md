@@ -1,6 +1,6 @@
 ---
 name: tychicus-qt-generator
-description: Generate complete weekly devotional materials for the QT-with-Tychicus project strictly following WORKFLOW.md. Use when the user requests generating weekly devotionals, academic study notes (study.md), illustration collections (illustrations.md), topic plans (topics_*.md), or youth/family/encore/mission/solace/exegesis devotionals (qt_for_youth.md, qt_for_family.md, qt_for_encore.md, qt_for_mission.md, qt_for_solace.md, qt_for_exegesis.md) in the QT-with-Tychicus repository.
+description: Generate complete weekly devotional materials for the QT-with-Tychicus project strictly following WORKFLOW.md. Use when the user requests generating weekly devotionals, academic study notes (study.md), illustration collections (illustrations.md), Psalm prayer libraries (prayers.md), topic plans (topics_*.md), youth/family/encore/mission/solace/exegesis devotionals (qt_for_youth.md, qt_for_family.md, qt_for_encore.md, qt_for_mission.md, qt_for_solace.md, qt_for_exegesis.md), or weekly Sunday Prep overviews (sunday-prep.md) in the QT-with-Tychicus repository.
 allowed-tools: client default_api notebooklm
 ---
 # Tychicus QT Generator
@@ -17,8 +17,9 @@ Use this skill when the user asks to:
 
   - Generate weekly devotional materials for a specific week (e.g. YYYY-MM-DD).
   - Create academic study notes (`study.md`), illustration collections (`illustrations.md`), and Psalm prayer libraries (`prayers.md`).
-  - Plan weekly topics for youth (`topics_for_youth.md`), family (`topics_for_family.md`), encore/50+ (`topics_for_encore.md`), mission (`topics_for_mission.md`), or solace (`topics_for_solace.md`).
-  - Write in-depth daily devotionals for youth (`qt_for_youth.md`), family (`qt_for_family.md`), encore/50+ (`qt_for_encore.md`), mission (`qt_for_mission.md`), or solace (`qt_for_solace.md`).
+  - Plan weekly topics for youth (`topics_for_youth.md`), family (`topics_for_family.md`), encore/50+ (`topics_for_encore.md`), mission (`topics_for_mission.md`), solace (`topics_for_solace.md`), or exegesis (`topics_for_exegesis.md`).
+  - Write in-depth daily devotionals for youth (`qt_for_youth.md`), family (`qt_for_family.md`), encore/50+ (`qt_for_encore.md`), mission (`qt_for_mission.md`), solace (`qt_for_solace.md`), or exegesis (`qt_for_exegesis.md`).
+  - Generate the weekly Sunday Prep overview (`sunday-prep.md`) summarizing the week's Mon–Sat passage for local church Sunday worship.
   - Run the full end-to-end devotional generation pipeline for QT-with-Tychicus.
 
 ## Workflow Parameters
@@ -27,7 +28,7 @@ The skill expects or extracts three key parameters from the user request:
 
 1.  Target Date: `[YYYY-MM-DD]` (e.g. 2026-09-28)
 2.  Scripture Range: `[Book Chapter:Verse-Chapter:Verse]` (e.g. 哥林多後書 4:1-4:15)
-3.  Target Deliverables: Youth version (`qt_for_youth.md`), Family version (`qt_for_family.md`), Encore 50+ version (`qt_for_encore.md`), Mission version (`qt_for_mission.md`), Solace version (`qt_for_solace.md`), Exegesis version (`qt_for_exegesis.md`), or any combination.
+3.  Target Deliverables: Youth version (`qt_for_youth.md`), Family version (`qt_for_family.md`), Encore 50+ version (`qt_for_encore.md`), Mission version (`qt_for_mission.md`), Solace version (`qt_for_solace.md`), Exegesis version (`qt_for_exegesis.md`), Sunday Prep (`sunday-prep.md`, included by default for full weekly runs), or any combination.
 
 If any parameter is missing, extract it from existing files under `data/` or ask the user.
 
@@ -106,14 +107,18 @@ For each target deliverable (Youth / Family / Encore / Mission / Solace / Exeges
       - **Extended Study**: Exactly 3 cross-testament scriptures formatted as `* **書卷 章:節**｜說明...` with 4-5 sentences explaining the redemptive theological connection (for Mission, highlight Old Testament covenant promises to the nations, prophetic vision, and Acts/Epistles cross-cultural breakthroughs; for Solace, highlight Psalms of lament, Job, Jesus' healing/suffering touch, and resurrection/new-creation bodily redemption).
       - **Reflection Question / Rest & Surrender Guide**: 1 probing, non-judgmental open question tailored to the target group (for Solace, formatted under `### 【安息交託引導】`—and ensure `sync-markdown.mjs` matches `【(?:默想問題|安息交託引導)】`—as a zero-pressure, guilt-free invitation to rest and surrender one burden into Christ's hands without demanding action items).
 3.  Append each completed day cleanly to `data/<YYYY-MM-DD>/qt_*.md`.
-4.  Bible Cache Maintenance: Ensure all extended study scripture references AND all paired `禱讀詩篇` references are populated in `data/bible-cache.json` with full CUV text. Never use literal double-backslash `\\n` strings; use standard newline characters.
+4.  **Weekly Sunday Prep (`sunday-prep.md`)**: After completing Mon–Sat devotionals (or when specifically requested), read `prompts/sunday-prep.txt` and synthesize `study.md`, `prayers.md`, and `illustrations.md` into `data/<YYYY-MM-DD>/sunday-prep.md`. Strictly enforce:
+      - Header metadata (`週次`, `經文範圍`, `核心金句`, `禱讀詩篇`, `預估閱讀時長`, `本週綜覽`), 6-node `## [MAP] 全章脈絡圖` (with theological peak marked `| pivot:true`), and 5 `## [CHAPTER]` pure-prose sections totaling **2,000–2,600 pure Chinese characters**.
+      - Warm Church-First companion tone: weave 1–2 concise real testimonies from `illustrations.md` in Chapter 3, weave the paired Psalm in Chapter 5 while explicitly praying for today's local church Sunday worship, pulpit pastors/preachers, and congregation unity, ending with「阿們」(strictly NO priestly benediction).
+      - Zero Greek/Hebrew parenthetical transliterations (`(*...*)`), zero commentary abbreviations (`BECNT`/`NIGTC`/etc.), zero Markdown tables or bullet lists inside chapters, and zero `《喻道推基古》`/`《禱告推基古》` author or book-title attribution.
+5.  Bible Cache Maintenance: Ensure all extended study scripture references, all paired `禱讀詩篇` references, AND the `sunday-prep.md` `核心金句` and `禱讀詩篇` references are populated in `data/bible-cache.json` with full CUV text. Never use literal double-backslash `\\n` strings; use standard newline characters.
 
 ### Phase 4: Database Sync, Verification, and Deployment Handoff
 
-1.  Verify word counts for all daily messages (must reach 1,800–2,200 words across 12–15 paragraphs).
-2.  Execute sync script in project root: Run command: `npm run sync` Confirm that all extended study scriptures exist in `data/bible-cache.json` (100% coverage required by sync script) and TypeScript database files under `src/data/weeks/` are successfully regenerated.
+1.  Verify word counts for all daily messages (must reach 1,800–2,200 words across 12–15 paragraphs) and `sunday-prep.md` (2,000–2,600 pure CJK characters across 5 chapters, 6 `[MAP]` nodes).
+2.  Execute sync script in project root: Run command: `npm run sync` Confirm that all extended study, `禱讀詩篇`, and Sunday Prep golden verse scriptures exist in `data/bible-cache.json` (100% coverage required by sync script) and TypeScript database files under `src/data/weeks/` and `src/data/sunday-prep/` (plus `src/lib/sunday-prep-service.ts`) are successfully regenerated.
 3.  Execute type check: Run command: `npx tsc --noEmit` Verify 0 type compilation errors.
-4.  Report completion to user with daily word count stats and clickable markdown links to created files.
+4.  Report completion to user with daily word count stats, Sunday Prep verification stats, and clickable markdown links to created files.
 5.  Deployment & IndexNow Reminder: Whenever providing website update or deployment commands (`npm run build`, `git add .`, `git commit`, `git push origin main`), ALWAYS remind the user to run `npm run indexnow` after Vercel finishes deploying (or `npm run indexnow -- --qa <slug>` when publishing QA articles, and `npm run indexnow -- --all` on initial launch) to notify Bing and IndexNow-compatible search engines.
 
 ## Critical Rules and Gotchas
@@ -121,12 +126,13 @@ For each target deliverable (Youth / Family / Encore / Mission / Solace / Exeges
   - Repository Locking: Always operate within `/Users/winston/Repo/QT-with-Tychicus`.
   - Three Foundations First: `study.md`, `illustrations.md` (Tri-Track A/B/C, for pastoral 5 tracks), and `prayers.md` (Psalm Prayer Library from `禱告推基古`, shared by all 6 tracks) must be completed before writing devotionals.
   - No Batch Compression: Strictly generate devotionals day by day.
+  - Sunday Prep Included in Full Weekly Runs: Always generate `data/<YYYY-MM-DD>/sunday-prep.md` per `prompts/sunday-prep.txt` (2,000–2,600 pure CJK chars, 6 `[MAP]` nodes, 5 `[CHAPTER]` sections, Church-First tone, zero Greek parentheticals/commentary abbreviations/forbidden attributions) and ensure its `核心金句` and `禱讀詩篇` exist in `data/bible-cache.json`.
   - Opening Diversity: Ensure all 6 days exhibit diverse, non-repetitive literary openings.
   - Sentence Rhythm & Paragraph Count Anchor: Strictly maintain 20–38 chars per sentence (max 48 chars), 1–2 commas max, and 120–180 chars per paragraph across 12–15 paragraphs per day (~2,000 words). Forbid convoluted Western translationese and cascading commas; write with crisp, piercing declarative cadence while preserving rigorous theological depth and life applications.
   - In-line Scripture Formats: Always write "4 章 16 至 18 節", never "4:16" or "四章十六節" in message body.
-  - No Illustration or Prayer Source Attribution (`《喻道推基古》` & `《禱告推基古》` 去出處化): Never mention illustration compilation titles/compilers in `【信息】`, and NEVER mention `《禱告推基古》` authors (Bonhoeffer, Brueggemann, Peterson, Keller, Wenham, Billings, etc.) or book titles in `【建議禱告】` (both enforced automatically by `npm run sync`).
+  - No Illustration or Prayer Source Attribution (`《喻道推基古》` & `《禱告推基古》` 去出處化): Never mention illustration compilation titles/compilers in `【信息】`, and NEVER mention `《禱告推基古》` authors (Bonhoeffer, Brueggemann, Peterson, Keller, Wenham, Billings, etc.) or book titles in `【建議禱告】` or `sunday-prep.md` (both enforced automatically by `npm run sync`).
   - No Literal Backslash-N: Never insert literal `\\n` characters in markdown or JSON files.
-  - Bible Cache Required: Every extended study reference and every `禱讀詩篇` reference must exist in `data/bible-cache.json` or `npm run sync` will abort with exit code 1.
+  - Bible Cache Required: Every extended study reference, every `禱讀詩篇` reference, and every `sunday-prep.md` `核心金句` / `禱讀詩篇` reference must exist in `data/bible-cache.json` or `npm run sync` will abort with exit code 1.
   - Exegetical Discourse Charts (3 Golden Rules):
       1. Single Placeholder: Exactly one `<!-- CHART:<chart-id> -->` per day, never duplicate.
       2. HTML + Tailwind Grid/Flex Cards (No Fixed SVG Text Boxes): Build all cards, borders, badges, and CJK + Greek text using responsive HTML/Tailwind (`grid`/`flex`/`break-words`) with `lucide-react` arrows so text wraps naturally and never overflows.

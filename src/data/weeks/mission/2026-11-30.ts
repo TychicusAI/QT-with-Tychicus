@@ -49,7 +49,7 @@ export const mission_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "無論你是在跨文化工場語境化傳福音，還是在日常職場與鄰舍間分享信仰，有沒有哪些時候為了讓基督教「更好入口、更受歡迎」，我們不知不覺修剪掉了十字架的軟弱與捨己，端出了一株像花朵般的「捕蠅草」？今天你可以如何重新校準自己對純正福音的純一委身？",
       "audioUrl": "/audio/2026-11-30/mission/mon.mp3",
-      "hasAudio": true
+      "hasAudio": false
     },
     {
       "id": "tue",
@@ -88,7 +88,7 @@ export const mission_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "在你的日常社區、職場或教會裡，當你面對異質文化鄰舍（如移工、新住民、留學生）或支持前線宣教工人時，有哪些隱藏的「恩主心態」或「租界西裝」需要被脫下？本週你可以採取哪一個具體而平權的微小行動，去傾聽、接待或無條件托住他們？",
       "audioUrl": "/audio/2026-11-30/mission/tue.mp3",
-      "hasAudio": true
+      "hasAudio": false
     },
     {
       "id": "wed",
@@ -127,7 +127,7 @@ export const mission_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "在今日的教會文化、宣教報告或日常靈性資訊裡，有哪些「閃耀發光、充滿魅力」的表象最容易讓你放下戒心？當你在前線或日常見證中覺得自己灰頭土臉、看不見立竿見影的果效時，11 章 15 節「結局必照著行為」的應許如何重新堅固你的心？",
       "audioUrl": "/audio/2026-11-30/mission/wed.mp3",
-      "hasAudio": true
+      "hasAudio": false
     },
     {
       "id": "thu",
@@ -166,7 +166,7 @@ export const mission_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "無論你是在前線宣教團隊、後方差傳支持群體，還是在日常職場與教會服事中，你是否曾遇過或無意間流露出「普魯士將軍」式的高壓掌控與貼標籤？今天你可以如何用一個具體而溫柔的僕人行動，去傾聽並真實承托身邊一位疲憊的同工或前線工人？",
       "audioUrl": "/audio/2026-11-30/mission/thu.mp3",
-      "hasAudio": true
+      "hasAudio": false
     },
     {
       "id": "fri",
@@ -205,7 +205,7 @@ export const mission_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "面對福音傳遍萬邦背後如此真實而昂貴的血淚代價，這如何改變你對宣教禱告與日常見證的態度？本週你可以特別找出一封前線宣教士的代禱信，或關注身邊一位跨文化鄰舍的真實困境，具體花時間為他們「掛心」並付上一份真實的陪伴代價？",
       "audioUrl": "/audio/2026-11-30/mission/fri.mp3",
-      "hasAudio": true
+      "hasAudio": false
     },
     {
       "id": "sat",
@@ -244,7 +244,7 @@ export const mission_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "在你的宣教服事、代禱守望或日常見證裡，有沒有哪一部分其實正讓你像揚州教案後的戴德生一樣，陷入「靠自己拼命掙扎要生出信心」的疲憊？今天你可以如何放下英雄劇本，在誠實的軟弱裡轉向單單仰望那位信實的主？",
       "audioUrl": "/audio/2026-11-30/mission/sat.mp3",
-      "hasAudio": true
+      "hasAudio": false
     }
   ],
   "publishedAt": "2026-11-30",

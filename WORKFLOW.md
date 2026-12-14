@@ -101,7 +101,8 @@
 | **第 3 階段：逐日深耕** | 樂齡篇 (`encore`) | `prompts/qt_for_encore.txt` | `data/<YYYY-MM-DD>/qt_for_encore.md` | 依據 `study.md`（釋經）與 `illustrations.md`（優先調用例證 A，可跨軌借用），**逐日下達指令無縫追加寫入**週一至週六完整信息 |
 | **第 3 階段：逐日深耕** | 宣教篇 (`mission`) | `prompts/qt_for_mission.txt` | `data/<YYYY-MM-DD>/qt_for_mission.md` | 依據 `study.md`（釋經）與 `illustrations.md`（優先調用例證 B，可跨軌借用），**逐日下達指令無縫追加寫入**週一至週六完整信息 |
 | **第 3 階段：逐日深耕** | 微光篇 (`solace`) | `prompts/qt_for_solace.txt` | `data/<YYYY-MM-DD>/qt_for_solace.md` | 依據 `study.md`（釋經）與 `illustrations.md`（優先調用例證 C，可跨軌借用），**逐日下達指令無縫追加寫入**週一至週六完整信息 |
-| **第 3 階段：經文快取** | 全體共用 | 每日專文之【延伸研讀】經文引用 | `data/bible-cache.json` | 延伸研讀經文之完整和合本內文快取，確保前台點擊展開能即時檢視經文 |
+| **第 3 階段：主日預備** | 全體共用 | `prompts/sunday-prep.txt` | `data/<YYYY-MM-DD>/sunday-prep.md` | 整合 `study.md`、`prayers.md` 與 `illustrations.md`，撰寫約 2,000–2,600 純中文字之全週經文地圖 `[MAP]` 與五大 `[CHAPTER]` 主日赴會收心導讀與詩篇禱告 |
+| **第 3 階段：經文快取** | 全體共用 | 每日專文之【延伸研讀】、禱讀詩篇與主日預備核心金句 | `data/bible-cache.json` | 延伸研讀、禱讀詩篇與主日預備核心金句之完整和合本內文快取，確保前台點擊展開能即時檢視經文 |
 
 ### 4.1 六軌版本牧養與釋經定位總覽（Six-Track Persona & Style Matrix）
 
@@ -145,10 +146,11 @@
    │   ├─ 5d. 週三深耕：發送週三指令 ──> Spark 撰寫週三信息，無縫追加至 qt_*.md
    │   ├─ 5e. 週四深耕：發送週四指令 ──> Spark 撰寫週四信息，無縫追加至 qt_*.md
    │   ├─ 5f. 週五深耕：發送週五指令 ──> Spark 撰寫週五信息，無縫追加至 qt_*.md
-   │   └─ 5g. 週六深耕：發送週六指令 ──> Spark 撰寫週六信息，無縫追加至 qt_*.md
+   │   ├─ 5g. 週六深耕：發送週六指令 ──> Spark 撰寫週六信息，無縫追加至 qt_*.md
+   │   └─ 5h. 主日預備全週綜覽（Sunday Prep）：讀取 prompts/sunday-prep.txt，整合 study.md、prayers.md 與本週脈絡，撰寫 2,000–2,600 字全章回顧與主日收心禱告，寫入 data/<YYYY-MM-DD>/sunday-prep.md
    │
-步驟 6【第 4 階段：同步與檢驗】：確認 data/bible-cache.json 補全，執行 npm run sync 與 npx tsc --noEmit
-       └─ 自動校驗經文快取覆蓋率（100% 覆蓋方可通過）、解析 Markdown、生成前台 TypeScript 資料庫並通過型別編譯檢驗
+步驟 6【第 4 階段：同步與檢驗】：確認 data/bible-cache.json 補全（含延伸研讀、禱讀詩篇與主日預備核心金句），執行 npm run sync 與 npx tsc --noEmit
+       └─ 自動校驗經文快取覆蓋率（100% 覆蓋方可通過）、解析六軌每日靈修與主日預備 Markdown、生成前台 TypeScript 資料庫（含 src/data/sunday-prep/）並通過型別編譯檢驗
    │
 步驟 7【第 6 階段：部署上線與搜尋引擎通知】：執行 npm run build 並 git push origin main 觸發 Vercel 部署
        └─ 等待 Vercel 部署完成後，執行 npm run indexnow（若為新增阿咕信箱則執行 npm run indexnow -- --qa <slug>）主動通知 Bing 即時收錄
@@ -210,14 +212,19 @@
       * **括號剝離原則**：正文為流暢優美的中文散文，希臘原文、希伯來文或拉丁外語絕對禁止直接充當中文句子的主詞、受詞或表語。整篇散文即使剝離所有括號內容，中文語意與行氣必須依然完全通順、完整無缺（TTS 語音生成亦會自動過濾括號內容純讀中文）。
    3. **正文經節引用規範**：【信息】正文散文行氣中提及經節時，一律嚴格寫全，使用阿拉伯數字搭配中文量詞（例如「哥林多後書 7 章 1 節」、「7 章 8 至 10 節」），嚴格禁止在正文敘事主句中使用冒號簡寫（如「7:1」）或國字大寫（如「七章一節」）。句尾括號輔助出處則保留緊湊簡短縮寫即可（例如「（結 36:25–27）」）。
    4. **喻道與禱告去出處化規範（《喻道推基古》＆《禱告推基古》免標出處，極重要）**：凡取材自《喻道推基古》的故事與比喻進入【信息】正文時一律不標明合輯書名或編者姓名；同樣地，凡取材自《禱告推基古》的禱告素材進入【建議禱告】正文時**一律不得出現**作者姓名（潘霍華、布魯格曼、畢德生、凱勒、溫漢、比林斯等）或書名，且首行依規範標註 `* **禱讀詩篇**：**詩篇 XX:X-X**｜<禱告焦點>`（由 `npm run sync` 自動解析為前台可展開詩篇學習卡、檢核 `data/bible-cache.json` 覆蓋率並攔截違規出處字詞）。
+4. **主日預備全週綜覽（`sunday-prep.md`，全體共用）**：
+   * 完成週一至週六每日靈修後，Spark 讀取 `prompts/sunday-prep.txt`，綜合本週 `study.md`、`prayers.md` 與 `illustrations.md`（若存在），產出 `data/<YYYY-MM-DD>/sunday-prep.md`。
+   * 嚴格遵守「**地方教會優先（Church-First）**」溫厚同行語氣，全文須包含標準頂部元資料（含核心金句與禱讀詩篇）、6 節點 `## [MAP] 全章脈絡圖`（標定神學高峰 `| pivot:true`）及 5 大 `## [CHAPTER]` 散文章節（合計 **2,000–2,600 純中文字**，五章末為地方教會主日崇拜與講台牧者代禱並以「阿們」收束，嚴禁祭司祝福語）。
+   * 嚴禁希臘／希伯來文括號音譯（`(*...*)`）、註釋書縮寫（`BECNT`/`NIGTC` 等）、條列清單、Markdown 表格以及任何《喻道推基古》／《禱告推基古》作者或書名出處（由 `scripts/sync-sunday-prep.mjs` 於 `npm run sync` 自動嚴格攔截）。
 
 ### 第 4 階段：資料同步與編譯檢驗（Data Sync & Verification）
-1. **延伸研讀經文快取檢查（Bible Cache Audit）**：
-   * 檢查本週所有 `qt_for_*.md` 中【延伸研讀】引用的經文，確認每一處皆已將完整和合本經文寫入 `data/bible-cache.json`。
+1. **經文快取全覆蓋檢查（Bible Cache Audit）**：
+   * 檢查本週所有 `qt_for_*.md` 中【延伸研讀】引用的經文、每日 `禱讀詩篇`，以及 `sunday-prep.md` 之 `核心金句` 與 `禱讀詩篇`，確認每一處皆已將完整和合本經文寫入 `data/bible-cache.json`。
 2. **執行同步與自動校驗**：
    ```bash
    npm run sync
    ```
+   * 會同步執行 `sync-markdown.mjs` 與 `sync-sunday-prep.mjs`，自動產出 `src/data/weeks/`、`src/data/sunday-prep/<YYYY-MM-DD>.ts` 與 `src/lib/sunday-prep-service.ts`，並校驗字數區間、快取覆蓋率與去出處化規範。
 3. **執行靜態型別檢驗與建置測試**：
    ```bash
    npx tsc --noEmit

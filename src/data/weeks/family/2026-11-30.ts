@@ -49,7 +49,7 @@ export const family_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "如果把我們家最近一個月的餐桌對話攤開來看，我們最常讚美、最常焦慮的話題是什麼？有沒有哪張被世界悄悄調包的「價目標籤」，正讓我們彼此感到壓力，甚至沖淡了全家單純愛主、彼此接納的喜樂？",
       "audioUrl": "/audio/2026-11-30/family/mon.mp3",
-      "hasAudio": true
+      "hasAudio": false
     },
     {
       "id": "tue",
@@ -88,7 +88,7 @@ export const family_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "在家裡的日常互動中，我們是否曾不小心說出或感受到「我為你付出這麼多，你就該聽我的」這類恩主式的壓力？今晚全家人可以如何各做一件小小的「不帶條件、不求回報」的溫柔舉動，讓彼此感受到白白的愛？",
       "audioUrl": "/audio/2026-11-30/family/tue.mp3",
-      "hasAudio": true
+      "hasAudio": false
     },
     {
       "id": "wed",
@@ -127,7 +127,7 @@ export const family_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "在我們家的日常裡，有沒有哪些時候為了維持「給外人看的體面」，反而在關上門後讓彼此感到壓抑或孤單？今晚全家人可以如何練習卸下一個小小的面具，彼此誠實分享一件最近心裡真實的軟弱或虧欠？",
       "audioUrl": "/audio/2026-11-30/family/wed.mp3",
-      "hasAudio": true
+      "hasAudio": false
     },
     {
       "id": "thu",
@@ -166,7 +166,7 @@ export const family_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "當我們家意見不合或情緒升溫時，我們最容易出現哪一種「強勢慣性」（例如提高音量、翻舊帳、尖銳反諷或冷戰沉默）？今晚我們可以一起約定哪一個小小的「溫柔煞車暗號」，提醒彼此放下強勢、回到尊重的對話裡？",
       "audioUrl": "/audio/2026-11-30/family/thu.mp3",
-      "hasAudio": true
+      "hasAudio": false
     },
     {
       "id": "fri",
@@ -205,7 +205,7 @@ export const family_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "最近這段時間，有沒有哪一位家人正默默承受著工作、學業或情緒上的低谷，卻因為大家太忙而被忽略了？這個週末，我們可以為了彼此刻意推掉哪一件「看似重要、其實可以延後的事」，專心留一段時間好好陪伴對方？",
       "audioUrl": "/audio/2026-11-30/family/fri.mp3",
-      "hasAudio": true
+      "hasAudio": false
     },
     {
       "id": "sat",
@@ -244,7 +244,7 @@ export const family_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "身為父母，你是否敢在孩子面前分享一次自己曾經很狼狽、很軟弱、全靠上帝與身邊人拉一把才走過來的「大馬色筐子經歷」？這個週末，全家人不妨圍坐在一起，聊聊彼此最近最需要被家人「拉住繩子」托住的一件事。",
       "audioUrl": "/audio/2026-11-30/family/sat.mp3",
-      "hasAudio": true
+      "hasAudio": false
     }
   ],
   "publishedAt": "2026-11-30",

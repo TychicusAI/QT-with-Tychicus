@@ -49,7 +49,7 @@ export const solace_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "今天如果在心裡再次響起「是不是我信心不夠，所以病才沒好」或「我是不是做錯了什麼」的自責念頭，請不要急著為自己辯護或翻找過錯。只要安靜閉上眼睛，在心裡輕輕對主耶穌說：「主啊，我拒絕那套自動販賣機的假公式；謝謝祢在十字架上已經完全接納了我，今天我就在祢不控告的愛裡歇息。",
       "audioUrl": "/audio/2026-11-30/solace/mon.mp3",
-      "hasAudio": true
+      "hasAudio": false
     },
     {
       "id": "tue",
@@ -88,7 +88,7 @@ export const solace_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "今天當家人替你倒一杯溫水、協助你回診，或朋友傳來一句問候時，請試著不要急著因愧疚而推辭說「不要麻煩了」。在心裡輕輕對主耶穌說：「謝謝主，透過他們把白白的恩典送到我身邊」，練習在無條件的愛裡安然領受。",
       "audioUrl": "/audio/2026-11-30/solace/tue.mp3",
-      "hasAudio": true
+      "hasAudio": false
     },
     {
       "id": "wed",
@@ -127,7 +127,7 @@ export const solace_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "今天如果有任何關於「未來病情會不會惡化」或「我怎麼還沒辦法喜樂」的恐懼冒上心頭，請輕輕把手放在胸口，深呼吸一次。對主耶穌輕聲說：「主啊，明天的事我今天扛不動，我先交給祢；今天這二十四小時，我只單單領受祢今天夠用的恩典。",
       "audioUrl": "/audio/2026-11-30/solace/wed.mp3",
-      "hasAudio": true
+      "hasAudio": false
     },
     {
       "id": "thu",
@@ -166,7 +166,7 @@ export const solace_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "今天如果有任何時刻覺得體力見底、疼痛難耐，或覺得自己「沒辦法像別人一樣振作」，請不要責備自己。安靜地坐下來靠在椅背上，閉上眼睛對主耶穌輕聲說：「主啊，客廳裡這頭大乳牛今天還是在這裡，我沒有力氣趕走它，也不想再演戲了；謝謝祢願意坐下來陪我一起喘口氣。",
       "audioUrl": "/audio/2026-11-30/solace/thu.mp3",
-      "hasAudio": true
+      "hasAudio": false
     },
     {
       "id": "fri",
@@ -205,7 +205,7 @@ export const solace_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "致守在病榻旁的照顧者（或正因牽掛親友而心疼的你）：今天請把雙手輕輕攤開放在膝上，在心裡把「我必須替他扛起一切、我必須讓他快點好起來」這個沉重的責任交還給主耶穌。不帶任何愧疚地為自己留出十五分鐘安靜喘息，喝一杯溫熱的茶，知道那位背負十字架的主此刻正替你看顧著所愛之人。",
       "audioUrl": "/audio/2026-11-30/solace/fri.mp3",
-      "hasAudio": true
+      "hasAudio": false
     },
     {
       "id": "sat",
@@ -244,7 +244,7 @@ export const solace_2026_11_30: DevotionalWeek = {
       ],
       "meditationQuestion": "週末的此刻，請安靜閉上眼睛，在心裡輕輕仰望那位復活後依然帶著釘痕的主耶穌。你不需要再靠自己去攀爬任何城牆，也不需要為自己的軟弱感到羞愧；只要安心停留在「有傷痕的耶穌」懷裡，知道有一天祂要親手擦去你一切的眼淚，讓靈魂在復活的微光裡深深安息。",
       "audioUrl": "/audio/2026-11-30/solace/sat.mp3",
-      "hasAudio": true
+      "hasAudio": false
     }
   ],
   "publishedAt": "2026-11-30",
