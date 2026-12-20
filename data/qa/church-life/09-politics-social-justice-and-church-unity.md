@@ -49,4 +49,4 @@ pastoralNotice: false
 在一個習慣用立場貼標籤、非黑即白、動輒互相封鎖的極化世代裡，如果世人看見有一群政治看法截然不同的基督徒，依然能彼此尊重、同心敬拜、一起端起同一張主餐桌上的餅和杯，並且攜手照顧社區裡最需要幫助的人——這本身，就是天國降臨在人間最震撼人心的記號。
 
 ---
-*🎒 郵差包視角：本題以「耶穌是主、拒絕將任何政權或政黨偶像化」以及同時持守《羅馬書》十三章與《啟示錄》十三章的政教張力為核心，參考了 N. T. Wright、John Stott、D. A. Carson、John Goldingay、Herman Ridderbos、George Eldon Ladd 與 Bruce Waltke 的論述；以「福音超越單一左右光譜」、拒絕把政治領袖神化為救世主，以及在極化時代以主餐桌與寬恕群體見證教會合一，則綜合了 Timothy Keller、Michael Bird、Richard Bauckham 與 Nicholas Perrin 的洞見。*
+*🎒 郵差包視角：本題以「耶穌是主、拒絕將任何政權或政黨偶像化」以及同時持守《羅馬書》十三章與《啟示錄》十三章的政教張力為核心，參考了 N. T. Wright、John Stott、D. A. Carson、John Goldingay、Herman Ridderbos、George Eldon Ladd 與 Bruce Waltke 的論述；以「福音超越單一左右光譜」、拒絕把政治領袖神化為救世主，以及在極化時代以主餐桌與寬恕群體見證教會合一，則綜合了 Tim Keller、Michael Bird、Richard Bauckham 與 Nicholas Perrin 的洞見。*

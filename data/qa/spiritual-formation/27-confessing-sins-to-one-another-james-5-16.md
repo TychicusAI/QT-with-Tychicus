@@ -40,4 +40,4 @@ pastoralNotice: false
 
 ---
 
-*🎒 郵差包視角：這篇回信綜合了蓋瑞・米勒（Gary Millar）與大衛・克朗普（David Crump）對雅各書 5:16 醫治與群體和好的解經、約翰・高登蓋（John Goldingay）對罪疚感與羞恥感的神學區分，以及麥可・歐維（Michael Ovey）、尼古拉斯・佩林（Nicholas Perrin）與約翰・巴克萊（John Barclay）對福音群體透明與接納的牧養洞見。*
+*🎒 郵差包視角：這篇回信綜合了 Gary Millar 與 David Crump 對雅各書 5:16 醫治與群體和好的解經、John Goldingay 對罪疚感與羞恥感的神學區分，以及 Michael Ovey、Nicholas Perrin 與 John Barclay 對福音群體透明與接納的牧養洞見。*

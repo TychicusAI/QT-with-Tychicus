@@ -51,4 +51,4 @@ pastoralNotice: false
 所以，「單單相信」夠不夠？若是只停在嘴皮點頭的假信，當然不夠；若是全心交託給釘十架又復活之主耶穌的活信心，**是的，它百分之百足以使你在神面前稱義**——而且正因為你的身分已經穩穩鎖定在基督裡，你不再為了賺取愛而戰戰兢兢守規矩，而是因為已被愛到底，歡喜自由地結出良善的果子。
 
 ---
-*🎒 郵差包視角：這篇結合了 Thomas Schreiner、Mark Seifrid、N. T. Wright & Michael Bird、Matthew Bates、John Barclay、G. K. Beale、Michael Horton、Timothy Keller、Christopher Wright 與 James Hamilton Jr. 對因信稱義、保羅與雅各張力，以及律法第三重功用與十誡恩典前提的神學洞見。*
+*🎒 郵差包視角：這篇結合了 Thomas Schreiner、Mark Seifrid、N. T. Wright & Michael Bird、Matthew Bates、John Barclay、G. K. Beale、Michael Horton、Tim Keller、Christopher Wright 與 James Hamilton Jr. 對因信稱義、保羅與雅各張力，以及律法第三重功用與十誡恩典前提的神學洞見。*

@@ -58,4 +58,4 @@ pastoralNotice: false
 當天文望遠鏡拍下百億光年外的星雲、當生物學家解開基因密碼的精巧運作，信仰不需要感到被威脅。相反地，我們越看清這座宇宙聖殿有多浩瀚、多精密、多古老，就越能體會詩篇作者那句發自肺腑的驚嘆：「諸天述說神的榮耀，穹蒼傳揚祂的手段！」放心去熱愛科學、誠實發問吧——所有的真理，終究都會領我們回到那位創造天地、又為我們道成肉身的主面前。
 
 ---
-*🎒 郵差包視角：本題以「兩本書（話語之書與作為之書）」區分科學方法與唯物自然主義哲學，參考了 Douglas Groothuis、D. A. Carson、K. Scott Oliphint 與 Dennis Venema & Scot McKnight 的論述；以「創世記回答誰與為何」與古代近東「宇宙聖殿落成」架構解讀七日創造，呼應了 N. T. Wright、G. K. Beale、Bruce Waltke、Miles Van Pelt、Graham Cole 與 John Walton 的洞見；平衡呈現年輕地球、年老地球、架構論與演化創造論等立場並持守核心正統，則綜合了 John Frame、Timothy Keller、Stephen Wellum 與 Michael Bird 的討論。*
+*🎒 郵差包視角：本題以「兩本書（話語之書與作為之書）」區分科學方法與唯物自然主義哲學，參考了 Douglas Groothuis、D. A. Carson、K. Scott Oliphint 與 Dennis Venema & Scot McKnight 的論述；以「創世記回答誰與為何」與古代近東「宇宙聖殿落成」架構解讀七日創造，呼應了 N. T. Wright、G. K. Beale、Bruce Waltke、Miles Van Pelt、Graham Cole 與 John Walton 的洞見；平衡呈現年輕地球、年老地球、架構論與演化創造論等立場並持守核心正統，則綜合了 John Frame、Tim Keller、Stephen Wellum 與 Michael Bird 的討論。*

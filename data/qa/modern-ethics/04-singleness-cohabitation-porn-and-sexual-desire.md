@@ -43,4 +43,4 @@ pastoralNotice: true
 
 ---
 
-*🎒 郵差包視角：本文整合聖經性倫理、身體神學與羞恥感牧養，參考 G. K. Beale、Timothy Keller、N. T. Wright、Michael Bird、Albert Wolters、John Goldingay、Brian Rosner、Sam Storms、Douglas Moo、Richard Hays 與 Bryan Chapell 關於「二人成為一體」、身體作為聖靈殿堂與恩典中節制的論述。*
+*🎒 郵差包視角：本文整合聖經性倫理、身體神學與羞恥感牧養，參考 G. K. Beale、Tim Keller、N. T. Wright、Michael Bird、Albert Wolters、John Goldingay、Brian Rosner、Sam Storms、Douglas Moo、Richard Hays 與 Bryan Chapell 關於「二人成為一體」、身體作為聖靈殿堂與恩典中節制的論述。*

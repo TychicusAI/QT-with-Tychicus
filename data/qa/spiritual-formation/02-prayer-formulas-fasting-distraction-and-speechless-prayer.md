@@ -43,4 +43,4 @@ pastoralNotice: false
 
 ---
 
-*🎒 郵差包視角：本文整合禱告方式、禁食意義、分心體貼與詞窮默禱的聖經神學，參考 Larry Hurtado、David Crump、Gary Millar、Timothy Keller、N. T. Wright、Trevor Burke 與 Brian Rosner 對約翰福音 14–16 章與羅馬書 8:26–27 聖靈歎息代求的詮釋。*
+*🎒 郵差包視角：本文整合禱告方式、禁食意義、分心體貼與詞窮默禱的聖經神學，參考 Larry Hurtado、David Crump、Gary Millar、Tim Keller、N. T. Wright、Trevor Burke 與 Brian Rosner 對約翰福音 14–16 章與羅馬書 8:26–27 聖靈歎息代求的詮釋。*

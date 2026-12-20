@@ -41,4 +41,4 @@ pastoralNotice: false
 
 ---
 
-*🎒 郵差包視角：這篇回信整合了卡森（D. A. Carson）對「背十字架」一詞的歷史解經糾偏、喬治・萊德（George Eldon Ladd）區分「苦行克制」與「捨棄自我中心」的洞見，以及理查・海斯（Richard Hays）、尼古拉斯・佩林（Nicholas Perrin）、麥可・戈爾曼（Michael Gorman）、凱文・范胡澤（Kevin Vanhoozer）與湯姆・賴特（N. T. Wright）對路加「天天」十架門徒生活的詮釋。*
+*🎒 郵差包視角：這篇回信整合了 D. A. Carson 對「背十字架」一詞的歷史解經糾偏、George Eldon Ladd 區分「苦行克制」與「捨棄自我中心」的洞見，以及 Richard Hays、Nicholas Perrin、Michael Gorman、Kevin Vanhoozer 與 N. T. Wright 對路加「天天」十架門徒生活的詮釋。*

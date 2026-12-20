@@ -40,4 +40,4 @@ pastoralNotice: false
 
 ---
 
-*🎒 郵差包視角：這篇回信整合了史考特・麥克奈特（Scot McKnight）對瀕死經驗（NDE）的歷史與神學評估（含卡蘿・札萊斯基對跨文化瀕死敘事的比較研究），以及湯姆・賴特（N. T. Wright）與保羅・威廉森（Paul Williamson）關於「身體復活」與輪迴觀之根本差異的聖經神學洞見。*
+*🎒 郵差包視角：這篇回信整合了 Scot McKnight 對瀕死經驗（NDE）的歷史與神學評估（含卡蘿・札萊斯基對跨文化瀕死敘事的比較研究），以及 N. T. Wright 與 Paul Williamson 關於「身體復活」與輪迴觀之根本差異的聖經神學洞見。*

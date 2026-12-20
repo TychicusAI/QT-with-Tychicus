@@ -39,4 +39,4 @@ pastoralNotice: false
 
 ---
 
-*🎒 郵差包視角：這篇回信整合了湯姆・賴特（N. T. Wright）對早期教會主日敬拜與七日生活敬拜的歷史神學洞察、凱文・范胡澤（Kevin Vanhoozer）論「全人生活皆禮儀」的門徒觀，並參考克里斯多福・萊特（Christopher Wright）的「公共領域中的但以理」、尼古拉斯・佩林（Nicholas Perrin）與麥可・戈爾曼（Michael Gorman）對日常復活門徒生活的詮釋。*
+*🎒 郵差包視角：這篇回信整合了 N. T. Wright 對早期教會主日敬拜與七日生活敬拜的歷史神學洞察、Kevin Vanhoozer 論「全人生活皆禮儀」的門徒觀，並參考 Christopher Wright 的「公共領域中的但以理」、Nicholas Perrin 與 Michael Gorman 對日常復活門徒生活的詮釋。*

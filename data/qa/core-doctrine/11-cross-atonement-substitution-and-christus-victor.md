@@ -44,4 +44,4 @@ pastoralNotice: false
 正如神學家形容的：**「刑罰代贖是十字架贏得勝利的方法，基督得勝則是十字架帶來的宇宙果效。」** 耶穌釘十字架從來不是上帝非見血才肯消氣，而是上帝愛我們愛到一個地步，寧可自己流血承擔宇宙最沉重的代價，也要在公義與慈愛完全吻合之中，把我們永遠帶回家。
 
 ---
-*🎒 郵差包視角：這篇結合了 John Stott（引述於 Michael Bird）、Michael Horton、Stephen Wellum、Jeremy Treat、Timothy Keller、Douglas Groothuis 與 N. T. Wright 對刑罰代贖、得勝者基督與多面向贖罪論在《羅馬書》3 章與《歌羅西書》2 章中彼此互補的系統神學洞見。*
+*🎒 郵差包視角：這篇結合了 John Stott（引述於 Michael Bird）、Michael Horton、Stephen Wellum、Jeremy Treat、Tim Keller、Douglas Groothuis 與 N. T. Wright 對刑罰代贖、得勝者基督與多面向贖罪論在《羅馬書》3 章與《歌羅西書》2 章中彼此互補的系統神學洞見。*

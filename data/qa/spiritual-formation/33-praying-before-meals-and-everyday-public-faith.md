@@ -40,4 +40,4 @@ pastoralNotice: false
 
 ---
 
-*🎒 郵差包視角：這篇回信整合了阿爾伯特・沃爾特斯（Albert Wolters）與赫爾曼・里德伯斯（Herman Ridderbos）對提摩太前書 4:4-5 受造界美善與感恩的解經、大衛・克朗普（David Crump）與湯瑪斯・史萊納（Thomas Schreiner）對保羅感恩神學的剖析，以及山姆・史東姆斯（Sam Storms）與凱文・范胡澤（Kevin Vanhoozer）論日常感恩敬拜的洞見。*
+*🎒 郵差包視角：這篇回信整合了 Albert Wolters 與 Herman Ridderbos 對提摩太前書 4:4-5 受造界美善與感恩的解經、David Crump 與 Thomas Schreiner 對保羅感恩神學的剖析，以及 Sam Storms 與 Kevin Vanhoozer 論日常感恩敬拜的洞見。*

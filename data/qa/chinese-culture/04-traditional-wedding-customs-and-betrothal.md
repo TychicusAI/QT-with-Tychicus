@@ -44,4 +44,4 @@ pastoralNotice: false
 守住「不占卜、不祭拜、不驅邪、不透支婚姻」的底線，其他無關信仰的小細節（桌菜怎麼配、禮服顏色、要不要奉茶）就大方放手讓長輩開心參與。當長輩看見這場婚禮充滿喜樂、尊榮與對他們的體貼，迦拿婚宴那份上好美酒的祝福，就會悄悄流進兩個家族的心裡。
 
 ---
-*🎒 郵差包視角：本題關於拒絕占卜觀兆、相信未來在創造主手中，呼應 John Goldingay、Bruce Waltke 與 Michael Horton 對《申命記》18 章與上帝主權的論述；以《創世記》2:24「離開父母」重排忠誠順位並解析古代聘禮嫁妝本質，參考了 John Goldingay 與 G. K. Beale 的舊約倫理分析；以迦拿婚宴與福音自由面對父母期待，則取自 N. T. Wright、Kevin Vanhoozer 與 Timothy Keller 的洞見。*
+*🎒 郵差包視角：本題關於拒絕占卜觀兆、相信未來在創造主手中，呼應 John Goldingay、Bruce Waltke 與 Michael Horton 對《申命記》18 章與上帝主權的論述；以《創世記》2:24「離開父母」重排忠誠順位並解析古代聘禮嫁妝本質，參考了 John Goldingay 與 G. K. Beale 的舊約倫理分析；以迦拿婚宴與福音自由面對父母期待，則取自 N. T. Wright、Kevin Vanhoozer 與 Tim Keller 的洞見。*

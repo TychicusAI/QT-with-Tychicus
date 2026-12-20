@@ -57,4 +57,4 @@ pastoralNotice: false
 把目光從「水夠不夠多、儀式夠不夠標準」移回「那位為我死而復活的主夠不夠信實」，你的心就會立刻穩妥下來。
 
 ---
-*🎒 郵差包視角：這篇結合了 Michael Bird、Michael Horton、John Frame、Matthew Bates、Sam Storms、Stephen Wellum、N. T. Wright、Michael Gorman、Timothy Keller、Thomas Schreiner 與 Michael Ovey 對洗禮模式、嬰兒洗與信徒洗、十架強盜救恩與大公教會「一洗」原則的神學整理。*
+*🎒 郵差包視角：這篇結合了 Michael Bird、Michael Horton、John Frame、Matthew Bates、Sam Storms、Stephen Wellum、N. T. Wright、Michael Gorman、Tim Keller、Thomas Schreiner 與 Michael Ovey 對洗禮模式、嬰兒洗與信徒洗、十架強盜救恩與大公教會「一洗」原則的神學整理。*

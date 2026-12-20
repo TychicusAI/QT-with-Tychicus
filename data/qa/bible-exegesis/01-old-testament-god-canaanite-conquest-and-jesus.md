@@ -41,4 +41,4 @@ pastoralNotice: false
 下次再讀到令人戰慄的舊約經文時，戴上這副「十字架眼鏡」去讀——你會看見從創世記到空墳墓，始終都是同一位絕不姑息邪惡、卻甘願替罪人流血的公義與慈愛之主。
 
 ---
-*🎒 郵差包視角：本題拆解馬吉安主義並從出埃及記 34 章與約翰福音 1 章的連續性、上帝憤怒源於愛，以及迦南滅絕令的四百年寬容、喇合蒙救、古近東誇飾修辭與終末審判預表性剖析舊約難題，呼應 D. A. Carson、Christopher Wright、Timothy Keller、John Goldingay、T. Desmond Alexander、Sidney Greidanus、Michael Horton 與 Miles Van Pelt 的聖經神學洞見。*
+*🎒 郵差包視角：本題拆解馬吉安主義並從出埃及記 34 章與約翰福音 1 章的連續性、上帝憤怒源於愛，以及迦南滅絕令的四百年寬容、喇合蒙救、古近東誇飾修辭與終末審判預表性剖析舊約難題，呼應 D. A. Carson、Christopher Wright、Tim Keller、John Goldingay、T. Desmond Alexander、Sidney Greidanus、Michael Horton 與 Miles Van Pelt 的聖經神學洞見。*

@@ -41,4 +41,4 @@ pastoralNotice: false
 基督教最讓人熱血沸騰的地方，從來不是它提供了一套高雅的道德寓言，而是**那位創造天地的上帝真的走進了我們這座滿目瘡痍的歷史舞台**。每一次神蹟，都是未來新天新地的曙光提前透進這座舊世界——提醒我們，死亡、奴役與絕望從來不是最後的結局，因為掌管自然與歷史的主，正親自把我們帶回祂的新創造裡。
 
 ---
-*🎒 郵差包視角：本題回應休謨對神蹟的哲學預設、並以「普通護理與特殊護理」釐清神蹟與自然律的關係，參考了 Douglas Groothuis、Timothy Keller（引 Alvin Plantinga）、John Frame 與 Stephen Wellum 的論述；以「真實歷史兼新創造記號」詮釋紅海分開與耶穌神蹟，呼應了 L. Michael Morales、Miles Van Pelt、Christopher Wright、G. K. Beale、Richard Lints 與 Thomas Schreiner 的研究；剖析童女懷孕的歷史可信度與新創造意義，以及約拿書的文體討論與核心神學，則綜合了 N. T. Wright、Michael Bird、Graham Cole、Larry Hurtado、Bruce Waltke 與 R. W. L. Moberly 的洞見。*
+*🎒 郵差包視角：本題回應休謨對神蹟的哲學預設、並以「普通護理與特殊護理」釐清神蹟與自然律的關係，參考了 Douglas Groothuis、Tim Keller（引 Alvin Plantinga）、John Frame 與 Stephen Wellum 的論述；以「真實歷史兼新創造記號」詮釋紅海分開與耶穌神蹟，呼應了 L. Michael Morales、Miles Van Pelt、Christopher Wright、G. K. Beale、Richard Lints 與 Thomas Schreiner 的研究；剖析童女懷孕的歷史可信度與新創造意義，以及約拿書的文體討論與核心神學，則綜合了 N. T. Wright、Michael Bird、Graham Cole、Larry Hurtado、Bruce Waltke 與 R. W. L. Moberly 的洞見。*

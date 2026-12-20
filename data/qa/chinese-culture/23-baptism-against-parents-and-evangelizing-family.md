@@ -36,4 +36,4 @@ pastoralNotice: false
 保羅說：「我栽種了，亞波羅澆灌了，唯有神叫他生長。」（林前 3:6）你不需要一個人硬扛，把你的擔心帶進教會小組，讓弟兄姊妹陪你為父母禱告。把「叫他生長」的時間表交回天父手裡，你就能脫離焦慮，真正自在地享受跟父母相處的每一頓飯。
 
 ---
-*🎒 郵差包視角：本題關於受洗是向君王耶穌宣誓效忠及天國新家庭的優先次序，呼應 Matthew Bates、Brian Rosner、Andreas Köstenberger 與 N. T. Wright 的神學論述；關於未信家人在信徒日常見證中領受福音契機（林前 7:14）與跨文化翻譯福音語言，則參考了 Frank Thielman、Richard Lints、Dennis Johnson（引述 Timothy Keller）與 Douglas Groothuis 的洞見。*
+*🎒 郵差包視角：本題關於受洗是向君王耶穌宣誓效忠及天國新家庭的優先次序，呼應 Matthew Bates、Brian Rosner、Andreas Köstenberger 與 N. T. Wright 的神學論述；關於未信家人在信徒日常見證中領受福音契機（林前 7:14）與跨文化翻譯福音語言，則參考了 Frank Thielman、Richard Lints、Dennis Johnson（引述 Tim Keller）與 Douglas Groothuis 的洞見。*

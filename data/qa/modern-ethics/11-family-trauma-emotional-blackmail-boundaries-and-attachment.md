@@ -37,4 +37,4 @@ pastoralNotice: true
 
 ---
 
-*🎒 郵差包視角：本文整合原生家庭界線牧養與依戀心理學的福音對話，參考 Brian Rosner、Loyola McLean 與 Timothy Keller 關於在基督裡被神認識、收納為兒女並建立終極安全依附的探討。*
+*🎒 郵差包視角：本文整合原生家庭界線牧養與依戀心理學的福音對話，參考 Brian Rosner、Loyola McLean 與 Tim Keller 關於在基督裡被神認識、收納為兒女並建立終極安全依附的探討。*

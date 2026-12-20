@@ -42,4 +42,4 @@ pastoralNotice: false
 
 ---
 
-*🎒 郵差包視角：這篇回信整合了湯姆・賴特（N. T. Wright）論屬靈習慣與使徒行傳 2:42 四重節奏的品格塑造觀點、麥可・霍頓（Michael Horton）與約翰・高登蓋（John Goldingay）對創世記工作與安息節律的闡釋，以及史考特・麥克奈特（Scot McKnight）對教會年曆塑造門徒生活的提醒。*
+*🎒 郵差包視角：這篇回信整合了 N. T. Wright 論屬靈習慣與使徒行傳 2:42 四重節奏的品格塑造觀點、Michael Horton 與 John Goldingay 對創世記工作與安息節律的闡釋，以及 Scot McKnight 對教會年曆塑造門徒生活的提醒。*

@@ -65,4 +65,4 @@ relatedLinks:
 說到底，上帝並不缺我們銀行帳戶裡的那串數字，祂要的從來都是我們這個人（林後 8:5）。下次發薪日，先別帶著愧疚感算帳，試著懷著感恩回想主耶穌為你傾倒的豐盛恩典，然後帶著微笑，自由而慷慨地把一份禮物放進祂的國度裡吧。
 
 ---
-*🎒 郵差包視角：本題剖析舊約三重十一奉獻約合 23.3% 的歷史脈絡、瑪拉基書與馬太福音 23:23 的聖約定位，以及新約「累進式奉獻」與「嗎哪經濟學」，參考了 Craig Blomberg、John Goldingay、Kevin Vanhoozer 與 Stephen Wellum、Brent Parker 的論述；闡釋保羅以「恩典（charis）」取代律法強制、保留「按比例與預先計畫」的智慧，並提醒避免「律法主義」與「廉價恩典小氣」兩端陷阱，則綜合了 Brian Rosner、Timothy Keller、John Barclay、Douglas Moo、Michael Gorman、Sidney Greidanus 與 Sam Storms 的洞見。*
+*🎒 郵差包視角：本題剖析舊約三重十一奉獻約合 23.3% 的歷史脈絡、瑪拉基書與馬太福音 23:23 的聖約定位，以及新約「累進式奉獻」與「嗎哪經濟學」，參考了 Craig Blomberg、John Goldingay、Kevin Vanhoozer 與 Stephen Wellum、Brent Parker 的論述；闡釋保羅以「恩典（charis）」取代律法強制、保留「按比例與預先計畫」的智慧，並提醒避免「律法主義」與「廉價恩典小氣」兩端陷阱，則綜合了 Brian Rosner、Tim Keller、John Barclay、Douglas Moo、Michael Gorman、Sidney Greidanus 與 Sam Storms 的洞見。*

@@ -47,4 +47,4 @@ pastoralNotice: false
 承認差異，不代表要跟不同信仰的親友吵架。我們尊重並欣賞其他文化裡基於普遍恩典的美德，泡一壺好茶傾聽對方對生命的看法，同時像一個找到免費麵包店的飢餓旅人，溫和而坦然地分享：為什麼這位「親自走下來擁抱我們」的耶穌，如此深深打動了我們的心。
 
 ---
-*🎒 郵差包視角：這篇結合了 D. A. Carson、Michael Bird、Stephen Wellum、N. T. Wright、Timothy Keller 與 Douglas Groothuis 對宗教多元論哲學檢驗、東方消融觀與基督教復活新創造對比，以及十字架拆毀優越感的護教論述。*
+*🎒 郵差包視角：這篇結合了 D. A. Carson、Michael Bird、Stephen Wellum、N. T. Wright、Tim Keller 與 Douglas Groothuis 對宗教多元論哲學檢驗、東方消融觀與基督教復活新創造對比，以及十字架拆毀優越感的護教論述。*

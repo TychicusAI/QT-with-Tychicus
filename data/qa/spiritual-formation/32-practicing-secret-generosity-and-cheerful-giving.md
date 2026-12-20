@@ -40,4 +40,4 @@ pastoralNotice: false
 
 ---
 
-*🎒 郵差包視角：這篇回信整合了克雷格・布隆伯格（Craig Blomberg）對馬太福音 6:1-4 與 5:16 動機對比及財務責信的解經、湯瑪斯・史萊納（Thomas Schreiner）與柯斯登伯格（Andreas Köstenberger）論「在暗中察看的天父」，以及山姆・史東姆斯（Sam Storms）關於慷慨奉獻作為「馨香之祭」敬拜的神學洞見。*
+*🎒 郵差包視角：這篇回信整合了 Craig Blomberg 對馬太福音 6:1-4 與 5:16 動機對比及財務責信的解經、Thomas Schreiner 與 Andreas Köstenberger 論「在暗中察看的天父」，以及 Sam Storms 關於慷慨奉獻作為「馨香之祭」敬拜的神學洞見。*

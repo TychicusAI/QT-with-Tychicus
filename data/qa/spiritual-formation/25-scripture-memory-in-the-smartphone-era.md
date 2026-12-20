@@ -40,4 +40,4 @@ pastoralNotice: false
 
 ---
 
-*🎒 郵差包視角：這篇回信整合了約翰・高登蓋（John Goldingay）對希伯來文「默想（hāgâ）」與朗誦身體性的剖析、湯姆・賴特（N. T. Wright）論經文習慣塑造「第二本能」的洞見，以及帕爾默・羅伯森（O. Palmer Robertson）與潘霍華（Dietrich Bonhoeffer）對詩篇 119 篇記憶結構與慢讀默想的提醒。*
+*🎒 郵差包視角：這篇回信整合了 John Goldingay 對希伯來文「默想（hāgâ）」與朗誦身體性的剖析、N. T. Wright 論經文習慣塑造「第二本能」的洞見，以及 O. Palmer Robertson 與 Dietrich Bonhoeffer 對詩篇 119 篇記憶結構與慢讀默想的提醒。*

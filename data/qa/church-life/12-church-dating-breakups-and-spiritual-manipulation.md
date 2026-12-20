@@ -51,4 +51,4 @@ pastoralNotice: true
 
 ---
 
-*🎒 郵差包視角：這篇回信結合了 Timothy Keller、Douglas Moo 與 N. T. Wright 對現代「表現型個人主義」與「以內心感動凌駕真理與問責」現象的警示，也參考了 Thomas Schreiner 對雅歌「不要驚動愛情」副歌的詮釋，以及 Frank Thielman 與 Bryan Chapell 從帖撒羅尼迦前書四章與提摩太前書五章所強調的基督徒群體界線——以尊榮、清白與不佔便宜的態度保護主內肢體。*
+*🎒 郵差包視角：這篇回信結合了 Tim Keller、Douglas Moo 與 N. T. Wright 對現代「表現型個人主義」與「以內心感動凌駕真理與問責」現象的警示，也參考了 Thomas Schreiner 對雅歌「不要驚動愛情」副歌的詮釋，以及 Frank Thielman 與 Bryan Chapell 從帖撒羅尼迦前書四章與提摩太前書五章所強調的基督徒群體界線——以尊榮、清白與不佔便宜的態度保護主內肢體。*

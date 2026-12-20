@@ -45,4 +45,4 @@ pastoralNotice: false
 連二十世紀著名無神論哲學家安東尼・弗魯（Antony Flew）都曾坦承，自然主義替代假說無法圓滿解釋耶穌復活的歷史證據。歷史證據雖無法像數學公式強迫人點頭，但至少我們能踏實地說：相信耶穌身體復活，絕非把大腦寄放在教會門口的迷信；相反地，把空墳墓、門徒劇變與教會誕生擺在桌上後，唯獨「復活」能把所有歷史拼圖嚴絲合縫地拼在一起。
 
 ---
-*🎒 郵差包視角：這篇結合了 N. T. Wright、Michael Horton、Peter Orr、Michael Bird、Douglas Groothuis、Timothy Keller 與 George Eldon Ladd 對身體復活神學意義與三大替代假說歷史護教檢驗的研究。*
+*🎒 郵差包視角：這篇結合了 N. T. Wright、Michael Horton、Peter Orr、Michael Bird、Douglas Groothuis、Tim Keller 與 George Eldon Ladd 對身體復活神學意義與三大替代假說歷史護教檢驗的研究。*

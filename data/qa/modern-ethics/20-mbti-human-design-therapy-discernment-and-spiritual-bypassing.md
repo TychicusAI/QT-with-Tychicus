@@ -47,4 +47,4 @@ pastoralNotice: false
 
 ---
 
-*🎒 郵差包視角：本文整合人格測驗、實證心理諮商與新時代工具的分辨，以及屬靈繞道的牧養剖析，參考 Timothy Keller（Preaching、The Reason for God）、Brian Rosner（Known by God）、Michael Horton、N. T. Wright（After You Believe）、Henri Blocher、Gary Millar 與 D. A. Carson 的神學與文化評估。*
+*🎒 郵差包視角：本文整合人格測驗、實證心理諮商與新時代工具的分辨，以及屬靈繞道的牧養剖析，參考 Tim Keller（Preaching、The Reason for God）、Brian Rosner（Known by God）、Michael Horton、N. T. Wright（After You Believe）、Henri Blocher、Gary Millar 與 D. A. Carson 的神學與文化評估。*
