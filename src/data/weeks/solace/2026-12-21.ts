@@ -55,7 +55,7 @@ export const solace_2026_12_21: DevotionalWeek = {
       ],
       "meditationQuestion": "今天不需要對任何人（包括你自己）假裝「我沒事、我很好」。你可以找一個安靜舒服的姿勢，閉上眼睛，在心裡誠實把此刻最讓你感到痛、累或害怕的那件事說出名字，交給坐在你身旁的主，慢慢默念三次：「主啊，不要離開我，求祢用樂意的靈輕輕扶持我。",
       "audioUrl": "/audio/2026-12-21/solace/mon.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "tue",
@@ -100,7 +100,7 @@ export const solace_2026_12_21: DevotionalWeek = {
       ],
       "meditationQuestion": "今天如果痛到或累到連長禱告都念不出來，完全沒有關係。你可以安靜閉上眼睛，想像那位雙手帶著釘痕、卻永遠活著的主耶穌就坐在床沿握著你的手，隨著緩慢的呼吸在心裡輕輕重複一句：「主啊，不要遠離我，祢沒有藐視受苦的我。",
       "audioUrl": "/audio/2026-12-21/solace/tue.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "wed",
@@ -145,7 +145,7 @@ export const solace_2026_12_21: DevotionalWeek = {
       ],
       "meditationQuestion": "今天如果心裡又響起「我信心不夠、我禱告不好」的責備聲，請溫柔地對那個聲音說停下來。把手輕輕放在心口，誠實向主承認「我真的不行了」，然後安靜感受祂就在你裡面托住你，慢慢默念：「主啊，祢完全認識我，求祢牽我走永生的路。",
       "audioUrl": "/audio/2026-12-21/solace/wed.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "thu",
@@ -190,7 +190,7 @@ export const solace_2026_12_21: DevotionalWeek = {
       ],
       "meditationQuestion": "親愛的照顧者與病友，今天請試著把「我必須讓病情立刻好轉」或「我必須表現得很剛強」的壓力輕輕放下。找張椅子安靜坐下，鬆開緊繃的肩膀，深呼吸三次，在心裡輕聲對主說：「救我的神啊，我終日等候祢，求祢用真理牽引我。",
       "audioUrl": "/audio/2026-12-21/solace/thu.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "fri",
@@ -235,7 +235,7 @@ export const solace_2026_12_21: DevotionalWeek = {
       ],
       "meditationQuestion": "今天如果覺得療程或生活磨損得讓你很累、很痛，請不要害怕自己會被拆毀。輕輕閉上眼睛，想像主耶穌那雙帶著釘痕卻無比溫柔的手，正像良醫接骨一樣穩穩托住你的身體與心靈，在呼吸間慢慢默念：「主啊，祢的慈愛永遠長存，求祢不要離棄祢手所造的我。",
       "audioUrl": "/audio/2026-12-21/solace/fri.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "sat",
@@ -280,7 +280,7 @@ export const solace_2026_12_21: DevotionalWeek = {
       ],
       "meditationQuestion": "明天是主日，無論你能不能親自走到教會，請記得眾聖徒正藉著聖靈向你問安。今晚睡前，安靜閉上眼睛，想像自己正棲身在一頂溫暖寬廣的帳篷裡，被主耶穌的恩惠、父神的慈愛與聖靈的相交緊緊環抱，慢慢默念：「主啊，願祢的恩惠、慈愛與聖靈的同在，如甘露輕輕降在我身上。",
       "audioUrl": "/audio/2026-12-21/solace/sat.mp3",
-      "hasAudio": false
+      "hasAudio": true
     }
   ],
   "publishedAt": "2026-12-21",

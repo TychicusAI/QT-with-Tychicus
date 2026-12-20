@@ -55,7 +55,7 @@ export const encore_2026_12_21: DevotionalWeek = {
       ],
       "meditationQuestion": "走過大半生，回看自己目前與成年兒女、伴侶或教會群體的互動，哪一件事最需要你學習「先沉靜聽清事實，再溫和守住底線」？在你自己內心，又有哪一個習慣對自己說「這把年紀改不了了」的老習慣，今天願意交給聖靈重新更新？",
       "audioUrl": "/audio/2026-12-21/encore/mon.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "tue",
@@ -100,7 +100,7 @@ export const encore_2026_12_21: DevotionalWeek = {
       ],
       "meditationQuestion": "最近哪一個身體的限制、健檢提醒或生活角色的退場，最容易讓你心裡升起「我變軟弱、不中用了」的失落感？當你凝視那位「因軟弱被釘、因神大能活著」的耶穌，你願意如何帶著這份真實的有限，成為身邊人溫暖的鼓勵？",
       "audioUrl": "/audio/2026-12-21/encore/tue.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "wed",
@@ -145,7 +145,7 @@ export const encore_2026_12_21: DevotionalWeek = {
       ],
       "meditationQuestion": "檢視自己近年來的信仰生活，有哪些部分已經不知不覺變成了「順手卻少了一點溫度的多年習慣」？今天在主溫柔的光照下，你願意敞開哪一塊積了灰塵的心房（例如一份舊怨、一項憂慮或一種固執），求主耶穌重新點亮祂在裡面活潑的同在？",
       "audioUrl": "/audio/2026-12-21/encore/wed.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "thu",
@@ -190,7 +190,7 @@ export const encore_2026_12_21: DevotionalWeek = {
       ],
       "meditationQuestion": "在最近與成年兒女、晚輩或教會年輕同工的互動裡，有沒有哪件事讓你隱約覺得「我的經驗沒被尊重、面子掛不住」？如果學像保羅甘願退居幕後、只求對方行善與真理通行，今天你可以用哪一句溫暖的肯定或代禱來成全他們？",
       "audioUrl": "/audio/2026-12-21/encore/thu.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "fri",
@@ -235,7 +235,7 @@ export const encore_2026_12_21: DevotionalWeek = {
       ],
       "meditationQuestion": "回顧前半生，有沒有哪一段曾經「骨折錯位」的關係或遺憾，你過去一直以為「都這把年紀了，來不及修補了」？如果深信主必成全關乎你的事、祂的手只為建造不為拆毀，今天你願意為這件事踏出哪一個小小的禱告或和好行動？",
       "audioUrl": "/audio/2026-12-21/encore/fri.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "sat",
@@ -280,7 +280,7 @@ export const encore_2026_12_21: DevotionalWeek = {
       ],
       "meditationQuestion": "走過這週哥林多後書第十三章的靈修旅程，明天主日走進教會或與晚輩相聚時，你願意主動向哪一位不同世代的弟兄姊妹（或是一位最近顯得孤單的老友）跨出一步，用微笑、問安或一句代禱，把三一神的恩惠、慈愛與和睦傳遞給他？",
       "audioUrl": "/audio/2026-12-21/encore/sat.mp3",
-      "hasAudio": false
+      "hasAudio": true
     }
   ],
   "publishedAt": "2026-12-21",

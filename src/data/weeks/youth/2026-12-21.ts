@@ -55,7 +55,7 @@ export const youth_2026_12_21: DevotionalWeek = {
       ],
       "meditationQuestion": "檢視你最近的生活，有沒有哪一個領域是聖靈或身邊愛你的人已經「一再提醒」，但你卻總習慣找藉口拖延、或覺得對方管太多的？如果把這道提醒看作天父為你畫下的愛心護欄，你今天願意踏出的第一個誠實回轉步驟是什麼？",
       "audioUrl": "/audio/2026-12-21/youth/mon.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "tue",
@@ -100,7 +100,7 @@ export const youth_2026_12_21: DevotionalWeek = {
       ],
       "meditationQuestion": "在你的社群動態、職場表現或團契互動裡，有沒有哪一塊「軟弱或挫敗」是你一直死命掩蓋、害怕被人看見的？當你聽見基督自己也「因軟弱被釘在十字架上，卻因神的大能仍然活著」，這如何改變你此刻看待這份軟弱的眼光？",
       "audioUrl": "/audio/2026-12-21/youth/tue.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "wed",
@@ -145,7 +145,7 @@ export const youth_2026_12_21: DevotionalWeek = {
       ],
       "meditationQuestion": "當壓力、委屈或誘惑突然襲來時，哪一個隱藏在包裝底下的「舊我真名」最容易讓你一秒回頭？今天你願意如何安靜在神面前敞開心門，邀請主耶穌透過「省察與試驗」來清除這份雜質，並重新確認祂真實住在你裡面？",
       "audioUrl": "/audio/2026-12-21/youth/wed.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "thu",
@@ -190,7 +190,7 @@ export const youth_2026_12_21: DevotionalWeek = {
       ],
       "meditationQuestion": "最近在你的職場、友誼或教會團隊中，有沒有哪一場爭執或冷戰，其實是因為雙方都放不下「我要證明我是對的」這口氣？如果像保羅一樣把「對方的益處與真理的通行」放在個人面子之上，今天你可以先跨出哪一個柔和的行動？",
       "audioUrl": "/audio/2026-12-21/youth/thu.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "fri",
@@ -235,7 +235,7 @@ export const youth_2026_12_21: DevotionalWeek = {
       ],
       "meditationQuestion": "最近有沒有哪一次跌倒、搞砸或人際裂痕，讓你因為害怕被責備或被「取消」而選擇躲在暗處獨自承受？如果相信神的手是要為你「接骨補網、建造而非拆毀」，今天你願意向主或哪一位值得信任的屬靈同伴敞開求助？",
       "audioUrl": "/audio/2026-12-21/youth/fri.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "sat",
@@ -280,7 +280,7 @@ export const youth_2026_12_21: DevotionalWeek = {
       ],
       "meditationQuestion": "在你的小組、教會或職場團契裡，有沒有哪一位與你性格或觀點截然不同、讓你習慣保持安全距離的人？這週日走進聚會時，你願意如何憑著三一神的恩惠、慈愛與聖靈團契，主動向他跨出「聖潔問安」的第一步？",
       "audioUrl": "/audio/2026-12-21/youth/sat.mp3",
-      "hasAudio": false
+      "hasAudio": true
     }
   ],
   "publishedAt": "2026-12-21",

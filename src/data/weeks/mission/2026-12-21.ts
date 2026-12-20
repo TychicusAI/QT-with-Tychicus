@@ -55,7 +55,7 @@ export const mission_2026_12_21: DevotionalWeek = {
       ],
       "meditationQuestion": "檢視你所屬的教會、小組或事奉團隊，有沒有哪一種「表面的和諧」或「過度的內部自滿」，正悄悄削弱我們對聖潔生命與外部鄰舍的真實負擔？本週你願意如何先從自己開始，以誠實與正直的靈回應神的校準？",
       "audioUrl": "/audio/2026-12-21/mission/mon.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "tue",
@@ -100,7 +100,7 @@ export const mission_2026_12_21: DevotionalWeek = {
       ],
       "meditationQuestion": "在你的日常社區、職場或宣教禾場裡，有哪一群與你背景、語言或階層不同的人（例如移工、新住民、基層勞工或異文化鄰舍），是你過去習慣保持距離或居高臨下看待的？本週你可以放下哪一項無形的「特權或身段」，像主一樣走下台階真實靠近他們？",
       "audioUrl": "/audio/2026-12-21/mission/tue.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "wed",
@@ -145,7 +145,7 @@ export const mission_2026_12_21: DevotionalWeek = {
       ],
       "meditationQuestion": "當你走出週日教會的保護網、進入週一無人監督的職場或孤獨的異鄉現場時，哪一種隱藏的試探（例如孤寂、冷漠、妥協誠實或屬靈驕傲）最容易動搖你的心？你目前有沒有一位可以誠實彼此問責、定期一起做「屬靈體檢」的同行夥伴？",
       "audioUrl": "/audio/2026-12-21/mission/wed.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "thu",
@@ -190,7 +190,7 @@ export const mission_2026_12_21: DevotionalWeek = {
       ],
       "meditationQuestion": "在教會的宣教關懷、跨文化服事或日常團隊事奉裡，我們是否曾在不知不覺中把「我們熟悉的文化模式」或「看得見的功勞成績」擺在了「福音真理的自由通行」之前？本週你可以如何以更無私、不求回報的方式，為一位前線宣教士或教會新興同工默默守望禱告？",
       "audioUrl": "/audio/2026-12-21/mission/thu.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "fri",
@@ -235,7 +235,7 @@ export const mission_2026_12_21: DevotionalWeek = {
       ],
       "meditationQuestion": "思想艾偉德翻越秦嶺護送孤兒與保羅「我們軟弱、你們剛強便歡喜」的捨己胸襟，在你的教會、職場或對跨文化事工的參與中，你願意付出哪一項具體的「代價或不便」（時間、金錢、舒適圈或心力），去真實建造並托住另一個靈魂的成長？",
       "audioUrl": "/audio/2026-12-21/mission/fri.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "sat",
@@ -280,7 +280,7 @@ export const mission_2026_12_21: DevotionalWeek = {
       ],
       "meditationQuestion": "當我們看見三一神的恩惠、慈愛與聖靈團契連烏干達的殺父血仇都能轉化為聖餐桌上的弟兄，檢視你自己的生活圈與教會，有沒有哪一道因文化、族群、立場或舊怨築起的無形高牆，是主正邀請你藉著三一恩福率先伸手拆除的？",
       "audioUrl": "/audio/2026-12-21/mission/sat.mp3",
-      "hasAudio": false
+      "hasAudio": true
     }
   ],
   "publishedAt": "2026-12-21",

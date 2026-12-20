@@ -2,8 +2,9 @@
 import { SundayPrep } from "@/types/sunday-prep";
 import { sundayPrep_2026_12_07 } from "@/data/sunday-prep/2026-12-07";
 import { sundayPrep_2026_12_14 } from "@/data/sunday-prep/2026-12-14";
+import { sundayPrep_2026_12_21 } from "@/data/sunday-prep/2026-12-21";
 
-export const allSundayPreps: SundayPrep[] = [sundayPrep_2026_12_07, sundayPrep_2026_12_14];
+export const allSundayPreps: SundayPrep[] = [sundayPrep_2026_12_07, sundayPrep_2026_12_14, sundayPrep_2026_12_21];
 
 export function getAllSundayPrepsSorted(): SundayPrep[] {
   return [...allSundayPreps].sort((a, b) => b.weekId.localeCompare(a.weekId));

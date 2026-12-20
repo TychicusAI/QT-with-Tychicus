@@ -55,7 +55,7 @@ export const family_2026_12_21: DevotionalWeek = {
       ],
       "meditationQuestion": "回想最近家裡發生的一次界線衝突，我們比較容易落入「還沒聽清事實就情緒爆發」，還是「怕麻煩而姑息縱容」？本週全家可以約定哪一個簡單的對話習慣，幫助彼此在衝突中既聽清事實、又溫柔守住底線？",
       "audioUrl": "/audio/2026-12-21/family/mon.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "tue",
@@ -100,7 +100,7 @@ export const family_2026_12_21: DevotionalWeek = {
       ],
       "meditationQuestion": "在家裡，你最常為了維持哪一種「完美形象」（例如無所不能的父母、永遠懂事的孩子、從不抱怨的伴侶）而把自己的軟弱藏起來？本週你願意找一個合適的時刻，向家人坦誠分享一件自己最近感到有限、需要一起禱告的事嗎？",
       "audioUrl": "/audio/2026-12-21/family/tue.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "wed",
@@ -145,7 +145,7 @@ export const family_2026_12_21: DevotionalWeek = {
       ],
       "meditationQuestion": "關上家門後，哪一種家庭場景（例如催促功課、討論開銷、疲憊下班）最容易叫出你裡面「舊我的真名」？今天如果家裡再次出現摩擦，你願意先停下來問自己哪一個省察的問題，再開口回應家人？",
       "audioUrl": "/audio/2026-12-21/family/wed.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "thu",
@@ -190,7 +190,7 @@ export const family_2026_12_21: DevotionalWeek = {
       ],
       "meditationQuestion": "最近家裡有沒有哪一場尚未完全解凍的僵局或小小摩擦，其實正卡在「誰都不願意先低頭」的面子拉鋸上？今天你願意學像保羅與衛斯理，放下爭輸贏的執念，先向哪一位家人跨出柔和致歉或和好的一步？",
       "audioUrl": "/audio/2026-12-21/family/thu.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "fri",
@@ -235,7 +235,7 @@ export const family_2026_12_21: DevotionalWeek = {
       ],
       "meditationQuestion": "檢視最近家裡的溝通與管教方式，有哪些習慣性的語句（例如翻舊帳、貼標籤、比較他人）其實正在無意間「拆毀」家人的信心？本週當孩子或伴侶出現失誤時，我們可以如何啟動充滿恩典的「家庭修復計畫」來取代冷酷指責？",
       "audioUrl": "/audio/2026-12-21/family/fri.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "sat",
@@ -280,7 +280,7 @@ export const family_2026_12_21: DevotionalWeek = {
       ],
       "meditationQuestion": "在我們家裡，哪兩位成員的性格或生活節奏最像「音色截然不同的鋼琴」，平常最容易互相走音？今晚睡前，全家人願意用什麼具體的方式（例如一個擁抱、一句感恩的話或一起牽手禱告）來實踐「聖潔問安」，向三一真神這支標準音叉重新校準？",
       "audioUrl": "/audio/2026-12-21/family/sat.mp3",
-      "hasAudio": false
+      "hasAudio": true
     }
   ],
   "publishedAt": "2026-12-21",
