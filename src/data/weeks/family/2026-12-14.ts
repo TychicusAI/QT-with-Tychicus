@@ -284,5 +284,5 @@ export const family_2026_12_14: DevotionalWeek = {
     }
   ],
   "publishedAt": "2026-12-14",
-  "isCurrentWeek": true
+  "isCurrentWeek": false
 };
