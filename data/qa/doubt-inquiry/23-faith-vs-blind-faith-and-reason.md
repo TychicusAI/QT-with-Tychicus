@@ -5,7 +5,7 @@ summary: 聖經所說的「信心」（Pistis）從來不是關掉大腦硬吞�
 publishedAt: 2026-12-03
 order: 23
 tags: 信心與理性, 盲信, 反智迷思, 護教方法, 理性對話
-scriptures: 希伯來書 11:1, 3, 馬太福音 22:37, 路加福音 1:1-4, 彼得前書 3:15
+scriptures: 希伯來書 11:1, 希伯來書 11:3, 馬太福音 22:37, 路加福音 1:1-4, 彼得前書 3:15
 pastoralNotice: false
 ---
 

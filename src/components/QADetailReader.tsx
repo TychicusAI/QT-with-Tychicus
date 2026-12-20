@@ -15,9 +15,11 @@ import {
   Newspaper,
   Calendar,
   Globe,
+  ExternalLink,
 } from "lucide-react";
 import { marked } from "marked";
 import { QAArticle } from "@/types/qa";
+import { getBibliaUrl } from "@/lib/biblia";
 import { TychiCooImage } from "@/components/TychiCooImage";
 import { TextSelectionToolbar } from "@/components/TextSelectionToolbar";
 
@@ -195,15 +197,33 @@ export function QADetailReader({
         {/* Scriptures & Tags */}
         {(article.scriptures.length > 0 || article.tags.length > 0) && (
           <div className="flex flex-wrap items-center gap-2 pt-1">
-            {article.scriptures.map((ref) => (
-              <span
-                key={ref}
-                className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-semibold bg-amber-50 dark:bg-amber-950/40 text-amber-900 dark:text-amber-300 border border-amber-200/70 dark:border-amber-800/50"
-              >
-                <BookOpen className="w-3 h-3" />
-                <span>{ref}</span>
-              </span>
-            ))}
+            {article.scriptures.map((ref) => {
+              const bibliaUrl = getBibliaUrl(ref);
+              const pillClass =
+                "inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-semibold bg-amber-50 dark:bg-amber-950/40 text-amber-900 dark:text-amber-300 border border-amber-200/70 dark:border-amber-800/50";
+              if (bibliaUrl) {
+                return (
+                  <a
+                    key={ref}
+                    href={bibliaUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title={`在 Biblia.com 閱讀《${ref}》（和合本神版）`}
+                    className={`${pillClass} hover:bg-amber-100/90 dark:hover:bg-amber-900/50 hover:border-amber-400/80 dark:hover:border-amber-600/70 transition`}
+                  >
+                    <BookOpen className="w-3 h-3 shrink-0" />
+                    <span>{ref}</span>
+                    <ExternalLink className="w-2.5 h-2.5 opacity-60 shrink-0" />
+                  </a>
+                );
+              }
+              return (
+                <span key={ref} className={pillClass}>
+                  <BookOpen className="w-3 h-3 shrink-0" />
+                  <span>{ref}</span>
+                </span>
+              );
+            })}
             {article.tags.map((tag) => (
               <span
                 key={tag}

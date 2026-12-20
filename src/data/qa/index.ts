@@ -3617,7 +3617,7 @@ export const allQAArticles: QAArticle[] = [
       "創世記 3:8",
       "路加福音 16:31",
       "約翰福音 1:14",
-      "18"
+      "約翰福音 1:18"
     ],
     "readTimeMinutes": 6,
     "pastoralNotice": false,
@@ -5485,7 +5485,7 @@ export const allQAArticles: QAArticle[] = [
     ],
     "scriptures": [
       "希伯來書 11:1",
-      "3",
+      "希伯來書 11:3",
       "馬太福音 22:37",
       "路加福音 1:1-4",
       "彼得前書 3:15"
