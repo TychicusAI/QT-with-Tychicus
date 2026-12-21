@@ -31,11 +31,24 @@ export function HomeContainer() {
     () => (clientDate ? getCurrentWeekForDate(version, clientDate) : getCurrentWeek(version)),
     [version, clientDate]
   );
+  const visibleWeeks = React.useMemo(() => {
+    const currentMs = Date.parse(currentWeek.id);
+    if (Number.isNaN(currentMs)) {
+      const idx = allWeeks.findIndex((w) => w.id === currentWeek.id);
+      if (idx === -1) return allWeeks;
+      return allWeeks.slice(Math.max(0, idx - 3), idx + 4);
+    }
+    const threeWeeksMs = 21 * 24 * 60 * 60 * 1000;
+    return allWeeks.filter((w) => {
+      const wMs = Date.parse(w.id);
+      return !Number.isNaN(wMs) && Math.abs(wMs - currentMs) <= threeWeeksMs;
+    });
+  }, [allWeeks, currentWeek.id]);
   const [userSelectedWeekId, setUserSelectedWeekId] = useState<string | null>(null);
   const selectedWeekId = userSelectedWeekId ?? currentWeek.id;
 
-  // If version changed and selected week doesn't exist, fallback to currentWeek
-  const rawActiveWeek = allWeeks.find((w) => w.id === selectedWeekId) || currentWeek;
+  // If version changed and selected week doesn't exist in visible range, fallback to currentWeek
+  const rawActiveWeek = visibleWeeks.find((w) => w.id === selectedWeekId) || currentWeek;
   const activeWeek = React.useMemo(() => ({ ...rawActiveWeek, version }), [rawActiveWeek, version]);
   const heroWeek = React.useMemo(() => ({ ...currentWeek, version }), [currentWeek, version]);
   const heroSundayPrep = React.useMemo(
@@ -216,7 +229,7 @@ export function HomeContainer() {
                 <Calendar className="w-3.5 h-3.5 text-stone-400" />
                 <span>切換靈修週次：</span>
               </span>
-              {allWeeks.map((w) => {
+              {visibleWeeks.map((w) => {
                 const isSelected = w.id === activeWeek.id;
                 const rangeText = formatWeekDateRange(w);
                 return (

@@ -8,7 +8,13 @@ export function SiteFooter() {
         <div className="flex flex-col sm:flex-row items-center justify-between gap-3">
           <div className="flex flex-wrap items-center justify-center sm:justify-start gap-x-2 gap-y-1 text-center sm:text-left">
             <span className="font-extrabold text-stone-800 dark:text-stone-200">
-              © 2026 靈修推基古 (QT with Tychicus)
+              © 2026{" "}
+              <Link
+                href="/"
+                className="hover:text-amber-600 dark:hover:text-amber-400 transition"
+              >
+                靈修推基古 (QT with Tychicus)
+              </Link>
             </span>
             <span className="hidden sm:inline">•</span>
             <span>青年、家庭、樂齡、宣教、微光與釋經每日研經靈修平台</span>
