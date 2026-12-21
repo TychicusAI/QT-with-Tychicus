@@ -298,9 +298,6 @@ export function QADetailReader({
                 <span>點擊放大</span>
               </span>
             </button>
-            <figcaption className="mt-2 text-center text-xs text-stone-500 dark:text-stone-400">
-              推基咕四格漫畫導讀（點擊圖片可全螢幕放大閱讀）
-            </figcaption>
           </figure>
         )}
 
