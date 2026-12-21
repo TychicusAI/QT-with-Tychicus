@@ -10,6 +10,8 @@ featured: true
 tags: 時事, 公共信仰, 移工權益, 長照議題, 安息日, 社會公義
 scriptures: 申命記 5:14-15, 申命記 24:14-15, 利未記 19:33-34, 加拉太書 6:2, 歌羅西書 4:1
 pastoralNotice: false
+comicImage: /images/qa/current-affairs/03-migrant-caregivers-and-long-term-care.jpg
+comicAlt: 推基咕四格漫畫：面對移工休假與長照零空窗的拉扯，看見制度失衡並以安息與互相擔當一起補上裂縫
 ---
 
 > **懶人包**：這場爭議的核心不是「惡雇主」與「好移工」的零和對決，而是失衡的長照結構把兩個同樣疲憊的群體推上對立面；聖經既堅定守護外籍勞工的公道與安息，也呼召公共體系與教會群體一起扛起失能家庭的重擔。

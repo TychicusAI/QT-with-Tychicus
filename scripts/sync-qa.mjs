@@ -143,6 +143,8 @@ export function syncQA() {
         const eventContext = meta.eventContext ? String(meta.eventContext).trim() : undefined;
         const askedAt = meta.askedAt ? String(meta.askedAt).trim() : undefined;
         const featured = String(meta.featured || "").toLowerCase() === "true";
+        const comicImage = meta.comicImage ? String(meta.comicImage).trim() : undefined;
+        const comicAlt = meta.comicAlt ? String(meta.comicAlt).trim() : undefined;
 
         articles.push({
           slug,
@@ -161,6 +163,8 @@ export function syncQA() {
           pastoralNotice,
           ...(eventContext ? { eventContext } : {}),
           ...(featured ? { featured } : {}),
+          ...(comicImage ? { comicImage } : {}),
+          ...(comicAlt ? { comicAlt } : {}),
           relatedLinks: parseRelatedLinks(meta.relatedLinks),
           body,
         });

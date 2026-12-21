@@ -29,6 +29,8 @@ export interface QAArticle {
   pastoralNotice?: boolean;
   eventContext?: string;
   featured?: boolean;
+  comicImage?: string;
+  comicAlt?: string;
   relatedLinks: QARelatedLink[];
   body: string;
 }

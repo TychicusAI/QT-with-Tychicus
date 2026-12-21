@@ -10,6 +10,8 @@ featured: true
 tags: 選舉, 公共信仰, 天國公民, 羅馬書, 禱告
 scriptures: 腓立比書 3:20, 羅馬書 13:1-7, 耶利米書 29:7, 提摩太前書 2:1-2
 pastoralNotice: false
+comicImage: /images/qa/current-affairs/01-taiwan-2026-election-results.jpg
+comicAlt: 推基咕四格漫畫：面對 2026 臺灣九合一選舉結果，不把選票當救主也不躲進象牙塔，為城市禱告並用愛守護永恆的家人
 ---
 
 > **懶人包**：選票決定了誰暫時管理這座城市，卻從未改寫誰坐在宇宙的寶座上；無論選舉結果讓你鬆一口氣還是滿心失落，基督徒都不是在選票裡找救主，而是在復活的主底下為城市禱告、活出不被對立吞噬的愛。

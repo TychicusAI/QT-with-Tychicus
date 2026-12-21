@@ -16,6 +16,8 @@ import {
   Calendar,
   Globe,
   ExternalLink,
+  ZoomIn,
+  X,
 } from "lucide-react";
 import { marked } from "marked";
 import { QAArticle } from "@/types/qa";
@@ -46,6 +48,7 @@ export function QADetailReader({
   nextArticle,
 }: QADetailReaderProps) {
   const [fontSize, setFontSize] = useState<"normal" | "large" | "xlarge">("large");
+  const [isComicZoomed, setIsComicZoomed] = useState(false);
 
   useEffect(() => {
     try {
@@ -55,6 +58,15 @@ export function QADetailReader({
       }
     } catch {}
   }, []);
+
+  useEffect(() => {
+    if (!isComicZoomed) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setIsComicZoomed(false);
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [isComicZoomed]);
 
   const handleSetFontSize = (size: "normal" | "large" | "xlarge") => {
     setFontSize(size);
@@ -267,6 +279,31 @@ export function QADetailReader({
           </div>
         </div>
 
+        {article.comicImage && (
+          <figure className="mb-7">
+            <button
+              type="button"
+              onClick={() => setIsComicZoomed(true)}
+              className="group relative block w-full overflow-hidden rounded-2xl border border-stone-200/90 dark:border-slate-700/80 bg-[#FAF8F5] dark:bg-slate-900 shadow-xs hover:border-amber-400/80 dark:hover:border-amber-500/60 transition cursor-zoom-in"
+              aria-label="放大檢視四格漫畫"
+            >
+              <img
+                src={article.comicImage}
+                alt={article.comicAlt || `${article.title} 四格漫畫`}
+                className="w-full h-auto block"
+                loading="eager"
+              />
+              <span className="absolute bottom-2.5 right-2.5 inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-semibold bg-stone-900/70 text-white backdrop-blur-xs opacity-90 group-hover:opacity-100 transition">
+                <ZoomIn className="w-3.5 h-3.5" />
+                <span>點擊放大</span>
+              </span>
+            </button>
+            <figcaption className="mt-2 text-center text-xs text-stone-500 dark:text-stone-400">
+              推基咕四格漫畫導讀（點擊圖片可全螢幕放大閱讀）
+            </figcaption>
+          </figure>
+        )}
+
         <div
           className={`markdown-content space-y-5 text-stone-800 dark:text-stone-200 ${contentFontClass} [&_p]:mb-5 [&_h2]:text-xl [&_h2]:font-bold [&_h2]:mt-8 [&_h2]:mb-3 [&_h3]:text-lg [&_h3]:font-bold [&_h3]:mt-6 [&_h3]:mb-2 [&_blockquote]:border-l-4 [&_blockquote]:border-amber-500/70 [&_blockquote]:pl-4 [&_blockquote]:italic [&_blockquote]:text-stone-600 dark:[&_blockquote]:text-stone-400`}
           dangerouslySetInnerHTML={{
@@ -354,6 +391,36 @@ export function QADetailReader({
           </Link>
         )}
       </footer>
+
+      {/* Fullscreen Comic Lightbox */}
+      {isComicZoomed && article.comicImage && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-label="四格漫畫放大檢視"
+          onClick={() => setIsComicZoomed(false)}
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 p-3 sm:p-6 backdrop-blur-xs cursor-zoom-out"
+        >
+          <button
+            type="button"
+            onClick={() => setIsComicZoomed(false)}
+            aria-label="關閉放大檢視"
+            className="absolute top-4 right-4 inline-flex items-center justify-center w-10 h-10 rounded-full bg-white/15 hover:bg-white/25 text-white transition cursor-pointer"
+          >
+            <X className="w-5 h-5" />
+          </button>
+          <div
+            onClick={(e) => e.stopPropagation()}
+            className="max-w-6xl w-full max-h-[90vh] overflow-auto rounded-2xl bg-[#FAF8F5] shadow-2xl cursor-default"
+          >
+            <img
+              src={article.comicImage}
+              alt={article.comicAlt || `${article.title} 四格漫畫`}
+              className="w-full h-auto block"
+            />
+          </div>
+        </div>
+      )}
     </div>
   );
 }
