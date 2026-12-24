@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState, useRef, useEffect } from "react";
 import { Mail, Feather } from "lucide-react";
 
 interface TychiCooImageProps {
@@ -17,6 +17,18 @@ export function TychiCooImage({
   className = "",
 }: TychiCooImageProps) {
   const [hasError, setHasError] = useState(false);
+  const imgRef = useRef<HTMLImageElement | null>(null);
+
+  useEffect(() => {
+    setHasError(false);
+  }, [src]);
+
+  useEffect(() => {
+    const img = imgRef.current;
+    if (img && img.complete && img.naturalWidth === 0) {
+      setHasError(true);
+    }
+  }, [src]);
 
   if (hasError) {
     if (variant === "hero") {
@@ -59,6 +71,7 @@ export function TychiCooImage({
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
+      ref={imgRef}
       src={src}
       alt={alt}
       onError={() => setHasError(true)}

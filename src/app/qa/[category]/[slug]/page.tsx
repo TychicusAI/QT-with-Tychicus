@@ -28,13 +28,39 @@ export async function generateMetadata({
     };
   }
 
+  const ogTitle = `${article.title}｜阿咕信箱`;
+  const ogDescription = article.summary;
+  const ogImage = article.comicImage
+    ? {
+        url: article.comicImage,
+        width: 1344,
+        height: 756,
+        alt: article.comicAlt || `${article.title} 四格漫畫`,
+      }
+    : {
+        url: "/images/tychicoo/avatar.jpg",
+        width: 1024,
+        height: 1024,
+        alt: "推基咕（Tychi-Coo）阿咕信箱",
+      };
+
   return {
-    title: `${article.title}｜阿咕信箱`,
-    description: article.summary,
+    title: ogTitle,
+    description: ogDescription,
     openGraph: {
-      title: `${article.title}｜阿咕信箱`,
-      description: article.summary,
+      title: ogTitle,
+      description: ogDescription,
+      url: `/qa/${article.category}/${article.slug}`,
       siteName: "靈修推基古 (QT with Tychicus)",
+      locale: "zh_TW",
+      type: "article",
+      images: [ogImage],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: ogTitle,
+      description: ogDescription,
+      images: [ogImage.url],
     },
   };
 }
