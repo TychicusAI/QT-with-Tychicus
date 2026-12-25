@@ -61,5 +61,12 @@
     "description": "日常禱告與靈修、安息日與呼召、分辨神旨意與屬靈節奏——在平凡的每一天裡，住進已經成就的恩典。",
     "accent": "sky",
     "pastoralNotice": false
+  },
+  {
+    "id": "ai-faith",
+    "name": "人工智慧與數位門徒",
+    "description": "生成式 AI、演算法公義、教會數位牧養與後工作時代——在人工智慧重塑世界的浪潮裡，清醒持守上帝形像與道成肉身的溫度。",
+    "accent": "cyan",
+    "pastoralNotice": false
   }
 ]

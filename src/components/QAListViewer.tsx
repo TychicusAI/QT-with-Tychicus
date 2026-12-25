@@ -20,6 +20,7 @@ import {
   Users,
   Lightbulb,
   Sprout,
+  Cpu,
 } from "lucide-react";
 import { QAArticle, QACategoryConfig } from "@/types/qa";
 import { TychiCooImage } from "@/components/TychiCooImage";
@@ -98,6 +99,14 @@ function getCategoryAccent(accent?: QACategoryConfig["accent"]) {
         tabActive:
           "bg-white dark:bg-slate-800 text-sky-800 dark:text-sky-300 shadow-xs font-bold",
         icon: <Sprout className="w-3.5 h-3.5 text-sky-600 dark:text-sky-400" />,
+      };
+    case "cyan":
+      return {
+        badge:
+          "bg-cyan-100/90 dark:bg-cyan-950/60 text-cyan-900 dark:text-cyan-300 border-cyan-300/70 dark:border-cyan-800/60",
+        tabActive:
+          "bg-white dark:bg-slate-800 text-cyan-800 dark:text-cyan-300 shadow-xs font-bold",
+        icon: <Cpu className="w-3.5 h-3.5 text-cyan-600 dark:text-cyan-400" />,
       };
     case "slate":
       return {
