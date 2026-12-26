@@ -284,5 +284,5 @@ export const exegesis_2026_12_21: DevotionalWeek = {
     }
   ],
   "publishedAt": "2026-12-21",
-  "isCurrentWeek": true
+  "isCurrentWeek": false
 };

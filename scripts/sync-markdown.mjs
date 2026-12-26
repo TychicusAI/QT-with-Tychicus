@@ -1065,8 +1065,8 @@ function parseBookMarkdown(content, filename) {
   const items = [];
 
   function getCategory(author, series, titleStr) {
-    const accessibleSeries = ["TNTC", "For Everyone", "BST", "聖經信息", "丁道爾"];
-    const pastoralSeries = ["CSC", "SoGBC", "TTCS", "NIVAC", "REC", "Teach the Text", "Story of God", "Application Commentary", "Reformed Expository"];
+    const accessibleSeries = ["TNTC", "TOTC", "For Everyone", "BST", "EBSOT", "Encountering Biblical Studies", "聖經信息", "丁道爾"];
+    const pastoralSeries = ["CSC", "SoGBC", "TTCS", "NIVAC", "REC", "CCE", "ESVEC", "PTW", "INT", "Teach the Text", "Story of God", "Application Commentary", "Reformed Expository", "Christ-Centered Exposition", "ESV Expository Commentary", "Preaching the Word", "Interpretation"];
     
     if (author.includes("Packer") || author.includes("Bailey") || accessibleSeries.some(s => series.includes(s) || titleStr.includes(s))) {
       return { category: "accessible", categoryLabel: "大眾初學與靈修入門" };

@@ -429,8 +429,8 @@ export const biblio_romans: BookBibliography = {
       "bookTitle": "*Romans: Text, Readers, and the History of Interpretation*",
       "series": "《羅馬書》文本釋經與兩千年詮釋史（Reception History / *Wirkungsgeschichte*）專著（Eerdmans, 2022）",
       "authorBackground": "與第 29 本同為加拿大麥克馬斯特大學榮譽教授史蒂芬·威斯特霍姆（Stephen Westerholm）。本書是作者在撰寫 Eerdmans *Illuminations* 書系《羅馬書註釋》的過程中，將歷代解經傳統與文本細讀結晶而成的獨特力作。",
-      "category": "academic",
-      "categoryLabel": "嚴謹釋經與高階學術",
+      "category": "pastoral",
+      "categoryLabel": "教牧講道與當代應用",
       "features": [
         "**與兩千年歷代解經巨匠同席共讀《羅馬書》**：威斯特霍姆將整卷《羅馬書》分為十個核心段落，每一章先由作者提供精準、洗鍊的第一世紀歷史語境釋經，隨即邀請兩千年教會歷史中最具代表性的詮釋者——從教父時期的俄利根（Origen）、金口約翰（John Chrysostom）、奧古斯丁（Augustine），中世紀的阿奎那（Thomas Aquinas），宗教改革的伊拉斯謨、路德、墨蘭頓、加爾文，直到近現代的巴特（Karl Barth）、布特曼（Bultmann）、卡瑟曼（Käsemann）與當代新觀學者——圍繞同一段經文展開跨越時空的對話。",
         "**揭示《羅馬書》如何塑造西方神學與歷史轉折**：生動呈現羅 1:17、3:21–26、5:12（原罪論爭）、第 7 章（人性掙扎）、第 9 章（預定與自由意志）及第 13 章（政教關係與公民順服）在歷史不同危機時刻如何引爆神學革命，同時冷靜指出後世讀者何時深刻洞見了保羅原意、何時又將自身時代的哲學議題讀進了經文。",

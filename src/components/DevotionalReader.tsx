@@ -81,6 +81,12 @@ import { Luke2ShepherdsTitlesChart } from "@/components/charts/Luke2ShepherdsTit
 import { Luke2HeavenlyHostPeaceChart } from "@/components/charts/Luke2HeavenlyHostPeaceChart";
 import { Luke2RhemaWitnessesChart } from "@/components/charts/Luke2RhemaWitnessesChart";
 import { Luke2MaryShepherdsResponseChart } from "@/components/charts/Luke2MaryShepherdsResponseChart";
+import { Isa41CourtroomIdolsChart } from "@/components/charts/Isa41CourtroomIdolsChart";
+import { Isa41ChosenServantPromiseChart } from "@/components/charts/Isa41ChosenServantPromiseChart";
+import { Isa41EnemiesVanishRightHandChart } from "@/components/charts/Isa41EnemiesVanishRightHandChart";
+import { Isa41WormThreshingSledgeChart } from "@/components/charts/Isa41WormThreshingSledgeChart";
+import { Isa41DesertNewCreationChart } from "@/components/charts/Isa41DesertNewCreationChart";
+import { Isa41FinalTrialWindTohuChart } from "@/components/charts/Isa41FinalTrialWindTohuChart";
 import { ResponsiveChartWrapper } from "@/components/ResponsiveChartWrapper";
 
 interface DevotionalReaderProps {
@@ -177,6 +183,12 @@ export function DevotionalReader({ week, day }: DevotionalReaderProps) {
     "luke2-heavenly-host-peace": <Luke2HeavenlyHostPeaceChart />,
     "luke2-rhema-witnesses": <Luke2RhemaWitnessesChart />,
     "luke2-mary-shepherds-response": <Luke2MaryShepherdsResponseChart />,
+    "isa41-courtroom-idols": <Isa41CourtroomIdolsChart />,
+    "isa41-chosen-servant-promise": <Isa41ChosenServantPromiseChart />,
+    "isa41-enemies-vanish-right-hand": <Isa41EnemiesVanishRightHandChart />,
+    "isa41-worm-threshing-sledge": <Isa41WormThreshingSledgeChart />,
+    "isa41-desert-new-creation": <Isa41DesertNewCreationChart />,
+    "isa41-final-trial-wind-tohu": <Isa41FinalTrialWindTohuChart />,
   };
 
   const exegesisDayChartFallback: Record<string, React.ReactNode> = {
