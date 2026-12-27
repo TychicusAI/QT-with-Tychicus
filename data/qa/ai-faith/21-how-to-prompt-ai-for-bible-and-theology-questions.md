@@ -7,6 +7,8 @@ order: 21
 tags: AI查經, Prompt技巧, 釋經學, Gemini, 數位門徒
 scriptures: 使徒行傳 17:11, 提摩太後書 2:15, 帖撒羅尼迦前書 5:21, 希伯來書 4:12
 pastoralNotice: false
+comicImage: /images/qa/ai-faith/21-how-to-prompt-ai-for-bible-and-theology-questions.jpg
+comicAlt: 推基咕四格漫畫：沒有外掛解經書直接裸問 AI 容易煮出神學大雜燴，透過貼上完整經文與正統信經護欄、進行第二輪自我體檢並回到聖經與教會群體查驗，讓 AI 成為健康的研經助手
 ---
 
 > **懶人包**：在沒有外掛神學資料庫（如 RAG 或 Gemini Notebook）、單純「裸用」一般 AI 對話框時，想避免幻覺與神學大雜燴，秘訣是靠 Prompt 自己建立「**手動錨點＋釋經護欄＋兩階段追問**」——把完整經文貼進去、鎖定正統信經與四層釋經步驟、禁止模型編造書目引文，再用第二輪反證追問做自我體檢，最後回到聖經與教會群體查核。
