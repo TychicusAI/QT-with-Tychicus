@@ -18,6 +18,9 @@ import {
   ExternalLink,
   ZoomIn,
   X,
+  Copy,
+  Check,
+  Sparkles,
 } from "lucide-react";
 import { marked } from "marked";
 import { QAArticle } from "@/types/qa";
@@ -29,6 +32,95 @@ interface QADetailReaderProps {
   article: QAArticle;
   prevArticle: QAArticle | null;
   nextArticle: QAArticle | null;
+}
+
+type BodySegment =
+  | { type: "markdown"; content: string }
+  | { type: "code"; lang: string; content: string };
+
+function splitBodySegments(body: string): BodySegment[] {
+  const segments: BodySegment[] = [];
+  const regex = /^```([a-zA-Z0-9_-]*)\r?\n([\s\S]*?)^```[ \t]*$/gm;
+  let lastIndex = 0;
+  let match: RegExpExecArray | null;
+
+  while ((match = regex.exec(body)) !== null) {
+    if (match.index > lastIndex) {
+      const md = body.slice(lastIndex, match.index).trim();
+      if (md) segments.push({ type: "markdown", content: md });
+    }
+    segments.push({
+      type: "code",
+      lang: (match[1] || "").trim().toLowerCase(),
+      content: match[2].replace(/\n$/, ""),
+    });
+    lastIndex = regex.lastIndex;
+  }
+
+  if (lastIndex < body.length) {
+    const rest = body.slice(lastIndex).trim();
+    if (rest) segments.push({ type: "markdown", content: rest });
+  }
+
+  return segments;
+}
+
+function PromptCodeBlock({ code, lang }: { code: string; lang: string }) {
+  const [copied, setCopied] = useState(false);
+
+  const handleCopy = async () => {
+    try {
+      if (navigator.clipboard && window.isSecureContext) {
+        await navigator.clipboard.writeText(code);
+      } else {
+        const textarea = document.createElement("textarea");
+        textarea.value = code;
+        textarea.style.position = "fixed";
+        textarea.style.opacity = "0";
+        document.body.appendChild(textarea);
+        textarea.focus();
+        textarea.select();
+        document.execCommand("copy");
+        document.body.removeChild(textarea);
+      }
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    } catch {}
+  };
+
+  const isPromptText = !lang || lang === "text" || lang === "prompt";
+
+  return (
+    <div className="my-6 overflow-hidden rounded-2xl border border-amber-300/80 dark:border-amber-700/50 bg-[#FAF6EC] dark:bg-slate-900/95 shadow-xs">
+      <div className="flex items-center justify-between gap-2 px-4 py-2.5 bg-amber-100/70 dark:bg-slate-800/90 border-b border-amber-200/80 dark:border-slate-700/80">
+        <span className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-[#1B365D] dark:text-amber-300">
+          <Sparkles className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400 shrink-0" />
+          <span>{isPromptText ? "可直接複製的 Prompt 範本" : lang.toUpperCase()}</span>
+        </span>
+        <button
+          type="button"
+          onClick={handleCopy}
+          className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition cursor-pointer ${copied ? "bg-emerald-600 text-white shadow-xs" : "bg-white dark:bg-slate-700 text-stone-700 dark:text-stone-100 border border-stone-200 dark:border-slate-600 hover:border-[#1B365D]/40 hover:text-[#1B365D] dark:hover:text-amber-300"}`}
+          aria-label="複製 Prompt 內容"
+        >
+          {copied ? (
+            <>
+              <Check className="w-3.5 h-3.5" />
+              <span>已複製！</span>
+            </>
+          ) : (
+            <>
+              <Copy className="w-3.5 h-3.5" />
+              <span>複製指令</span>
+            </>
+          )}
+        </button>
+      </div>
+      <pre className="p-4 sm:p-5 m-0 overflow-x-auto whitespace-pre-wrap break-words font-sans text-[15px] sm:text-base leading-relaxed text-stone-800 dark:text-stone-100 select-text">
+        {code}
+      </pre>
+    </div>
+  );
 }
 
 function formatCurrentAffairsMonth(article: QAArticle): string | null {
@@ -301,15 +393,24 @@ export function QADetailReader({
           </figure>
         )}
 
-        <div
-          className={`markdown-content space-y-5 text-stone-800 dark:text-stone-200 ${contentFontClass} [&_p]:mb-5 [&_h2]:text-xl [&_h2]:font-bold [&_h2]:mt-8 [&_h2]:mb-3 [&_h3]:text-lg [&_h3]:font-bold [&_h3]:mt-6 [&_h3]:mb-2 [&_blockquote]:border-l-4 [&_blockquote]:border-amber-500/70 [&_blockquote]:pl-4 [&_blockquote]:italic [&_blockquote]:text-stone-600 dark:[&_blockquote]:text-stone-400`}
-          dangerouslySetInnerHTML={{
-            __html: marked.parse(
-              article.body.replace(/\*\*([^\n*]+?)\*\*/g, "<strong>$1</strong>"),
-              { breaks: true }
-            ) as string,
-          }}
-        />
+        <div className={`markdown-content space-y-5 text-stone-800 dark:text-stone-200 ${contentFontClass}`}>
+          {splitBodySegments(article.body).map((segment, idx) =>
+            segment.type === "code" ? (
+              <PromptCodeBlock key={idx} code={segment.content} lang={segment.lang} />
+            ) : (
+              <div
+                key={idx}
+                className="space-y-5 [&_p]:mb-5 [&_h2]:text-xl [&_h2]:font-bold [&_h2]:mt-8 [&_h2]:mb-3 [&_h3]:text-lg [&_h3]:font-bold [&_h3]:mt-6 [&_h3]:mb-2 [&_blockquote]:border-l-4 [&_blockquote]:border-amber-500/70 [&_blockquote]:pl-4 [&_blockquote]:italic [&_blockquote]:text-stone-600 dark:[&_blockquote]:text-stone-400"
+                dangerouslySetInnerHTML={{
+                  __html: marked.parse(
+                    segment.content.replace(/\*\*([^\n*]+?)\*\*/g, "<strong>$1</strong>"),
+                    { breaks: true }
+                  ) as string,
+                }}
+              />
+            )
+          )}
+        </div>
       </article>
 
       {/* Pastoral Care Notice (for suffering/grief topics) */}
