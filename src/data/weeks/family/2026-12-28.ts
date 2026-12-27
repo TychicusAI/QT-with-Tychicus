@@ -55,7 +55,7 @@ export const family_2026_12_28: DevotionalWeek = {
       ],
       "meditationQuestion": "最近在我們家裡，哪一項對未來的焦慮（例如學業升學、經濟規劃或生活習慣）最容易讓父母忍不住「越釘越緊」、也讓孩子越躲越遠？今晚全家人可以如何一起安靜五分鐘，把這件事的掌控權交還給掌管歷史的天父？",
       "audioUrl": "/audio/2026-12-28/family/mon.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "tue",
@@ -100,7 +100,7 @@ export const family_2026_12_28: DevotionalWeek = {
       ],
       "meditationQuestion": "在家裡，你是否曾不自覺地把家人當成「必須管好的責任」，或者害怕自己「表現不夠好就會讓家人失望」？今天你願意用哪一句具體的肯定或行動，讓配偶、父母或孩子感受到「在神眼中，你是被白白揀選、永不被棄絕的寶貝」？",
       "audioUrl": "/audio/2026-12-28/family/tue.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "wed",
@@ -145,7 +145,7 @@ export const family_2026_12_28: DevotionalWeek = {
       ],
       "meditationQuestion": "當家人（配偶或孩子）在外面受了委屈、遭遇誤解或面對龐大壓力回到家時，我們平常的第一反應是「先急著給建議或指責」，還是「先像草原上的父親一樣握住他的手、一起在禱告中站穩」？這週你可以如何成為家裡傳遞天父右手溫度的人？",
       "audioUrl": "/audio/2026-12-28/family/wed.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "thu",
@@ -190,7 +190,7 @@ export const family_2026_12_28: DevotionalWeek = {
       ],
       "meditationQuestion": "在我們家裡，有沒有哪一條隱形的「不能示弱、不能失敗」規矩，讓父母或孩子在挫折時覺得自己像蟲一樣羞愧、不敢開口求助？本週全家人可以如何營造一個更安全的對話空間，讓彼此在軟弱中一起仰望救贖主？",
       "audioUrl": "/audio/2026-12-28/family/thu.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "fri",
@@ -235,7 +235,7 @@ export const family_2026_12_28: DevotionalWeek = {
       ],
       "meditationQuestion": "最近在我們家裡，哪一段關係或哪一塊日常責任最容易讓你覺得「裡面的愛快要見底、舌頭乾燥」？當那股乾涸感再次襲來時，你願意如何提醒自己先連回主的「地下蓄水池」，而不是急著向家人索取或發脾氣？",
       "audioUrl": "/audio/2026-12-28/family/fri.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "sat",
@@ -280,7 +280,7 @@ export const family_2026_12_28: DevotionalWeek = {
       ],
       "meditationQuestion": "今晚全家人一起回顧這六天的經文，有沒有哪一兩個「以防萬一的小偶像」（例如分數焦慮、財務比較、面子或手機依賴）最常悄悄搶走神在我們家裡的寶座？明天主日以前，我們願意用什麼具體的小改變來宣告「至於我和我家，我們必定事奉耶和華」？",
       "audioUrl": "/audio/2026-12-28/family/sat.mp3",
-      "hasAudio": false
+      "hasAudio": true
     }
   ],
   "publishedAt": "2026-12-28",

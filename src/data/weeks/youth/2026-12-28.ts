@@ -55,7 +55,7 @@ export const youth_2026_12_28: DevotionalWeek = {
       ],
       "meditationQuestion": "最近當職涯、經濟或人際關係出現變數時，你最本能想拿「釘子」去釘牢的現代安全感是什麼（例如某個頭銜、存款目標、或某人的認可）？今天你願意如何刻意留出十分鐘在主前靜默，把這份抓得發白的手交給掌管歷史的主？",
       "audioUrl": "/audio/2026-12-28/youth/mon.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "tue",
@@ -100,7 +100,7 @@ export const youth_2026_12_28: DevotionalWeek = {
       ],
       "meditationQuestion": "在最近的工作、學業或人際關係裡，哪一種「怕表現不好就會被否定」的焦慮最常讓你像戶外小貓一樣全身緊繃？如果相信神早已用完成式宣告「我揀選你、不棄絕你、必用公義右手扶持你」，今天你在面對這件事時可以卸下哪一分不必要的緊繃？",
       "audioUrl": "/audio/2026-12-28/youth/tue.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "wed",
@@ -145,7 +145,7 @@ export const youth_2026_12_28: DevotionalWeek = {
       ],
       "meditationQuestion": "最近在你的職場、校園或群體生活裡，有沒有哪一份讓你心裡發酸的誤解、排擠或敵意，正逼得你想逃跑或想反擊？如果記起「是神親自攙扶你的右手，且基督已為你站穩得勝的焦土」，你今天願意如何柔和卻堅定地回應這件事？",
       "audioUrl": "/audio/2026-12-28/youth/wed.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "thu",
@@ -190,7 +190,7 @@ export const youth_2026_12_28: DevotionalWeek = {
       ],
       "meditationQuestion": "在你的成長經歷或近期生活裡，哪一條「習得性無助的細鐵鍊」最常讓你覺得自己渺小如蟲、註定跨越不了眼前的某座大山？今天把這份無力交給那位「至近親屬救贖主」後，你願意靠著祂跨出哪一個小小卻勇敢的行動？",
       "audioUrl": "/audio/2026-12-28/youth/thu.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "fri",
@@ -235,7 +235,7 @@ export const youth_2026_12_28: DevotionalWeek = {
       ],
       "meditationQuestion": "當你最近感到工作倦怠、靈魂乾枯時，最容易忍不住擰開哪一個「越喝越渴的散熱器水箱」來暫時麻痺自己？今天你願意如何刻意切斷這個虛假解渴管道，安靜回到主面前，重新接上祂那座永不枯竭的地下活水蓄水池？",
       "audioUrl": "/audio/2026-12-28/youth/fri.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "sat",
@@ -280,7 +280,7 @@ export const youth_2026_12_28: DevotionalWeek = {
       ],
       "meditationQuestion": "檢視你心裡的「後口袋」，有沒有哪一兩件你嘴上不承認、但其實一直「以防萬一」緊緊抓著的現代備用偶像（例如某個收入門檻、某段關係或某個形象）？這週日走進敬拜前，你願意如何具體向主交出它，練習把榮耀與信靠單單歸給說話算話的真神？",
       "audioUrl": "/audio/2026-12-28/youth/sat.mp3",
-      "hasAudio": false
+      "hasAudio": true
     }
   ],
   "publishedAt": "2026-12-28",

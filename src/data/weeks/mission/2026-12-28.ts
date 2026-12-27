@@ -55,7 +55,7 @@ export const mission_2026_12_28: DevotionalWeek = {
       ],
       "meditationQuestion": "最近哪一則國際局勢、社會變動或跨文化處境的新聞，最容易讓你對福音前景感到憂慮？如果相信「帝國改道正是神為福音鋪路」，今天你可以為哪一個未得之民群體或身邊的異鄉鄰舍獻上具體的代禱與關懷？",
       "audioUrl": "/audio/2026-12-28/mission/mon.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "tue",
@@ -100,7 +100,7 @@ export const mission_2026_12_28: DevotionalWeek = {
       ],
       "meditationQuestion": "你目前的生活圈裡（職場、校園、社區或教會支持的宣教工場），有哪一個不同文化、語言或信仰背景的群體，是神正在透過「亞伯拉罕的萬國磁場」呼召你去接觸與祝福的？今天你願意帶著「因為我與你同在」的底氣，為他們踏出哪一步？",
       "audioUrl": "/audio/2026-12-28/mission/tue.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "wed",
@@ -145,7 +145,7 @@ export const mission_2026_12_28: DevotionalWeek = {
       ],
       "meditationQuestion": "當你在職場、校園或宣教服事中遭遇冷眼、誤解或長期看不見果效的孤寂時，你最容易對哪一種阻力產生退縮？今天除了為自己求主攙扶右手之外，你願意提名為哪一位在艱困工場服事的宣教士或受逼迫地區的教會切切代禱？",
       "audioUrl": "/audio/2026-12-28/mission/wed.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "thu",
@@ -190,7 +190,7 @@ export const mission_2026_12_28: DevotionalWeek = {
       ],
       "meditationQuestion": "在推動福音見證或參與跨文化宣教時，你最容易因為哪一種「資源不足、人數太少」的限制而產生「我只是條蟲」的無力感？今天你願意如何像馬禮遜一樣宣告「我不能，但上帝能」，並在神量給你的位置上忠心交出自己？",
       "audioUrl": "/audio/2026-12-28/mission/thu.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "fri",
@@ -235,7 +235,7 @@ export const mission_2026_12_28: DevotionalWeek = {
       ],
       "meditationQuestion": "在你的生活周遭或你關注的宣教地區中，哪一群「尋求水卻沒有」的靈魂（例如異鄉移工、孤獨的國際學生、或陷入困境的鄰舍）正處在最深的乾渴裡？今天你願意透過哪一個實際的慈惠關懷或福音分享，讓他們看見耶和華慈愛的手？",
       "audioUrl": "/audio/2026-12-28/mission/fri.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "sat",
@@ -280,7 +280,7 @@ export const mission_2026_12_28: DevotionalWeek = {
       ],
       "meditationQuestion": "在你的家人、同事或關注的跨文化族群中，誰正像「等候真神發聲」的人一樣，仍在無聲的傳統偶像或現代虛空裡尋找平安？這週日敬拜後，你願意向主領受哪一個具體的「報好信息」行動（如遞出一本福音書、邀約聚會、或支持聖經翻譯事工）？",
       "audioUrl": "/audio/2026-12-28/mission/sat.mp3",
-      "hasAudio": false
+      "hasAudio": true
     }
   ],
   "publishedAt": "2026-12-28",

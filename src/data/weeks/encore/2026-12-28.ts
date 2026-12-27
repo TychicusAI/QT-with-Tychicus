@@ -55,7 +55,7 @@ export const encore_2026_12_28: DevotionalWeek = {
       ],
       "meditationQuestion": "走過這幾十年的風雨，有哪些曾經讓你以為很穩固的「人造城牆」（例如職位、儲蓄、某種生活掌控感），如今已經慢慢鬆動了？今天你願意如何刻意安靜十分鐘，把對未來的這份掛心交託給「首先與末後同在」的主？",
       "audioUrl": "/audio/2026-12-28/encore/mon.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "tue",
@@ -100,7 +100,7 @@ export const encore_2026_12_28: DevotionalWeek = {
       ],
       "meditationQuestion": "退休或兒女離巢之後，哪一個曾經讓你很有安全感的頭銜或角色，在慢慢淡出時曾讓你感到些許失落？今天聽見神親口對你說「我揀選你，並不棄絕你，你是我朋友的後裔」，這句話如何重新安放你對自己下半場價值的看法？",
       "audioUrl": "/audio/2026-12-28/encore/tue.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "wed",
@@ -145,7 +145,7 @@ export const encore_2026_12_28: DevotionalWeek = {
       ],
       "meditationQuestion": "最近在面對體力衰退、長照重擔或某件讓你倍感吃力的事時，你是不是還習慣像過去一樣咬牙硬撐？今天你願意如何把「我要靠自己撐住」的緊繃交出來，真實體會把重量交給那雙「攙扶你右手」的慈父之手？",
       "audioUrl": "/audio/2026-12-28/encore/wed.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "thu",
@@ -190,7 +190,7 @@ export const encore_2026_12_28: DevotionalWeek = {
       ],
       "meditationQuestion": "你有沒有曾在心裡對自己說過「我年紀大了、微不足道了、幫不上什麼忙了」？如果相信至聖救贖主正要把你下半場的生命化作祂手中的「新器具」，你今天願意在代禱、關懷或見證上跨出哪一個具體的小步驟？",
       "audioUrl": "/audio/2026-12-28/encore/thu.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "fri",
@@ -235,7 +235,7 @@ export const encore_2026_12_28: DevotionalWeek = {
       ],
       "meditationQuestion": "當日子感到孤單、乾枯或提不起勁時，你最容易伸手去抓哪一種「越喝越渴」的替代品（例如緊盯焦慮新聞、反覆擔憂兒孫）？今天你願意如何安靜回到主前，留心細數一件過去半年神在你生命中開出的「活水恩典」？",
       "audioUrl": "/audio/2026-12-28/encore/fri.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "sat",
@@ -280,7 +280,7 @@ export const encore_2026_12_28: DevotionalWeek = {
       ],
       "meditationQuestion": "溫柔回顧自己走過的大半輩子，有沒有哪一兩樣你「以防萬一」一直緊抓不放的依靠或執念（例如某個財務數字、兒女必須聽我的安排、或過往的面子）？明天主日敬拜前，你願意如何在禱告中鬆手把它交給說話算話的真神？",
       "audioUrl": "/audio/2026-12-28/encore/sat.mp3",
-      "hasAudio": false
+      "hasAudio": true
     }
   ],
   "publishedAt": "2026-12-28",

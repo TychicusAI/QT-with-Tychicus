@@ -55,7 +55,7 @@ export const solace_2026_12_28: DevotionalWeek = {
       ],
       "meditationQuestion": "今天不需要急著整理好所有混亂的情緒。找一個安靜舒適的角落，慢慢深呼吸三次，把手中一直想抓緊掌控的那件重擔交給主，輕聲反覆默念這句話三次：「主啊，我休息下來，知道祢是神。",
       "audioUrl": "/audio/2026-12-28/solace/mon.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "tue",
@@ -100,7 +100,7 @@ export const solace_2026_12_28: DevotionalWeek = {
       ],
       "meditationQuestion": "如果你心裡正壓著不敢說出口的眼淚、恐懼或疲憊，今天不需要在神面前修飾詞句。靜靜坐著或躺著，把心裡最真實的一句話告訴主，然後輕聲默念：「主是我的亮光與保障，我還怕誰呢？」容許自己就在祂的同在裡休息片刻。",
       "audioUrl": "/audio/2026-12-28/solace/tue.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "wed",
@@ -145,7 +145,7 @@ export const solace_2026_12_28: DevotionalWeek = {
       ],
       "meditationQuestion": "今天當內心冒出控告、自責或恐慌的念頭時，試著攤開你的右手放在胸口或腿上，提醒自己不用拚命握緊。輕輕吐氣，默念這句禱告：「主啊，我雖衰殘，祢仍攙著我的右手。",
       "audioUrl": "/audio/2026-12-28/solace/wed.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "thu",
@@ -190,7 +190,7 @@ export const solace_2026_12_28: DevotionalWeek = {
       ],
       "meditationQuestion": "今天如果「覺得自己好沒用、好軟弱」的念頭再次浮現，請不要推開它，也不要責怪自己。輕輕把手放在心口，向主默念：「主啊，我雖如蟲軟弱，祢卻是我的救贖主。」容許祂今天替你背負你扛不動的部分。",
       "audioUrl": "/audio/2026-12-28/solace/thu.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "fri",
@@ -235,7 +235,7 @@ export const solace_2026_12_28: DevotionalWeek = {
       ],
       "meditationQuestion": "今天如果覺得禱告說不出口，就不用勉強說很多話。靜靜喝一杯溫水，感受水分滋潤喉嚨的片刻，在心裡輕輕對主說一句：「主啊，求祢使我的曠野變為水泉。",
       "audioUrl": "/audio/2026-12-28/solace/fri.mp3",
-      "hasAudio": false
+      "hasAudio": true
     },
     {
       "id": "sat",
@@ -280,7 +280,7 @@ export const solace_2026_12_28: DevotionalWeek = {
       ],
       "meditationQuestion": "今天試著在心裡寫下或默念一件「一直沒有照我期待劇本發生」的事，在禱告中輕輕對主鬆開手，默念：「主啊，我的神在天上，榮耀單歸於祢。」把明天的破曉安心交在祂手裡。",
       "audioUrl": "/audio/2026-12-28/solace/sat.mp3",
-      "hasAudio": false
+      "hasAudio": true
     }
   ],
   "publishedAt": "2026-12-28",
